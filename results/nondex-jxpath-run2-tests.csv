@@ -1,0 +1,16 @@
+test,seeds_failed_of_10,in_idoft
+org.apache.commons.jxpath.ri.compiler.ExtensionFunctionTest.testExpressionContext,9,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant,7,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendantOrSelf,8,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowing,9,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowingSibling,6,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisParent,5,yes
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisPrecedingSibling,3,no
+org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testBooleanPredicate,5,yes
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendant,10,yes
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendantOrSelf,8,yes
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowing,7,yes
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowingSibling,8,no
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisParent,6,yes
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisPrecedingSibling,6,no
+org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testBooleanPredicate,4,no

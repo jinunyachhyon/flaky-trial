@@ -1,0 +1,13 @@
+victim,n_polluters,polluter,polluter_search_s,cleaner_search_s,n_cleaners,total_s,expected_in_isolation,isolation
+AbstractAISMessageListenerTest.testBasicListenerWithUnexpectedMessage,1,testRegisterParserWithAlternativeBeginChar,9.1,829.8,15,988.4,ERROR,PASS
+AbstractAISMessageListenerTest.testConstructor,1,testRegisterParserWithAlternativeBeginChar,6.6,758.0,15,935.5,ERROR,PASS
+AbstractAISMessageListenerTest.testGenericsListener,1,testRegisterParserWithAlternativeBeginChar,11.4,888.8,15,1045.3,ERROR,PASS
+AbstractAISMessageListenerTest.testGenericsListenerDefaultConstructorThrows,1,testRegisterParserWithAlternativeBeginChar,10.0,921.0,15,1102.5,ERROR,PASS
+AbstractAISMessageListenerTest.testOnMessageWithExpectedMessage,1,testRegisterParserWithAlternativeBeginChar,7.7,828.4,15,1022.9,ERROR,PASS
+AbstractAISMessageListenerTest.testParametrizedConstructor,1,testRegisterParserWithAlternativeBeginChar,17.8,941.4,15,1122.6,ERROR,PASS
+AbstractAISMessageListenerTest.testSequenceListener,1,testRegisterParserWithAlternativeBeginChar,11.4,767.0,15,916.0,ERROR,PASS
+AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder,1,testRegisterParserWithAlternativeBeginChar,10.6,982.7,15,1171.4,ERROR,PASS
+AbstractAISMessageListenerTest.testSequenceListenerWithMixedOrder,1,testRegisterParserWithAlternativeBeginChar,8.2,775.0,15,924.0,ERROR,PASS
+AISMessageFactoryTest.testCreate,1,testRegisterParserWithAlternativeBeginChar,15.1,1045.1,15,1250.9,ERROR,PASS
+AISMessageFactoryTest.testCreateWithIncorrectOrder,1,testRegisterParserWithAlternativeBeginChar,15.0,1075.8,15,1273.1,ERROR,PASS
+AISMessageFactoryTest.testCreateWithTwo,1,testRegisterParserWithAlternativeBeginChar,9.9,744.8,15,927.0,ERROR,PASS

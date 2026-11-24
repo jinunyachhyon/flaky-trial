@@ -1,0 +1,92 @@
+openjdk version "11.0.33" 2026-10-20
+OpenJDK Runtime Environment (build 11.0.33+9-post-1ubuntu1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 11.0.33+9-post-1ubuntu1-24.04.1-Ubuntu, mixed mode, sharing)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< commons-jxpath:commons-jxpath >--------------------
+[INFO] Building Apache Commons JXPath 1.4-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> nondex-maven-plugin:2.2.1:nondex (default-cli) > test-compile @ commons-jxpath >>>
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-maven-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-java-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat-plugin:0.16.1:check (rat-check) @ commons-jxpath ---
+[INFO] Rat check: Summary over all files. Unapproved: 55, unknown: 55, generated: 10, approved: 290 licenses.
+[WARNING] Files with unapproved licenses:
+  .nondex/jry0T2KwPNocuQhuVD3F5SgDl3DcJrIwbwLtorfnTYU=/config
+  .nondex/jry0T2KwPNocuQhuVD3F5SgDl3DcJrIwbwLtorfnTYU=/failures
+  .nondex/jry0T2KwPNocuQhuVD3F5SgDl3DcJrIwbwLtorfnTYU=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/jry0T2KwPNocuQhuVD3F5SgDl3DcJrIwbwLtorfnTYU=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/jry0T2KwPNocuQhuVD3F5SgDl3DcJrIwbwLtorfnTYU=/invocations
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/config
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/failures
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/test_results.html
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=/invocations
+  .nondex/Ak9OD2LTgwOIToaCuz0cBDly4qc1Ef6F5VGhuQ+Bd98=/config
+  .nondex/Ak9OD2LTgwOIToaCuz0cBDly4qc1Ef6F5VGhuQ+Bd98=/failures
+  .nondex/Ak9OD2LTgwOIToaCuz0cBDly4qc1Ef6F5VGhuQ+Bd98=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/Ak9OD2LTgwOIToaCuz0cBDly4qc1Ef6F5VGhuQ+Bd98=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/Ak9OD2LTgwOIToaCuz0cBDly4qc1Ef6F5VGhuQ+Bd98=/invocations
+  .nondex/L1Scan6p11CNo9dj5MBdhdnljHCh9Y1oGtg7ZxR7qM=/config
+  .nondex/L1Scan6p11CNo9dj5MBdhdnljHCh9Y1oGtg7ZxR7qM=/failures
+  .nondex/L1Scan6p11CNo9dj5MBdhdnljHCh9Y1oGtg7ZxR7qM=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/L1Scan6p11CNo9dj5MBdhdnljHCh9Y1oGtg7ZxR7qM=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/L1Scan6p11CNo9dj5MBdhdnljHCh9Y1oGtg7ZxR7qM=/invocations
+  .nondex/LATEST
+  .nondex/J5PPdDSEJklZ7oh56EYR0DKhZcKsgDMqB5MrATkfo5o=/config
+  .nondex/J5PPdDSEJklZ7oh56EYR0DKhZcKsgDMqB5MrATkfo5o=/failures
+  .nondex/J5PPdDSEJklZ7oh56EYR0DKhZcKsgDMqB5MrATkfo5o=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/J5PPdDSEJklZ7oh56EYR0DKhZcKsgDMqB5MrATkfo5o=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/J5PPdDSEJklZ7oh56EYR0DKhZcKsgDMqB5MrATkfo5o=/invocations
+  .nondex/hC6MZQD6NlGWe+DBirzcKwgjaJTOK5lVlyNAqh098MM=.run
+  .nondex/LWORAxE7dortgWcDnKV7B03b5HzDBi4BJXl0bFbxPc=/config
+  .nondex/LWORAxE7dortgWcDnKV7B03b5HzDBi4BJXl0bFbxPc=/failures
+  .nondex/LWORAxE7dortgWcDnKV7B03b5HzDBi4BJXl0bFbxPc=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/LWORAxE7dortgWcDnKV7B03b5HzDBi4BJXl0bFbxPc=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/LWORAxE7dortgWcDnKV7B03b5HzDBi4BJXl0bFbxPc=/invocations
+  .nondex/SQJXKEpTDUFGOhdQy94+zwBBIsg+BBka2FiMRCpk6Nk=/config
+  .nondex/SQJXKEpTDUFGOhdQy94+zwBBIsg+BBka2FiMRCpk6Nk=/failures
+  .nondex/SQJXKEpTDUFGOhdQy94+zwBBIsg+BBka2FiMRCpk6Nk=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/SQJXKEpTDUFGOhdQy94+zwBBIsg+BBka2FiMRCpk6Nk=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/SQJXKEpTDUFGOhdQy94+zwBBIsg+BBka2FiMRCpk6Nk=/invocations
+  .nondex/UQOthaJyoQEsXgFuDEaNZWmAapa2rx2yycAfzvVTU78=/config
+  .nondex/UQOthaJyoQEsXgFuDEaNZWmAapa2rx2yycAfzvVTU78=/failures
+  .nondex/UQOthaJyoQEsXgFuDEaNZWmAapa2rx2yycAfzvVTU78=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/UQOthaJyoQEsXgFuDEaNZWmAapa2rx2yycAfzvVTU78=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/UQOthaJyoQEsXgFuDEaNZWmAapa2rx2yycAfzvVTU78=/invocations
+  .nondex/5bOWmenVpGkNgb8EbJFTEE1it+qF2cYtpDco+iPM1w=/config
+  .nondex/5bOWmenVpGkNgb8EbJFTEE1it+qF2cYtpDco+iPM1w=/failures
+  .nondex/5bOWmenVpGkNgb8EbJFTEE1it+qF2cYtpDco+iPM1w=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/5bOWmenVpGkNgb8EbJFTEE1it+qF2cYtpDco+iPM1w=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/5bOWmenVpGkNgb8EbJFTEE1it+qF2cYtpDco+iPM1w=/invocations
+  .nondex/tzNeRjc9K7eQRmQ3oVYz069gH6HsH4ozJgHLB3Mobo=/config
+  .nondex/tzNeRjc9K7eQRmQ3oVYz069gH6HsH4ozJgHLB3Mobo=/failures
+  .nondex/tzNeRjc9K7eQRmQ3oVYz069gH6HsH4ozJgHLB3Mobo=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/tzNeRjc9K7eQRmQ3oVYz069gH6HsH4ozJgHLB3Mobo=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+  .nondex/tzNeRjc9K7eQRmQ3oVYz069gH6HsH4ozJgHLB3Mobo=/invocations
+  .nondex/clean_CH48VjubZ2JVwvBEwAldClnPj2lekWlh09YGeTSsM=/org.apache.commons.jxpath.ri.model.beans.BeanModelTest.txt
+  .nondex/clean_CH48VjubZ2JVwvBEwAldClnPj2lekWlh09YGeTSsM=/TEST-org.apache.commons.jxpath.ri.model.beans.BeanModelTest.xml
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.104 s
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.rat:apache-rat-plugin:0.16.1:check (rat-check) on project commons-jxpath: Too many files with unapproved license: 55 See RAT report in: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/target/rat.txt -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+real	0m7.104s
+user	0m17.309s
+sys	0m0.676s

@@ -1,0 +1,12 @@
+net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithTwo
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListenerDefaultConstructorThrows
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListener
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithMixedOrder
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testConstructor
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testOnMessageWithExpectedMessage
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListener
+net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreate
+net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithIncorrectOrder
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testParametrizedConstructor
+net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testBasicListenerWithUnexpectedMessage

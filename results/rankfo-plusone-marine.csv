@@ -1,0 +1,14 @@
+orders used: 21 (original + 20 detect rounds)
+victim,failing_orders,candidates,polluter_score,rank_best,rank_worst,rank_expected,rank_alphabetical_tiebreak
+AbstractAISMessageListenerTest.testBasicListenerWithUnexpectedMessage,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testConstructor,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testGenericsListener,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testGenericsListenerDefaultConstructorThrows,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testOnMessageWithExpectedMessage,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testParametrizedConstructor,2,925,-6,1,167,84.0,73
+AbstractAISMessageListenerTest.testSequenceListener,2,925,-6,1,168,84.5,74
+AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder,2,925,-6,1,168,84.5,74
+AbstractAISMessageListenerTest.testSequenceListenerWithMixedOrder,2,925,-6,1,167,84.0,73
+AISMessageFactoryTest.testCreate,2,925,-6,1,99,50.0,81
+AISMessageFactoryTest.testCreateWithIncorrectOrder,2,925,-6,1,99,50.0,81
+AISMessageFactoryTest.testCreateWithTwo,2,925,-6,1,99,50.0,81

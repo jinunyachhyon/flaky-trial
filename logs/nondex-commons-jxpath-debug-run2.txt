@@ -1,0 +1,2646 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< commons-jxpath:commons-jxpath >--------------------
+[INFO] Building Apache Commons JXPath 1.4-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> nondex-maven-plugin:2.2.1:nondex (default-cli) > test-compile @ commons-jxpath >>>
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-maven-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-java-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat-plugin:0.16.1:check (rat-check) @ commons-jxpath ---
+[INFO] RAT will not execute since it is configured to be skipped via system property 'rat.skip'.
+[INFO] 
+[INFO] --- maven-artifact-plugin:3.5.1:check-buildplan (check-buildplan) @ commons-jxpath ---
+[INFO] no known issue with org.apache.maven.plugins:maven-enforcer-plugin:3.5.0
+[INFO] no known issue with org.apache.rat:apache-rat-plugin:0.16.1
+[INFO] no known issue with org.apache.maven.plugins:maven-artifact-plugin:3.5.1
+[INFO] no known issue with org.codehaus.mojo:build-helper-maven-plugin:3.6.0
+[INFO] no known issue with org.apache.maven.plugins:maven-antrun-plugin:3.1.0
+[INFO] no known issue with org.apache.maven.plugins:maven-remote-resources-plugin:3.2.0 (>= 1.7.0)
+[INFO] no known issue with org.codehaus.mojo:buildnumber-maven-plugin:3.2.1
+[INFO] no known issue with org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[INFO] no known issue with org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[INFO] no known issue with org.apache.felix:maven-bundle-plugin:5.1.9 (>= 5.1.9)
+[INFO] no known issue with org.jacoco:jacoco-maven-plugin:0.8.12
+[INFO] no known issue with org.apache.maven.plugins:maven-surefire-plugin:3.5.1
+[INFO] no known issue with org.apache.maven.plugins:maven-jar-plugin:3.4.2 (>= 3.2.0)
+[INFO] no known issue with org.apache.maven.plugins:maven-source-plugin:3.2.1 (>= 3.2.1)
+[INFO] no known issue with org.cyclonedx:cyclonedx-maven-plugin:2.9.0 (>= 2.7.9)
+[INFO] no known issue with org.spdx:spdx-maven-plugin:0.7.4
+[INFO] no known issue with org.moditect:moditect-maven-plugin:1.2.2.Final (>= 1.2.0.Final)
+[INFO] no known issue with org.apache.maven.plugins:maven-site-plugin:3.12.1
+[INFO] no known issue with org.apache.maven.plugins:maven-install-plugin:3.1.2
+[INFO] no known issue with org.apache.maven.plugins:maven-deploy-plugin:3.1.2
+[INFO] 
+[INFO] --- build-helper-maven-plugin:3.6.0:parse-version (parse-version) @ commons-jxpath ---
+[INFO] 
+[INFO] --- maven-antrun-plugin:3.1.0:run (javadoc.resources) @ commons-jxpath ---
+[INFO] Executing tasks
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- maven-remote-resources-plugin:3.2.0:process (process-resource-bundles) @ commons-jxpath ---
+[INFO] Skipping remote resources execution.
+[INFO] 
+[INFO] --- buildnumber-maven-plugin:3.2.1:create (default) @ commons-jxpath ---
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'log' '-1' '--no-merges' '--format=format:%H %aI %aE %aN'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[INFO] Storing buildNumber: null at timestamp: 1795005525109
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'symbolic-ref' 'HEAD'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[WARNING] Cannot get the branch information from the git repository: 
+Detecting the current branch failed: fatal: ref HEAD is not a symbolic ref
+
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'log' '-1' '--no-merges' '--format=format:%H %aI %aE %aN'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[INFO] Storing scmBranch: UNKNOWN
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ commons-jxpath ---
+[INFO] skip non existing resourceDirectory /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/src/main/resources
+[INFO] Copying 2 resources from  to target/classes/META-INF
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:compile (default-compile) @ commons-jxpath ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-bundle-plugin:5.1.9:manifest (bundle-manifest) @ commons-jxpath ---
+[INFO] Writing manifest: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/target/osgi/MANIFEST.MF
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ commons-jxpath ---
+[INFO] Copying 7 resources from src/test/resources to target/test-classes
+[INFO] Copying 2 resources from  to target/test-classes/META-INF
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:testCompile (default-testCompile) @ commons-jxpath ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< nondex-maven-plugin:2.2.1:nondex (default-cli) < test-compile @ commons-jxpath <<<
+[INFO] 
+[INFO] 
+[INFO] --- nondex-maven-plugin:2.2.1:nondex (default-cli) @ commons-jxpath ---
+INFO: The original argline is: 
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=0
+nondexEnd=9223372036854775807
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=.nondex
+nondexExecid=clean_fIBFulnlapMe5+QQ74mjmbXMzZvfAxsBOdfV4e5+Nig=
+nondexLogging=CONFIG
+test=
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.509 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=0
+nondexEnd=9223372036854775807
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk=
+nondexLogging=CONFIG
+test=
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.146 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.137 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=0
+nondexEnd=9223372036854775807
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=qBKspsfKz2yk9Z11RGYb8PbXi1VQMPRR+BgtiQCKZQ=
+nondexLogging=CONFIG
+test=
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.132 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.121 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<71.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<71.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for qBKspsfKz2yk9Z11RGYb8PbXi1VQMPRR+BgtiQCKZQ=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=0
+nondexEnd=9223372036854775807
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=ty6GqIx1av58+o0ffnDUt6MY8eYRQ0SmRPBU31BLZ4=
+nondexLogging=CONFIG
+test=
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.138 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.127 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for ty6GqIx1av58+o0ffnDUt6MY8eYRQ0SmRPBU31BLZ4=
+[INFO] NonDex SUMMARY:
+[INFO] *********
+[INFO] mvn nondex:nondex  -DnondexFilter='.*' -DnondexMode=FULL -DnondexSeed=933178 -DnondexStart=0 -DnondexEnd=9223372036854775807 -DnondexPrintstack=false -DnondexDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexJarDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexExecid=9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk= -DnondexLogging=CONFIG
+[WARNING] org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] *********
+[INFO] *********
+[INFO] mvn nondex:nondex  -DnondexFilter='.*' -DnondexMode=FULL -DnondexSeed=974622 -DnondexStart=0 -DnondexEnd=9223372036854775807 -DnondexPrintstack=false -DnondexDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexJarDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexExecid=qBKspsfKz2yk9Z11RGYb8PbXi1VQMPRR+BgtiQCKZQ= -DnondexLogging=CONFIG
+[WARNING] org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] *********
+[INFO] *********
+[INFO] mvn nondex:nondex  -DnondexFilter='.*' -DnondexMode=FULL -DnondexSeed=1016066 -DnondexStart=0 -DnondexEnd=9223372036854775807 -DnondexPrintstack=false -DnondexDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexJarDir="/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex" -DnondexExecid=ty6GqIx1av58+o0ffnDUt6MY8eYRQ0SmRPBU31BLZ4= -DnondexLogging=CONFIG
+[WARNING] org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] *********
+[INFO] All tests pass without NonDex shuffling
+[INFO] ####################
+[INFO] Across all seeds:
+[INFO] org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Test results can be found at: 
+[INFO] file:///home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex/9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk=/test_results.html
+[INFO] [NonDex] The id of this run is: 9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk=
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  30.347 s
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal edu.illinois:nondex-maven-plugin:2.2.1:nondex (default-cli) on project commons-jxpath: Unable to execute mojo: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex/9Fszv8vXiDQqUH8ucSEUC9Tj9ELjVdIexALc6Plmk= for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+NONDEX_DONE
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< commons-jxpath:commons-jxpath >--------------------
+[INFO] Building Apache Commons JXPath 1.4-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> nondex-maven-plugin:2.2.1:debug (default-cli) > test-compile @ commons-jxpath >>>
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-maven-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+[INFO] 
+[INFO] --- maven-enforcer-plugin:3.5.0:enforce (enforce-java-version) @ commons-jxpath ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireJavaVersion passed
+[INFO] 
+[INFO] --- apache-rat-plugin:0.16.1:check (rat-check) @ commons-jxpath ---
+[INFO] RAT will not execute since it is configured to be skipped via system property 'rat.skip'.
+[INFO] 
+[INFO] --- maven-artifact-plugin:3.5.1:check-buildplan (check-buildplan) @ commons-jxpath ---
+[INFO] no known issue with org.apache.maven.plugins:maven-enforcer-plugin:3.5.0
+[INFO] no known issue with org.apache.rat:apache-rat-plugin:0.16.1
+[INFO] no known issue with org.apache.maven.plugins:maven-artifact-plugin:3.5.1
+[INFO] no known issue with org.codehaus.mojo:build-helper-maven-plugin:3.6.0
+[INFO] no known issue with org.apache.maven.plugins:maven-antrun-plugin:3.1.0
+[INFO] no known issue with org.apache.maven.plugins:maven-remote-resources-plugin:3.2.0 (>= 1.7.0)
+[INFO] no known issue with org.codehaus.mojo:buildnumber-maven-plugin:3.2.1
+[INFO] no known issue with org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[INFO] no known issue with org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[INFO] no known issue with org.apache.felix:maven-bundle-plugin:5.1.9 (>= 5.1.9)
+[INFO] no known issue with org.jacoco:jacoco-maven-plugin:0.8.12
+[INFO] no known issue with org.apache.maven.plugins:maven-surefire-plugin:3.5.1
+[INFO] no known issue with org.apache.maven.plugins:maven-jar-plugin:3.4.2 (>= 3.2.0)
+[INFO] no known issue with org.apache.maven.plugins:maven-source-plugin:3.2.1 (>= 3.2.1)
+[INFO] no known issue with org.cyclonedx:cyclonedx-maven-plugin:2.9.0 (>= 2.7.9)
+[INFO] no known issue with org.spdx:spdx-maven-plugin:0.7.4
+[INFO] no known issue with org.moditect:moditect-maven-plugin:1.2.2.Final (>= 1.2.0.Final)
+[INFO] no known issue with org.apache.maven.plugins:maven-site-plugin:3.12.1
+[INFO] no known issue with org.apache.maven.plugins:maven-install-plugin:3.1.2
+[INFO] no known issue with org.apache.maven.plugins:maven-deploy-plugin:3.1.2
+[INFO] 
+[INFO] --- build-helper-maven-plugin:3.6.0:parse-version (parse-version) @ commons-jxpath ---
+[INFO] 
+[INFO] --- maven-antrun-plugin:3.1.0:run (javadoc.resources) @ commons-jxpath ---
+[INFO] Executing tasks
+[INFO] Executed tasks
+[INFO] 
+[INFO] --- maven-remote-resources-plugin:3.2.0:process (process-resource-bundles) @ commons-jxpath ---
+[INFO] Skipping remote resources execution.
+[INFO] 
+[INFO] --- buildnumber-maven-plugin:3.2.1:create (default) @ commons-jxpath ---
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'log' '-1' '--no-merges' '--format=format:%H %aI %aE %aN'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[INFO] Storing buildNumber: null at timestamp: 1795005548529
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'symbolic-ref' 'HEAD'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[WARNING] Cannot get the branch information from the git repository: 
+Detecting the current branch failed: fatal: ref HEAD is not a symbolic ref
+
+[INFO] Executing: /bin/sh -c cd '/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath' && 'git' 'log' '-1' '--no-merges' '--format=format:%H %aI %aE %aN'
+[INFO] Working directory: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath
+[INFO] Storing scmBranch: UNKNOWN
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ commons-jxpath ---
+[INFO] skip non existing resourceDirectory /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/src/main/resources
+[INFO] Copying 2 resources from  to target/classes/META-INF
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:compile (default-compile) @ commons-jxpath ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- maven-bundle-plugin:5.1.9:manifest (bundle-manifest) @ commons-jxpath ---
+[INFO] Writing manifest: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/target/osgi/MANIFEST.MF
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ commons-jxpath ---
+[INFO] Copying 7 resources from src/test/resources to target/test-classes
+[INFO] Copying 2 resources from  to target/test-classes/META-INF
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.13.0:testCompile (default-testCompile) @ commons-jxpath ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< nondex-maven-plugin:2.2.1:debug (default-cli) < test-compile @ commons-jxpath <<<
+[INFO] 
+[INFO] 
+[INFO] --- nondex-maven-plugin:2.2.1:debug (default-cli) @ commons-jxpath ---
+CONFIG: Cannot open properties file!
+java.io.FileNotFoundException: /home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex/clean_fIBFulnlapMe5+QQ74mjmbXMzZvfAxsBOdfV4e5+Nig=/config (No such file or directory)
+SEVERE: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <includes>
+    <include>**/*Test.java</include>
+  </includes>
+  <jvm>${commons.surefire.java}</jvm>
+  <test>org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant</test>
+</configuration>
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=-2147483648
+nondexEnd=2147483647
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=dmcHxZojWwgajDFdDor9PckNgMr29QQByViJ7dKWIkY=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.183 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.150 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for dmcHxZojWwgajDFdDor9PckNgMr29QQByViJ7dKWIkY=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 0 : 82
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=0
+nondexEnd=41
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=2y+Fh3cPkr8E7JwtNklVBXYcXTd5c9UeILuwUOqALJo=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.135 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=42
+nondexEnd=82
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=c+i4fCYMJ3VdSAJlZgYImANWt1gpd9nkPZjpGRAFMJc=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.140 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.129 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for c+i4fCYMJ3VdSAJlZgYImANWt1gpd9nkPZjpGRAFMJc=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 42 : 82
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=42
+nondexEnd=62
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=lxjRLhyES6jT8ZFJ+5YVcy6kvevJzPRUCtKQVQLUks4=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.156 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=63
+nondexEnd=82
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=96ks6uvqc91s3Foj473LtBLXoGNKbaUW9WFQzuoXk1k=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.142 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.131 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 96ks6uvqc91s3Foj473LtBLXoGNKbaUW9WFQzuoXk1k=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 63 : 82
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=63
+nondexEnd=72
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=ozp2CcT82uAx4rcsapjMDVla09ArPQleurJk6uPJSc=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=73
+nondexEnd=82
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=Suvoq8hb7Vbgttll7L4ezSvWcdftcBs6O662ggU=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.377 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.361 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for Suvoq8hb7Vbgttll7L4ezSvWcdftcBs6O662ggU=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 73 : 82
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=73
+nondexEnd=77
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=Afc6LUQMDdMt4W5Yw0o46SGeozUJSvEVk9cQHKkEyxQ=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.146 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.135 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for Afc6LUQMDdMt4W5Yw0o46SGeozUJSvEVk9cQHKkEyxQ=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=78
+nondexEnd=82
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=T6LTfAJ8NGCFtn0f71s8at7If4BjioZHl4na2oSvU=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.136 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 73 : 77
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=73
+nondexEnd=75
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=zMjgXDkrT2hE1CId000336gKUAEVvu7Uvf3o7w0C9w=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.129 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.122 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for zMjgXDkrT2hE1CId000336gKUAEVvu7Uvf3o7w0C9w=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=76
+nondexEnd=77
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=AyAFe57sclTUyfevsKf5XioAVfl2uUC3PgkQc+BbY8=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 73 : 75
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=73
+nondexEnd=74
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=BBmCou+cLUEHoGMGX1z9WTNEolglzFtURC1zrrBiXHE=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=75
+nondexEnd=75
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=3pA9+nT6Wfa8pnV7JnswyUV1FJ3x+t2b84VEpC0LZrQ=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+SEVERE: Binary splitting did not work. Going to linear
+INFO: Debugging linear for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 73 : 75
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=73
+nondexEnd=74
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=8TYStwaV5sH8WYnK8bGDlTArYbxjnnb9+PydAVY3+kw=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.181 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=74
+nondexEnd=75
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=HoE38bpMkeVyRrKy7DL6XkqCeXTmiIo80aVnHi4xgE=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.129 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.123 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for HoE38bpMkeVyRrKy7DL6XkqCeXTmiIo80aVnHi4xgE=
+INFO: Debugging linear for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 74 : 75
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=74
+nondexEnd=74
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=6kDQ9PelHAUdvEn99hxpaPgtZ0iakrwT328VjafEDOM=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.137 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=933178
+nondexStart=75
+nondexEnd=75
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=Hzd3i0F2v84vrpnEdQ1ZY7PGqUQZNaa5iJyMirLsofk=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=-2147483648
+nondexEnd=2147483647
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=nuZk9T7gHfN7r5ij897+Zq5OjLQmv1wgtTC+TXO7jBw=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.159 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.153 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for nuZk9T7gHfN7r5ij897+Zq5OjLQmv1wgtTC+TXO7jBw=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 0 : 81
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=0
+nondexEnd=40
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=fSFbtE65ZmNE2DPR8sREAzp03lttMnFvzdVq4FrA4sc=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.143 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=41
+nondexEnd=81
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=fE80CpIOx0+bEqT5ymyR2hEOArd4rF7liJyBUNhabM=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.129 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.120 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for fE80CpIOx0+bEqT5ymyR2hEOArd4rF7liJyBUNhabM=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 41 : 81
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=41
+nondexEnd=61
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=LqCf3gDuPDaxXajOyjpBVw5XTb3cA0TUQgc6aka63A=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=62
+nondexEnd=81
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=fydtKjSnvYrWCuoVGFa8yAzxGyvmhyuTWMZSjayxlL4=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.148 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.142 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for fydtKjSnvYrWCuoVGFa8yAzxGyvmhyuTWMZSjayxlL4=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 62 : 81
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=62
+nondexEnd=71
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=bBDA9ypOMk80B6Nf2Fd5Xx3xroizQROMFbo+Nz3+Mrw=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=72
+nondexEnd=81
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=jtBliqKlpzcqlP5Ni8WdoP486AYEJ+rhQf9XE0YCNk=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.129 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.121 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for jtBliqKlpzcqlP5Ni8WdoP486AYEJ+rhQf9XE0YCNk=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 72 : 81
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=72
+nondexEnd=76
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=dYWJQvIuz2oK66w9Xjcdo0j2F2GOfpZpqlxSPrXtzK0=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.127 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.121 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for dYWJQvIuz2oK66w9Xjcdo0j2F2GOfpZpqlxSPrXtzK0=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=77
+nondexEnd=81
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=LqgzJarStGB+f8jRWqfY9x1u4Z4nK4Y9eUt00O8x0jQ=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 72 : 76
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=72
+nondexEnd=74
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=4qw8nMuotezndJkyV5zpwUZOkRU8oEdjqRYILTfWDI=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=75
+nondexEnd=76
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=jvpJ1vtuyRYDC+5bl0GtnI6N93tXowLT0UYddQSnSY0=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.133 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.126 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for jvpJ1vtuyRYDC+5bl0GtnI6N93tXowLT0UYddQSnSY0=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 75 : 76
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=75
+nondexEnd=75
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=uJWnkg1tD14GOb93WH4Kk4FPO7Qp+ubL1DlutBuYwh0=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.164 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=76
+nondexEnd=76
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=sbUb4moUSKC+RGtaaxdj23nUvChmcbEk3g2tuLu49Ow=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.131 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.120 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:388)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:388->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::node())> expected:<65.0> but was:<59.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for sbUb4moUSKC+RGtaaxdj23nUvChmcbEk3g2tuLu49Ow=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=974622
+nondexStart=76
+nondexEnd=76
+nondexPrintstack=true
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=E6qKl+ws1dMSc7PHplWLOLPSzIzsTyFDWK7WtTMzr0Y=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.144 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=-2147483648
+nondexEnd=2147483647
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=4f0UfGQH3T6+wJvG8kU4f2gXmEDyw8TAyKw+RAIL6uA=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.143 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.135 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 4f0UfGQH3T6+wJvG8kU4f2gXmEDyw8TAyKw+RAIL6uA=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 0 : 89
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=0
+nondexEnd=44
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=7VkPnshq038xBhnIgokIn5dSfj6utZDBjKpHTexweU=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.133 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=45
+nondexEnd=89
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=3dWkPuBfQauyGGrGmU+0PnT1vrjEvvYTA+s7ptQp68=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.136 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.121 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 3dWkPuBfQauyGGrGmU+0PnT1vrjEvvYTA+s7ptQp68=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 45 : 89
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=45
+nondexEnd=67
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=uDIiCVevDEDqDt4vch6psmsiKAT3Y46byCwV3f84Vw=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=68
+nondexEnd=89
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=rq3T8usTxBfCUK5MTaSuuudcRqrUhS8GQ22puwbx6gU=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.150 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.139 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<6.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for rq3T8usTxBfCUK5MTaSuuudcRqrUhS8GQ22puwbx6gU=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 68 : 89
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=68
+nondexEnd=78
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=9St7ZMEEfYAjXbGSgKh8lpzbFIpZSCJePnAuL2a+0Us=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=79
+nondexEnd=89
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=mEQLQQVyGKpSfKCMhvTX44bnsDtRWmBQVzs8fzrKz0=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.152 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.148 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for mEQLQQVyGKpSfKCMhvTX44bnsDtRWmBQVzs8fzrKz0=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 79 : 89
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=79
+nondexEnd=84
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=26TP0CUROew0XGp5MirIaBn+fgiWdItDAzZuw2JFmgw=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.131 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=85
+nondexEnd=89
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=3BNVqXTphA0F0tzeJ85WhhLDgj2ZaMhtvHkiJUcaYBI=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.139 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.130 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 3BNVqXTphA0F0tzeJ85WhhLDgj2ZaMhtvHkiJUcaYBI=
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 85 : 89
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=85
+nondexEnd=87
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=VeOVvgniSpuS47N5lgXXa9EzgMrblEvR1poKrtSZSY=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.140 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.135 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for VeOVvgniSpuS47N5lgXXa9EzgMrblEvR1poKrtSZSY=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=88
+nondexEnd=89
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=OJgvQRlceYD5M8tl0TcAnO81c3F0iwwhuMayyjWA5Y=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 85 : 87
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=85
+nondexEnd=86
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=4dluXDxPOPs6C2a4brtEM0afI4oRqv1s+kg7ZVPAc=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.132 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.124 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for 4dluXDxPOPs6C2a4brtEM0afI4oRqv1s+kg7ZVPAc=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=87
+nondexEnd=87
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=oUVY0pKCPszY7vsr86F6j5hLK68USspantgNycrsE=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.141 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Debugging binary for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant 85 : 86
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=85
+nondexEnd=85
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=Xfd3BenOOwlu7Z4R7gLOjH9Eqe9Mud9+pr0IyxdNBY=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.143 s <<< FAILURE! -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[ERROR] org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant -- Time elapsed: 0.136 s <<< FAILURE!
+junit.framework.AssertionFailedError: Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+	at junit.framework.Assert.fail(Assert.java:57)
+	at junit.framework.Assert.failNotEquals(Assert.java:329)
+	at junit.framework.Assert.assertEquals(Assert.java:78)
+	at junit.framework.TestCase.assertEquals(TestCase.java:238)
+	at org.apache.commons.jxpath.JXPathTestCase.assertXPathValue(JXPathTestCase.java:49)
+	at org.apache.commons.jxpath.ri.model.BeanModelTestCase.testAxisDescendant(BeanModelTestCase.java:393)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at junit.framework.TestCase.runTest(TestCase.java:177)
+	at junit.framework.TestCase.runBare(TestCase.java:142)
+	at junit.framework.TestResult$1.protect(TestResult.java:122)
+	at junit.framework.TestResult.runProtected(TestResult.java:142)
+	at junit.framework.TestResult.run(TestResult.java:125)
+	at junit.framework.TestCase.run(TestCase.java:130)
+	at junit.framework.TestSuite.runTest(TestSuite.java:241)
+	at junit.framework.TestSuite.run(TestSuite.java:236)
+	at org.junit.internal.runners.JUnit38ClassRunner.run(JUnit38ClassRunner.java:90)
+	at org.junit.runners.Suite.runChild(Suite.java:128)
+	at org.junit.runners.Suite.runChild(Suite.java:27)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junitcore.JUnitCore.run(JUnitCore.java:49)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.createRequestAndRun(JUnitCoreWrapper.java:120)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.executeEager(JUnitCoreWrapper.java:95)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:75)
+	at org.apache.maven.surefire.junitcore.JUnitCoreWrapper.execute(JUnitCoreWrapper.java:69)
+	at org.apache.maven.surefire.junitcore.JUnitCoreProvider.invoke(JUnitCoreProvider.java:146)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   BeanModelTest>BeanModelTestCase.testAxisDescendant:393->JXPathTestCase.assertXPathValue:49 Evaluating <count(descendant::name)> expected:<7.0> but was:<8.0>
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Surefire failed when running tests for Xfd3BenOOwlu7Z4R7gLOjH9Eqe9Mud9+pr0IyxdNBY=
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=86
+nondexEnd=86
+nondexPrintstack=false
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=YUKsj7RSBH3iKyBc973Iu1iouvdgASgRVlYfvECQLc=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+INFO: Adding excluded groups to newly created one
+INFO: Creating new argline for Surefire
+CONFIG: nondexFilter=.*
+nondexMode=FULL
+nondexSeed=1016066
+nondexStart=85
+nondexEnd=85
+nondexPrintstack=true
+nondexDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexJarDir=/home/jinu-nyachhyon/Documents/Research/flaky-research/projects/commons-jxpath/.nondex
+nondexExecid=zESmRGvKN8AGoTGPtZ6spYsSadEBLN0rfPPJBQDm5FI=
+nondexLogging=CONFIG
+test=org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant
+[INFO] Using auto detected provider org.apache.maven.surefire.junitcore.JUnitCoreProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.153 s -- in org.apache.commons.jxpath.ri.model.beans.BeanModelTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[WARNING] *********
+[WARNING] REPRO for org.apache.commons.jxpath.ri.model.beans.BeanModelTest#testAxisDescendant:
+mvn nondex:nondex 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  56.814 s
+[INFO] ------------------------------------------------------------------------
+
+real	0m58.453s
+user	1m34.831s
+sys	0m6.466s
+EXIT=0

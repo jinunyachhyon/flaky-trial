@@ -1,0 +1,15 @@
+fails_of_30,test
+25,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant
+25,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendantOrSelf
+19,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowing
+24,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowingSibling
+14,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisParent
+13,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisPrecedingSibling
+14,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testBooleanPredicate
+28,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendant
+22,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendantOrSelf
+22,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowing
+26,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowingSibling
+19,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisParent
+20,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisPrecedingSibling
+16,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testBooleanPredicate

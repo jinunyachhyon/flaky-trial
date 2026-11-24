@@ -1,0 +1,19 @@
+FlakyLens linking experiment, primary model = project group 4 (marine-api unseen in its training; jxpath not in dataset)
+Source: Colab output of notes/flakylens_link_infer.py on results/flakylens-linking-input.csv
+
+project         tool_label                         variant   concurrency non-flaky OD  UC
+commons-jxpath  ID(NonDex)                (n=15)   dedented  0           0         0   15
+                                                   indented  0           15        0   0
+commons-jxpath  not_flagged(NonDex,10 seeds)(n=30) dedented  2           0         18  10
+                                                   indented  0           30        0   0
+marine-api      OD(iDFlakies)             (n=12)   dedented  0           0         12  0
+                                                   indented  0           12        0   0
+marine-api      not_flagged(iDFlakies,20) (n=30)   dedented  0           0         28  2
+                                                   indented  0           30        0   0
+
+Prediction flips (indented vs dedented, same code): group4 87/87, group1 65/87, group2 71/87, group3 71/87
+(groups 1-3 trained on marine-api; group 4 did not)
+
+RQ3 attribution (Colab, 45m05s): non-flaky (category 5) top token by attribution = 'ĊĊ' (blank line), rank 1 of 12,145.
+No whitespace-like tokens in categories 0-4. Scores print as 0.0 at 4 decimals (scale not checked).
+Dataset check (local): blank line present in 0/280 flaky snippets vs 50.5% of 8,294 non-flaky.

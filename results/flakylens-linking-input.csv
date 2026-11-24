@@ -1,0 +1,2243 @@
+project,test_name,defined_in,tool_label,variant,duplicate_code,full_code
+commons-jxpath,org.apache.commons.jxpath.ri.compiler.ExtensionFunctionTest.testExpressionContext,ExtensionFunctionTest,ID(NonDex),indented,False,"    @Test
+    public void testExpressionContext() {
+        // Execute an extension function for each node while searching
+        // The function uses ExpressionContext to get to the current
+        // node.
+        assertXPathValue(
+            context,
+            ""//.[test:isMap()]/Key1"",
+            ""Value 1"");
+
+        // The function gets all
+        // nodes in the context that match the pattern.
+        assertXPathValue(
+            context,
+            ""count(//.[test:count(strings) = 3])"",
+            Double.valueOf(7));
+
+        // The function receives a collection of strings
+        // and checks their type for testing purposes
+        assertXPathValue(
+            context,
+            ""test:count(//strings)"",
+            Integer.valueOf(21));
+
+
+        // The function receives a collection of pointers
+        // and checks their type for testing purposes
+        assertXPathValue(
+            context,
+            ""test:countPointers(//strings)"",
+            Integer.valueOf(21));
+
+        // The function uses ExpressionContext to get to the current
+        // pointer and returns its path.
+        assertXPathValue(
+            context,
+            ""/beans[contains(test:path(), '[2]')]/name"",
+            ""Name 2"");
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.compiler.ExtensionFunctionTest.testExpressionContext,ExtensionFunctionTest,ID(NonDex),dedented,False,"@Test
+public void testExpressionContext() {
+    // Execute an extension function for each node while searching
+    // The function uses ExpressionContext to get to the current
+    // node.
+    assertXPathValue(
+        context,
+        ""//.[test:isMap()]/Key1"",
+        ""Value 1"");
+
+    // The function gets all
+    // nodes in the context that match the pattern.
+    assertXPathValue(
+        context,
+        ""count(//.[test:count(strings) = 3])"",
+        Double.valueOf(7));
+
+    // The function receives a collection of strings
+    // and checks their type for testing purposes
+    assertXPathValue(
+        context,
+        ""test:count(//strings)"",
+        Integer.valueOf(21));
+
+
+    // The function receives a collection of pointers
+    // and checks their type for testing purposes
+    assertXPathValue(
+        context,
+        ""test:countPointers(//strings)"",
+        Integer.valueOf(21));
+
+    // The function uses ExpressionContext to get to the current
+    // pointer and returns its path.
+    assertXPathValue(
+        context,
+        ""/beans[contains(test:path(), '[2]')]/name"",
+        ""Name 2"");
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisDescendant() {
+        // descendant::
+        assertXPathValue(context, ""count(descendant::node())"", Double.valueOf(65));
+
+        // Should not find any descendants with name root
+        assertXPathValue(context, ""count(descendant::root)"", Double.valueOf(0));
+
+        assertXPathValue(context, ""count(descendant::name)"", Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendant,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisDescendant() {
+    // descendant::
+    assertXPathValue(context, ""count(descendant::node())"", Double.valueOf(65));
+
+    // Should not find any descendants with name root
+    assertXPathValue(context, ""count(descendant::root)"", Double.valueOf(0));
+
+    assertXPathValue(context, ""count(descendant::name)"", Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendantOrSelf,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisDescendantOrSelf() {
+        // descendant-or-self::
+        assertXPathValueIterator(
+            context,
+            ""descendant-or-self::name"",
+            set(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        // Same - abbreviated syntax
+        assertXPathValueIterator(
+            context,
+            ""//name"",
+            set(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        // See that it actually finds self
+        assertXPathValue(
+            context,
+            ""count(descendant-or-self::root)"",
+            Double.valueOf(1));
+
+        // Combine descendant-or-self:: and and self::
+        assertXPathValue(context, ""count(nestedBean//.)"", Double.valueOf(7));
+
+        // Combine descendant-or-self:: and and self::name
+        assertXPathValue(context, ""count(//self::beans)"", Double.valueOf(2));
+
+        // Count all nodes in the tree
+        assertXPathValue(
+            context,
+            ""count(descendant-or-self::node())"",
+            Double.valueOf(66));
+
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisDescendantOrSelf,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisDescendantOrSelf() {
+    // descendant-or-self::
+    assertXPathValueIterator(
+        context,
+        ""descendant-or-self::name"",
+        set(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    // Same - abbreviated syntax
+    assertXPathValueIterator(
+        context,
+        ""//name"",
+        set(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    // See that it actually finds self
+    assertXPathValue(
+        context,
+        ""count(descendant-or-self::root)"",
+        Double.valueOf(1));
+
+    // Combine descendant-or-self:: and and self::
+    assertXPathValue(context, ""count(nestedBean//.)"", Double.valueOf(7));
+
+    // Combine descendant-or-self:: and and self::name
+    assertXPathValue(context, ""count(//self::beans)"", Double.valueOf(2));
+
+    // Count all nodes in the tree
+    assertXPathValue(
+        context,
+        ""count(descendant-or-self::node())"",
+        Double.valueOf(66));
+
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowing,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisFollowing() {
+        // following::
+        assertXPathValue(
+            context,
+            ""count(nestedBean/strings[2]/following::node())"",
+            Double.valueOf(21));
+
+        assertXPathValue(
+            context,
+            ""count(nestedBean/strings[2]/following::strings)"",
+            Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowing,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisFollowing() {
+    // following::
+    assertXPathValue(
+        context,
+        ""count(nestedBean/strings[2]/following::node())"",
+        Double.valueOf(21));
+
+    assertXPathValue(
+        context,
+        ""count(nestedBean/strings[2]/following::strings)"",
+        Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowingSibling,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisFollowingSibling() {
+        // following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/following-sibling::node())"",
+            Double.valueOf(8));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/following-sibling::object)"",
+            Double.valueOf(1));
+
+        // Combine parent:: and following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/boolean/../following-sibling::node())"",
+            Double.valueOf(8));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/boolean/../following-sibling::object)"",
+            Double.valueOf(1));
+
+        // Combine descendant:: and following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/descendant::boolean/following-sibling::node())"",
+            Double.valueOf(53));
+
+        assertXPathValue(
+            context,
+            ""count(/descendant::boolean/following-sibling::name)"",
+            Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisFollowingSibling,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisFollowingSibling() {
+    // following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/following-sibling::node())"",
+        Double.valueOf(8));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/following-sibling::object)"",
+        Double.valueOf(1));
+
+    // Combine parent:: and following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/boolean/../following-sibling::node())"",
+        Double.valueOf(8));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/boolean/../following-sibling::object)"",
+        Double.valueOf(1));
+
+    // Combine descendant:: and following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/descendant::boolean/following-sibling::node())"",
+        Double.valueOf(53));
+
+    assertXPathValue(
+        context,
+        ""count(/descendant::boolean/following-sibling::name)"",
+        Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisParent,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisParent() {
+        // parent::
+        assertXPathValue(context, ""count(/beans/..)"", Double.valueOf(1));
+
+        assertXPathValue(context, ""count(//..)"", Double.valueOf(9));
+
+        assertXPathValue(context, ""count(//../..)"", Double.valueOf(2));
+
+        assertXPathValueIterator(
+            context,
+            ""//parent::beans/name"",
+            list(""Name 1"", ""Name 2""));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisParent,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisParent() {
+    // parent::
+    assertXPathValue(context, ""count(/beans/..)"", Double.valueOf(1));
+
+    assertXPathValue(context, ""count(//..)"", Double.valueOf(9));
+
+    assertXPathValue(context, ""count(//../..)"", Double.valueOf(2));
+
+    assertXPathValueIterator(
+        context,
+        ""//parent::beans/name"",
+        list(""Name 1"", ""Name 2""));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisPrecedingSibling,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testAxisPrecedingSibling() {
+        // preceding-sibling::
+        assertXPathValue(
+            context,
+            ""count(/boolean/preceding-sibling::node())"",
+            Double.valueOf(2));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/int/../preceding-sibling::node())"",
+            Double.valueOf(12));
+
+        assertXPathValue(
+            context,
+            ""count(/descendant::int/preceding-sibling::node())"",
+            Double.valueOf(10));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testAxisPrecedingSibling,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testAxisPrecedingSibling() {
+    // preceding-sibling::
+    assertXPathValue(
+        context,
+        ""count(/boolean/preceding-sibling::node())"",
+        Double.valueOf(2));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/int/../preceding-sibling::node())"",
+        Double.valueOf(12));
+
+    assertXPathValue(
+        context,
+        ""count(/descendant::int/preceding-sibling::node())"",
+        Double.valueOf(10));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testBooleanPredicate,BeanModelTestCase,ID(NonDex),indented,False,"    @Test
+    public void testBooleanPredicate() {
+        // use child axis
+
+        // bean[1]/int = 1
+        // bean[2]/int = 3
+
+        assertXPathValue(context, ""beans[int > 2]/name"", ""Name 2"");
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int > 2]/name"",
+            list(""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int >= 1]/name"",
+            list(""Name 1"", ""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int < 2]/name"",
+            list(""Name 1""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int <= 3]/name"",
+            list(""Name 1"", ""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[1]/strings[string-length() = 8]"",
+            list(""String 1"", ""String 2"", ""String 3""));
+
+        // use some fancy axis and the child axis in the predicate
+        assertXPathValueIterator(
+            context,
+            ""//self::node()[name = 'Name 0']/name"",
+            list(""Name 0""));
+
+        // use context-dependent function in the predicate
+        assertXPathValue(
+            context,
+            ""beans/strings[name(.)='strings'][2]"",
+            ""String 2"");
+
+        // use context-independent function in the predicate
+        assertXPathValueIterator(
+            context,
+            ""//self::node()[name(.) = concat('n', 'a', 'm', 'e')]"",
+            list(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        assertXPathValueIterator(
+            context,
+            ""integers[position()<3]"",
+            list(Integer.valueOf(1), Integer.valueOf(2)));
+
+        context.getVariables().declareVariable(
+            ""temp"",
+            context.getValue(""beans""));
+
+        assertXPathValueIterator(
+            context,
+            ""$temp[int < 2]/int"",
+            list(Integer.valueOf(1)));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.beans.BeanModelTest.testBooleanPredicate,BeanModelTestCase,ID(NonDex),dedented,False,"@Test
+public void testBooleanPredicate() {
+    // use child axis
+
+    // bean[1]/int = 1
+    // bean[2]/int = 3
+
+    assertXPathValue(context, ""beans[int > 2]/name"", ""Name 2"");
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int > 2]/name"",
+        list(""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int >= 1]/name"",
+        list(""Name 1"", ""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int < 2]/name"",
+        list(""Name 1""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int <= 3]/name"",
+        list(""Name 1"", ""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[1]/strings[string-length() = 8]"",
+        list(""String 1"", ""String 2"", ""String 3""));
+
+    // use some fancy axis and the child axis in the predicate
+    assertXPathValueIterator(
+        context,
+        ""//self::node()[name = 'Name 0']/name"",
+        list(""Name 0""));
+
+    // use context-dependent function in the predicate
+    assertXPathValue(
+        context,
+        ""beans/strings[name(.)='strings'][2]"",
+        ""String 2"");
+
+    // use context-independent function in the predicate
+    assertXPathValueIterator(
+        context,
+        ""//self::node()[name(.) = concat('n', 'a', 'm', 'e')]"",
+        list(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    assertXPathValueIterator(
+        context,
+        ""integers[position()<3]"",
+        list(Integer.valueOf(1), Integer.valueOf(2)));
+
+    context.getVariables().declareVariable(
+        ""temp"",
+        context.getValue(""beans""));
+
+    assertXPathValueIterator(
+        context,
+        ""$temp[int < 2]/int"",
+        list(Integer.valueOf(1)));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendant,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisDescendant() {
+        // descendant::
+        assertXPathValue(context, ""count(descendant::node())"", Double.valueOf(65));
+
+        // Should not find any descendants with name root
+        assertXPathValue(context, ""count(descendant::root)"", Double.valueOf(0));
+
+        assertXPathValue(context, ""count(descendant::name)"", Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendant,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisDescendant() {
+    // descendant::
+    assertXPathValue(context, ""count(descendant::node())"", Double.valueOf(65));
+
+    // Should not find any descendants with name root
+    assertXPathValue(context, ""count(descendant::root)"", Double.valueOf(0));
+
+    assertXPathValue(context, ""count(descendant::name)"", Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendantOrSelf,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisDescendantOrSelf() {
+        // descendant-or-self::
+        assertXPathValueIterator(
+            context,
+            ""descendant-or-self::name"",
+            set(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        // Same - abbreviated syntax
+        assertXPathValueIterator(
+            context,
+            ""//name"",
+            set(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        // See that it actually finds self
+        assertXPathValue(
+            context,
+            ""count(descendant-or-self::root)"",
+            Double.valueOf(1));
+
+        // Combine descendant-or-self:: and and self::
+        assertXPathValue(context, ""count(nestedBean//.)"", Double.valueOf(7));
+
+        // Combine descendant-or-self:: and and self::name
+        assertXPathValue(context, ""count(//self::beans)"", Double.valueOf(2));
+
+        // Count all nodes in the tree
+        assertXPathValue(
+            context,
+            ""count(descendant-or-self::node())"",
+            Double.valueOf(66));
+
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisDescendantOrSelf,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisDescendantOrSelf() {
+    // descendant-or-self::
+    assertXPathValueIterator(
+        context,
+        ""descendant-or-self::name"",
+        set(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    // Same - abbreviated syntax
+    assertXPathValueIterator(
+        context,
+        ""//name"",
+        set(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    // See that it actually finds self
+    assertXPathValue(
+        context,
+        ""count(descendant-or-self::root)"",
+        Double.valueOf(1));
+
+    // Combine descendant-or-self:: and and self::
+    assertXPathValue(context, ""count(nestedBean//.)"", Double.valueOf(7));
+
+    // Combine descendant-or-self:: and and self::name
+    assertXPathValue(context, ""count(//self::beans)"", Double.valueOf(2));
+
+    // Count all nodes in the tree
+    assertXPathValue(
+        context,
+        ""count(descendant-or-self::node())"",
+        Double.valueOf(66));
+
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowing,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisFollowing() {
+        // following::
+        assertXPathValue(
+            context,
+            ""count(nestedBean/strings[2]/following::node())"",
+            Double.valueOf(21));
+
+        assertXPathValue(
+            context,
+            ""count(nestedBean/strings[2]/following::strings)"",
+            Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowing,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisFollowing() {
+    // following::
+    assertXPathValue(
+        context,
+        ""count(nestedBean/strings[2]/following::node())"",
+        Double.valueOf(21));
+
+    assertXPathValue(
+        context,
+        ""count(nestedBean/strings[2]/following::strings)"",
+        Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowingSibling,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisFollowingSibling() {
+        // following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/following-sibling::node())"",
+            Double.valueOf(8));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/following-sibling::object)"",
+            Double.valueOf(1));
+
+        // Combine parent:: and following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/boolean/../following-sibling::node())"",
+            Double.valueOf(8));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/boolean/../following-sibling::object)"",
+            Double.valueOf(1));
+
+        // Combine descendant:: and following-sibling::
+        assertXPathValue(
+            context,
+            ""count(/descendant::boolean/following-sibling::node())"",
+            Double.valueOf(53));
+
+        assertXPathValue(
+            context,
+            ""count(/descendant::boolean/following-sibling::name)"",
+            Double.valueOf(7));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisFollowingSibling,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisFollowingSibling() {
+    // following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/following-sibling::node())"",
+        Double.valueOf(8));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/following-sibling::object)"",
+        Double.valueOf(1));
+
+    // Combine parent:: and following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/boolean/../following-sibling::node())"",
+        Double.valueOf(8));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/boolean/../following-sibling::object)"",
+        Double.valueOf(1));
+
+    // Combine descendant:: and following-sibling::
+    assertXPathValue(
+        context,
+        ""count(/descendant::boolean/following-sibling::node())"",
+        Double.valueOf(53));
+
+    assertXPathValue(
+        context,
+        ""count(/descendant::boolean/following-sibling::name)"",
+        Double.valueOf(7));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisParent,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisParent() {
+        // parent::
+        assertXPathValue(context, ""count(/beans/..)"", Double.valueOf(1));
+
+        assertXPathValue(context, ""count(//..)"", Double.valueOf(9));
+
+        assertXPathValue(context, ""count(//../..)"", Double.valueOf(2));
+
+        assertXPathValueIterator(
+            context,
+            ""//parent::beans/name"",
+            list(""Name 1"", ""Name 2""));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisParent,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisParent() {
+    // parent::
+    assertXPathValue(context, ""count(/beans/..)"", Double.valueOf(1));
+
+    assertXPathValue(context, ""count(//..)"", Double.valueOf(9));
+
+    assertXPathValue(context, ""count(//../..)"", Double.valueOf(2));
+
+    assertXPathValueIterator(
+        context,
+        ""//parent::beans/name"",
+        list(""Name 1"", ""Name 2""));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisPrecedingSibling,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testAxisPrecedingSibling() {
+        // preceding-sibling::
+        assertXPathValue(
+            context,
+            ""count(/boolean/preceding-sibling::node())"",
+            Double.valueOf(2));
+
+        assertXPathValue(
+            context,
+            ""count(/nestedBean/int/../preceding-sibling::node())"",
+            Double.valueOf(12));
+
+        assertXPathValue(
+            context,
+            ""count(/descendant::int/preceding-sibling::node())"",
+            Double.valueOf(10));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testAxisPrecedingSibling,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testAxisPrecedingSibling() {
+    // preceding-sibling::
+    assertXPathValue(
+        context,
+        ""count(/boolean/preceding-sibling::node())"",
+        Double.valueOf(2));
+
+    assertXPathValue(
+        context,
+        ""count(/nestedBean/int/../preceding-sibling::node())"",
+        Double.valueOf(12));
+
+    assertXPathValue(
+        context,
+        ""count(/descendant::int/preceding-sibling::node())"",
+        Double.valueOf(10));
+}"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testBooleanPredicate,BeanModelTestCase,ID(NonDex),indented,True,"    @Test
+    public void testBooleanPredicate() {
+        // use child axis
+
+        // bean[1]/int = 1
+        // bean[2]/int = 3
+
+        assertXPathValue(context, ""beans[int > 2]/name"", ""Name 2"");
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int > 2]/name"",
+            list(""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int >= 1]/name"",
+            list(""Name 1"", ""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int < 2]/name"",
+            list(""Name 1""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[int <= 3]/name"",
+            list(""Name 1"", ""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""beans[1]/strings[string-length() = 8]"",
+            list(""String 1"", ""String 2"", ""String 3""));
+
+        // use some fancy axis and the child axis in the predicate
+        assertXPathValueIterator(
+            context,
+            ""//self::node()[name = 'Name 0']/name"",
+            list(""Name 0""));
+
+        // use context-dependent function in the predicate
+        assertXPathValue(
+            context,
+            ""beans/strings[name(.)='strings'][2]"",
+            ""String 2"");
+
+        // use context-independent function in the predicate
+        assertXPathValueIterator(
+            context,
+            ""//self::node()[name(.) = concat('n', 'a', 'm', 'e')]"",
+            list(
+                ""Name 1"",
+                ""Name 2"",
+                ""Name 3"",
+                ""Name 6"",
+                ""Name 0"",
+                ""Name 5"",
+                ""Name 4""));
+
+        assertXPathValueIterator(
+            context,
+            ""integers[position()<3]"",
+            list(Integer.valueOf(1), Integer.valueOf(2)));
+
+        context.getVariables().declareVariable(
+            ""temp"",
+            context.getValue(""beans""));
+
+        assertXPathValueIterator(
+            context,
+            ""$temp[int < 2]/int"",
+            list(Integer.valueOf(1)));
+    }"
+commons-jxpath,org.apache.commons.jxpath.ri.model.dynabeans.DynaBeanModelTest.testBooleanPredicate,BeanModelTestCase,ID(NonDex),dedented,True,"@Test
+public void testBooleanPredicate() {
+    // use child axis
+
+    // bean[1]/int = 1
+    // bean[2]/int = 3
+
+    assertXPathValue(context, ""beans[int > 2]/name"", ""Name 2"");
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int > 2]/name"",
+        list(""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int >= 1]/name"",
+        list(""Name 1"", ""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int < 2]/name"",
+        list(""Name 1""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[int <= 3]/name"",
+        list(""Name 1"", ""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""beans[1]/strings[string-length() = 8]"",
+        list(""String 1"", ""String 2"", ""String 3""));
+
+    // use some fancy axis and the child axis in the predicate
+    assertXPathValueIterator(
+        context,
+        ""//self::node()[name = 'Name 0']/name"",
+        list(""Name 0""));
+
+    // use context-dependent function in the predicate
+    assertXPathValue(
+        context,
+        ""beans/strings[name(.)='strings'][2]"",
+        ""String 2"");
+
+    // use context-independent function in the predicate
+    assertXPathValueIterator(
+        context,
+        ""//self::node()[name(.) = concat('n', 'a', 'm', 'e')]"",
+        list(
+            ""Name 1"",
+            ""Name 2"",
+            ""Name 3"",
+            ""Name 6"",
+            ""Name 0"",
+            ""Name 5"",
+            ""Name 4""));
+
+    assertXPathValueIterator(
+        context,
+        ""integers[position()<3]"",
+        list(Integer.valueOf(1), Integer.valueOf(2)));
+
+    context.getVariables().declareVariable(
+        ""temp"",
+        context.getValue(""beans""));
+
+    assertXPathValueIterator(
+        context,
+        ""$temp[int < 2]/int"",
+        list(Integer.valueOf(1)));
+}"
+commons-jxpath,VariableTest.testRemovePathArrayElement,VariableTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testRemovePathArrayElement() {
+        // Remove array element - reassigns the new array to the var
+        context.getVariables().declareVariable(
+            ""temp"",
+            new String[] { ""temp1"", ""temp2"" });
+        context.removePath(""$temp[1]"");
+        assertEquals(
+            ""Remove array element"",
+            ""temp2"",
+            context.getValue(""$temp[1]""));
+    }"
+commons-jxpath,VariableTest.testRemovePathArrayElement,VariableTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testRemovePathArrayElement() {
+    // Remove array element - reassigns the new array to the var
+    context.getVariables().declareVariable(
+        ""temp"",
+        new String[] { ""temp1"", ""temp2"" });
+    context.removePath(""$temp[1]"");
+    assertEquals(
+        ""Remove array element"",
+        ""temp2"",
+        context.getValue(""$temp[1]""));
+}"
+commons-jxpath,JXPath172DynamicTest.testIssue172_propertyDoesNotExist_Lenient,JXPath172DynamicTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testIssue172_propertyDoesNotExist_Lenient()
+    {
+        final JXPathContext context = getContext(null, true);
+        final Object bRet = context.selectSingleNode(""unexisting"");
+        assertNull(bRet);
+
+        final Pointer pointer = context.getPointer(""unexisting"");
+        assertEquals(DynamicPropertyPointer.class, pointer.getClass());
+        assertNull(pointer.getValue());
+
+    }"
+commons-jxpath,JXPath172DynamicTest.testIssue172_propertyDoesNotExist_Lenient,JXPath172DynamicTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testIssue172_propertyDoesNotExist_Lenient()
+{
+    final JXPathContext context = getContext(null, true);
+    final Object bRet = context.selectSingleNode(""unexisting"");
+    assertNull(bRet);
+
+    final Pointer pointer = context.getPointer(""unexisting"");
+    assertEquals(DynamicPropertyPointer.class, pointer.getClass());
+    assertNull(pointer.getValue());
+
+}"
+commons-jxpath,ValueUtilsTest.testGetValueFromArray,ValueUtilsTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testGetValueFromArray() {
+        final Object data = new Object();
+        assertSame(data, ValueUtils.getValue(new Object[] {data}, 0));
+    }"
+commons-jxpath,ValueUtilsTest.testGetValueFromArray,ValueUtilsTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testGetValueFromArray() {
+    final Object data = new Object();
+    assertSame(data, ValueUtils.getValue(new Object[] {data}, 0));
+}"
+commons-jxpath,XMLPreserveSpaceTest.testNestedWithCommentsDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNestedWithCommentsDOM() {
+        doTest(""nested-with-comments"", DocumentContainer.MODEL_DOM, "" foo ;bar; baz "");
+    }"
+commons-jxpath,XMLPreserveSpaceTest.testNestedWithCommentsDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNestedWithCommentsDOM() {
+    doTest(""nested-with-comments"", DocumentContainer.MODEL_DOM, "" foo ;bar; baz "");
+}"
+commons-jxpath,JXPath177Test.testJx177_Union1,JXPath177Test,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testJx177_Union1()
+    {
+        doTest(""$__root/x/name|name"", ""X name"");
+
+    }"
+commons-jxpath,JXPath177Test.testJx177_Union1,JXPath177Test,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testJx177_Union1()
+{
+    doTest(""$__root/x/name|name"", ""X name"");
+
+}"
+commons-jxpath,BasicTypeConverterTest.testListToArray,BasicTypeConverterTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testListToArray() {
+        assertConversion(
+            Arrays.asList(new Integer[] { Integer.valueOf(1), Integer.valueOf(2)}),
+            String[].class,
+            Arrays.asList(new String[] { ""1"", ""2"" }));
+
+        assertConversion(
+            Arrays.asList(new String[] { ""1"", ""2"" }),
+            int[].class,
+            Arrays.asList(new Integer[] { Integer.valueOf(1), Integer.valueOf(2)}));
+    }"
+commons-jxpath,BasicTypeConverterTest.testListToArray,BasicTypeConverterTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testListToArray() {
+    assertConversion(
+        Arrays.asList(new Integer[] { Integer.valueOf(1), Integer.valueOf(2)}),
+        String[].class,
+        Arrays.asList(new String[] { ""1"", ""2"" }));
+
+    assertConversion(
+        Arrays.asList(new String[] { ""1"", ""2"" }),
+        int[].class,
+        Arrays.asList(new Integer[] { Integer.valueOf(1), Integer.valueOf(2)}));
+}"
+commons-jxpath,ExtensionFunctionTest.testAllocation,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testAllocation() {
+
+        // Allocate new object using the default constructor
+        assertXPathValue(context, ""string(test:new())"", ""foo=0; bar=null"");
+
+        // Allocate new object using PackageFunctions and class name
+        assertXPathValue(
+            context,
+            ""string(jxpathtest:TestFunctions.new())"",
+            ""foo=0; bar=null"");
+
+        // Allocate new object using a fully qualified class name
+        assertXPathValue(
+            context,
+            ""string("" + TestFunctions.class.getName() + "".new())"",
+            ""foo=0; bar=null"");
+
+        // Allocate new object using a custom constructor
+        assertXPathValue(
+            context,
+            ""string(test:new(3, 'baz'))"",
+            ""foo=3; bar=baz"");
+
+        // Allocate new object using a custom constructor - type conversion
+        assertXPathValue(context, ""string(test:new('3', 4))"", ""foo=3; bar=4.0"");
+
+        context.getVariables().declareVariable(""A"", ""baz"");
+        assertXPathValue(
+                context,
+                ""string(test:new(2, $A, false))"",
+                ""foo=2; bar=baz"");
+    }"
+commons-jxpath,ExtensionFunctionTest.testAllocation,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testAllocation() {
+
+    // Allocate new object using the default constructor
+    assertXPathValue(context, ""string(test:new())"", ""foo=0; bar=null"");
+
+    // Allocate new object using PackageFunctions and class name
+    assertXPathValue(
+        context,
+        ""string(jxpathtest:TestFunctions.new())"",
+        ""foo=0; bar=null"");
+
+    // Allocate new object using a fully qualified class name
+    assertXPathValue(
+        context,
+        ""string("" + TestFunctions.class.getName() + "".new())"",
+        ""foo=0; bar=null"");
+
+    // Allocate new object using a custom constructor
+    assertXPathValue(
+        context,
+        ""string(test:new(3, 'baz'))"",
+        ""foo=3; bar=baz"");
+
+    // Allocate new object using a custom constructor - type conversion
+    assertXPathValue(context, ""string(test:new('3', 4))"", ""foo=3; bar=4.0"");
+
+    context.getVariables().declareVariable(""A"", ""baz"");
+    assertXPathValue(
+            context,
+            ""string(test:new(2, $A, false))"",
+            ""foo=2; bar=baz"");
+}"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathAxisChild,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testLocationPathAxisChild() {
+        assertXPathExpression(""child::foo:bar"", LocationPath.class, ""foo:bar"");
+        assertXPathExpression(""foo:bar"", LocationPath.class);
+        assertXPathExpression(""/foo:bar"", LocationPath.class);
+        assertXPathExpression(""/foo/bar"", LocationPath.class);
+        assertXPathExpression(""*"", LocationPath.class);
+        assertXPathExpression(""foo:*"", LocationPath.class);
+    }"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathAxisChild,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testLocationPathAxisChild() {
+    assertXPathExpression(""child::foo:bar"", LocationPath.class, ""foo:bar"");
+    assertXPathExpression(""foo:bar"", LocationPath.class);
+    assertXPathExpression(""/foo:bar"", LocationPath.class);
+    assertXPathExpression(""/foo/bar"", LocationPath.class);
+    assertXPathExpression(""*"", LocationPath.class);
+    assertXPathExpression(""foo:*"", LocationPath.class);
+}"
+commons-jxpath,JXPathCompiledExpressionTest.testCoreOperationSum,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testCoreOperationSum() {
+        assertXPathExpression(""3 + 1 + 4"", CoreOperationAdd.class);
+        assertXPathExpression(""(3 + 1) + 4"", CoreOperationAdd.class, ""3 + 1 + 4"");
+        assertXPathExpression(""3 + (1 + 4)"", CoreOperationAdd.class, ""3 + 1 + 4"");
+        assertXPathExpression(""3 + -1"", CoreOperationAdd.class, ""3 + -1"");
+        assertXPathExpression(""2*-3 + -1"", CoreOperationAdd.class, ""2 * -3 + -1"");
+    }"
+commons-jxpath,JXPathCompiledExpressionTest.testCoreOperationSum,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testCoreOperationSum() {
+    assertXPathExpression(""3 + 1 + 4"", CoreOperationAdd.class);
+    assertXPathExpression(""(3 + 1) + 4"", CoreOperationAdd.class, ""3 + 1 + 4"");
+    assertXPathExpression(""3 + (1 + 4)"", CoreOperationAdd.class, ""3 + 1 + 4"");
+    assertXPathExpression(""3 + -1"", CoreOperationAdd.class, ""3 + -1"");
+    assertXPathExpression(""2*-3 + -1"", CoreOperationAdd.class, ""2 * -3 + -1"");
+}"
+commons-jxpath,JXPath172Test.testIssue172_propertyDoesNotExist_NotLenient,JXPath172Test,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testIssue172_propertyDoesNotExist_NotLenient()
+    {
+        final JXPathContext context = getContext(null, false);
+        try
+        {
+            final Object bRet = context.selectSingleNode(""unexisting"");
+            fail("" "" + bRet);
+        }
+        catch (final JXPathNotFoundException e)
+        {
+
+        }
+
+        try
+        {
+            final Pointer pointer = context.getPointer(""unexisting"");
+            fail("" "" + pointer);
+        }
+        catch (final JXPathNotFoundException e)
+        {
+
+        }
+
+        try
+        {
+            final Pointer pointer = context.getPointer(""value.unexisting"");
+            fail("" "" + pointer);
+        }
+        catch (final JXPathNotFoundException e)
+        {
+
+        }
+
+    }"
+commons-jxpath,JXPath172Test.testIssue172_propertyDoesNotExist_NotLenient,JXPath172Test,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testIssue172_propertyDoesNotExist_NotLenient()
+{
+    final JXPathContext context = getContext(null, false);
+    try
+    {
+        final Object bRet = context.selectSingleNode(""unexisting"");
+        fail("" "" + bRet);
+    }
+    catch (final JXPathNotFoundException e)
+    {
+
+    }
+
+    try
+    {
+        final Pointer pointer = context.getPointer(""unexisting"");
+        fail("" "" + pointer);
+    }
+    catch (final JXPathNotFoundException e)
+    {
+
+    }
+
+    try
+    {
+        final Pointer pointer = context.getPointer(""value.unexisting"");
+        fail("" "" + pointer);
+    }
+    catch (final JXPathNotFoundException e)
+    {
+
+    }
+
+}"
+commons-jxpath,XMLSpaceTest.testNestedDOM,XMLSpaceTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNestedDOM() {
+        doTest(""nested"", DocumentContainer.MODEL_DOM, ""foo;bar; baz "");
+    }"
+commons-jxpath,XMLSpaceTest.testNestedDOM,XMLSpaceTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNestedDOM() {
+    doTest(""nested"", DocumentContainer.MODEL_DOM, ""foo;bar; baz "");
+}"
+commons-jxpath,ValueUtilsTest.testGetValueFromSet,ValueUtilsTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testGetValueFromSet() {
+        final Object data = new Object();
+        final Set dataSet = new HashSet();
+        dataSet.add(data);
+        assertSame(data, ValueUtils.getValue(dataSet, 0));
+    }"
+commons-jxpath,ValueUtilsTest.testGetValueFromSet,ValueUtilsTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testGetValueFromSet() {
+    final Object data = new Object();
+    final Set dataSet = new HashSet();
+    dataSet.add(data);
+    assertSame(data, ValueUtils.getValue(dataSet, 0));
+}"
+commons-jxpath,VariableTest.testCreatePathExpandCollection,VariableTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testCreatePathExpandCollection() {
+        context.getVariables().declareVariable(
+            ""array"",
+            new String[] { ""Value1"" });
+
+        // Does not involve factory at all - just expands the collection
+        assertXPathCreatePath(context, ""$array[2]"", """", ""$array[2]"");
+
+        // Make sure it is still the same array
+        assertEquals(
+            ""Created <"" + ""$array[1]"" + "">"",
+            ""Value1"",
+            context.getValue(""$array[1]""));
+    }"
+commons-jxpath,VariableTest.testCreatePathExpandCollection,VariableTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testCreatePathExpandCollection() {
+    context.getVariables().declareVariable(
+        ""array"",
+        new String[] { ""Value1"" });
+
+    // Does not involve factory at all - just expands the collection
+    assertXPathCreatePath(context, ""$array[2]"", """", ""$array[2]"");
+
+    // Make sure it is still the same array
+    assertEquals(
+        ""Created <"" + ""$array[1]"" + "">"",
+        ""Value1"",
+        context.getValue(""$array[1]""));
+}"
+commons-jxpath,ExtensionFunctionTest.testNodeSetReturn,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNodeSetReturn() {
+        assertXPathValueIterator(
+            context,
+            ""test:nodeSet()/name"",
+            list(""Name 1"", ""Name 2""));
+
+        assertXPathValueIterator(
+            context,
+            ""test:nodeSet()"",
+            list(testBean.getBeans()[0], testBean.getBeans()[1]));
+
+        assertXPathPointerIterator(
+            context,
+            ""test:nodeSet()/name"",
+            list(""/beans[1]/name"", ""/beans[2]/name""));
+
+        assertXPathValueAndPointer(
+            context,
+            ""test:nodeSet()/name"",
+            ""Name 1"",
+            ""/beans[1]/name"");
+
+        assertXPathValueAndPointer(
+            context,
+            ""test:nodeSet()/@name"",
+            ""Name 1"",
+            ""/beans[1]/@name"");
+
+        assertEquals(2, ((Number) context.getValue(""count(test:nodeSet())"")).intValue());
+
+        assertXPathValue(context, ""test:nodeSet()"", testBean.getBeans()[0]);
+    }"
+commons-jxpath,ExtensionFunctionTest.testNodeSetReturn,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNodeSetReturn() {
+    assertXPathValueIterator(
+        context,
+        ""test:nodeSet()/name"",
+        list(""Name 1"", ""Name 2""));
+
+    assertXPathValueIterator(
+        context,
+        ""test:nodeSet()"",
+        list(testBean.getBeans()[0], testBean.getBeans()[1]));
+
+    assertXPathPointerIterator(
+        context,
+        ""test:nodeSet()/name"",
+        list(""/beans[1]/name"", ""/beans[2]/name""));
+
+    assertXPathValueAndPointer(
+        context,
+        ""test:nodeSet()/name"",
+        ""Name 1"",
+        ""/beans[1]/name"");
+
+    assertXPathValueAndPointer(
+        context,
+        ""test:nodeSet()/@name"",
+        ""Name 1"",
+        ""/beans[1]/@name"");
+
+    assertEquals(2, ((Number) context.getValue(""count(test:nodeSet())"")).intValue());
+
+    assertXPathValue(context, ""test:nodeSet()"", testBean.getBeans()[0]);
+}"
+commons-jxpath,JXPathCompiledExpressionTest.testCoreOperationNotEqual,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testCoreOperationNotEqual() {
+        assertXPathExpression(""2 != 4"", CoreOperationNotEqual.class);
+        assertXPathExpression(""2 + 1 != 3"", CoreOperationNotEqual.class);
+    }"
+commons-jxpath,JXPathCompiledExpressionTest.testCoreOperationNotEqual,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testCoreOperationNotEqual() {
+    assertXPathExpression(""2 != 4"", CoreOperationNotEqual.class);
+    assertXPathExpression(""2 + 1 != 3"", CoreOperationNotEqual.class);
+}"
+commons-jxpath,JXPath151Test.testMapValueEquality,JXPath151Test,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testMapValueEquality() {
+        assertXPathValue(context, ""map/b != map/a"", Boolean.TRUE);
+        assertXPathValue(context, ""map/a != map/b"", Boolean.TRUE);
+        assertXPathValue(context, ""map/a != map/c"", Boolean.FALSE);
+        assertXPathValue(context, ""map/a = map/b"", Boolean.FALSE);
+        assertXPathValue(context, ""map/a = map/c"", Boolean.TRUE);
+        assertXPathValue(context, ""not(map/a = map/b)"", Boolean.TRUE);
+        assertXPathValue(context, ""not(map/a = map/c)"", Boolean.FALSE);
+    }"
+commons-jxpath,JXPath151Test.testMapValueEquality,JXPath151Test,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testMapValueEquality() {
+    assertXPathValue(context, ""map/b != map/a"", Boolean.TRUE);
+    assertXPathValue(context, ""map/a != map/b"", Boolean.TRUE);
+    assertXPathValue(context, ""map/a != map/c"", Boolean.FALSE);
+    assertXPathValue(context, ""map/a = map/b"", Boolean.FALSE);
+    assertXPathValue(context, ""map/a = map/c"", Boolean.TRUE);
+    assertXPathValue(context, ""not(map/a = map/b)"", Boolean.TRUE);
+    assertXPathValue(context, ""not(map/a = map/c)"", Boolean.FALSE);
+}"
+commons-jxpath,MixedModelTest.testBeanMap,MixedModelTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testBeanMap() {
+        assertXPathValueAndPointer(
+            context,
+            ""map/string"",
+            ""string"",
+            ""/map[@name='string']"");
+    }"
+commons-jxpath,MixedModelTest.testBeanMap,MixedModelTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testBeanMap() {
+    assertXPathValueAndPointer(
+        context,
+        ""map/string"",
+        ""string"",
+        ""/map[@name='string']"");
+}"
+commons-jxpath,XMLPreserveSpaceTest.testNestedWithCommentsJDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNestedWithCommentsJDOM() {
+        doTest(""nested-with-comments"", DocumentContainer.MODEL_JDOM, "" foo ;bar; baz "");
+    }"
+commons-jxpath,XMLPreserveSpaceTest.testNestedWithCommentsJDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNestedWithCommentsJDOM() {
+    doTest(""nested-with-comments"", DocumentContainer.MODEL_JDOM, "" foo ;bar; baz "");
+}"
+commons-jxpath,DynamicPropertiesModelTest.testSetPrimitiveValue,DynamicPropertiesModelTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testSetPrimitiveValue() {
+        assertXPathSetValue(context, ""map/Key1"", Integer.valueOf(6));
+    }"
+commons-jxpath,DynamicPropertiesModelTest.testSetPrimitiveValue,DynamicPropertiesModelTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testSetPrimitiveValue() {
+    assertXPathSetValue(context, ""map/Key1"", Integer.valueOf(6));
+}"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathAxisAttribute,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testLocationPathAxisAttribute() {
+        assertXPathExpression(""attribute::foo:bar"", LocationPath.class, ""@foo:bar"");
+        assertXPathExpression(""@foo:bar"", LocationPath.class);
+        assertXPathExpression(""../@foo:bar"", LocationPath.class);
+        assertXPathExpression(""@*"", LocationPath.class);
+        assertXPathExpression(""@*[last()]"", LocationPath.class);
+    }"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathAxisAttribute,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testLocationPathAxisAttribute() {
+    assertXPathExpression(""attribute::foo:bar"", LocationPath.class, ""@foo:bar"");
+    assertXPathExpression(""@foo:bar"", LocationPath.class);
+    assertXPathExpression(""../@foo:bar"", LocationPath.class);
+    assertXPathExpression(""@*"", LocationPath.class);
+    assertXPathExpression(""@*[last()]"", LocationPath.class);
+}"
+commons-jxpath,CoreOperationTest.testNodeSetOperations,CoreOperationTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNodeSetOperations() {
+        assertXPathValue(context, ""$array > 0"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array >= 0"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array = 0"", Boolean.FALSE, Boolean.class);
+        assertXPathValue(context, ""$array = 0.25"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array = 0.5"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array = 0.50000"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array = 0.75"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array < 1"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array <= 1"", Boolean.TRUE, Boolean.class);
+        assertXPathValue(context, ""$array = 1"", Boolean.FALSE, Boolean.class);
+        assertXPathValue(context, ""$array > 1"", Boolean.FALSE, Boolean.class);
+        assertXPathValue(context, ""$array < 0"", Boolean.FALSE, Boolean.class);
+    }"
+commons-jxpath,CoreOperationTest.testNodeSetOperations,CoreOperationTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNodeSetOperations() {
+    assertXPathValue(context, ""$array > 0"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array >= 0"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array = 0"", Boolean.FALSE, Boolean.class);
+    assertXPathValue(context, ""$array = 0.25"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array = 0.5"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array = 0.50000"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array = 0.75"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array < 1"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array <= 1"", Boolean.TRUE, Boolean.class);
+    assertXPathValue(context, ""$array = 1"", Boolean.FALSE, Boolean.class);
+    assertXPathValue(context, ""$array > 1"", Boolean.FALSE, Boolean.class);
+    assertXPathValue(context, ""$array < 0"", Boolean.FALSE, Boolean.class);
+}"
+commons-jxpath,ExtensionFunctionTest.testEstablishNodeSetBaseline,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testEstablishNodeSetBaseline() {
+        assertXPathValue(
+            context,
+            ""test:isInstance(//strings, $List.class)"",
+            Boolean.TRUE);
+        assertXPathValue(
+            context,
+            ""test:isInstance(//strings, $NodeSet.class)"",
+            Boolean.FALSE);
+    }"
+commons-jxpath,ExtensionFunctionTest.testEstablishNodeSetBaseline,ExtensionFunctionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testEstablishNodeSetBaseline() {
+    assertXPathValue(
+        context,
+        ""test:isInstance(//strings, $List.class)"",
+        Boolean.TRUE);
+    assertXPathValue(
+        context,
+        ""test:isInstance(//strings, $NodeSet.class)"",
+        Boolean.FALSE);
+}"
+commons-jxpath,XMLPreserveSpaceTest.testNestedJDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testNestedJDOM() {
+        doTest(""nested"", DocumentContainer.MODEL_JDOM, "" foo ;bar; baz "");
+    }"
+commons-jxpath,XMLPreserveSpaceTest.testNestedJDOM,XMLPreserveSpaceTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testNestedJDOM() {
+    doTest(""nested"", DocumentContainer.MODEL_JDOM, "" foo ;bar; baz "");
+}"
+commons-jxpath,StressTest.testThreads,StressTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testThreads() throws Throwable {
+        context = JXPathContext.newContext(null, Double.valueOf(100));
+        final Thread[] threadArray = new Thread[THREAD_COUNT];
+        for (int i = 0; i < THREAD_COUNT; i++) {
+            threadArray[i] = new Thread(new StressRunnable());
+        }
+
+        for (final Thread element : threadArray) {
+            element.start();
+        }
+
+        for (final Thread element : threadArray) {
+            try {
+                element.join();
+            }
+            catch (final InterruptedException e) {
+                assertTrue(""Interrupted"", false);
+            }
+        }
+
+        if (exception != null) {
+            throw exception;
+        }
+        assertEquals(""Test count"", THREAD_COUNT * THREAD_DURATION, count);
+    }"
+commons-jxpath,StressTest.testThreads,StressTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testThreads() throws Throwable {
+    context = JXPathContext.newContext(null, Double.valueOf(100));
+    final Thread[] threadArray = new Thread[THREAD_COUNT];
+    for (int i = 0; i < THREAD_COUNT; i++) {
+        threadArray[i] = new Thread(new StressRunnable());
+    }
+
+    for (final Thread element : threadArray) {
+        element.start();
+    }
+
+    for (final Thread element : threadArray) {
+        try {
+            element.join();
+        }
+        catch (final InterruptedException e) {
+            assertTrue(""Interrupted"", false);
+        }
+    }
+
+    if (exception != null) {
+        throw exception;
+    }
+    assertEquals(""Test count"", THREAD_COUNT * THREAD_DURATION, count);
+}"
+commons-jxpath,ContainerModelTest.testContainerRootWithCollection,ContainerModelTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testContainerRootWithCollection() {
+        final ArrayContainer container = new ArrayContainer();
+        final String[] array = (String[]) container.getValue();
+
+        final JXPathContext context = JXPathContext.newContext(container);
+        context.getVariables().declareVariable(""list"", container);
+
+        assertXPathValueAndPointer(context, ""/"", array, ""/"");
+        assertXPathValueAndPointer(context, ""/.[1]"", ""foo"", ""/.[1]"");
+        assertXPathValueAndPointer(context, ""/.[2]"", ""bar"", ""/.[2]"");
+
+        assertXPathSetValue(context, ""/.[1]"", ""baz"");
+        assertEquals(""Checking setValue(index)"", ""baz"", array[0]);    }"
+commons-jxpath,ContainerModelTest.testContainerRootWithCollection,ContainerModelTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testContainerRootWithCollection() {
+    final ArrayContainer container = new ArrayContainer();
+    final String[] array = (String[]) container.getValue();
+
+    final JXPathContext context = JXPathContext.newContext(container);
+    context.getVariables().declareVariable(""list"", container);
+
+    assertXPathValueAndPointer(context, ""/"", array, ""/"");
+    assertXPathValueAndPointer(context, ""/.[1]"", ""foo"", ""/.[1]"");
+    assertXPathValueAndPointer(context, ""/.[2]"", ""bar"", ""/.[2]"");
+
+    assertXPathSetValue(context, ""/.[1]"", ""baz"");
+    assertEquals(""Checking setValue(index)"", ""baz"", array[0]);    }"
+commons-jxpath,MixedModelTest.testIterateVector,MixedModelTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testIterateVector() {
+        final Map map = new HashMap();
+        final Vector vec = new Vector();
+        vec.add(new HashMap());
+        vec.add(new HashMap());
+
+        map.put(""vec"", vec);
+        final JXPathContext context = JXPathContext.newContext(map);
+        assertXPathPointerIterator(
+            context,
+            ""/vec"",
+            list(""/.[@name='vec'][1]"", ""/.[@name='vec'][2]""));
+    }"
+commons-jxpath,MixedModelTest.testIterateVector,MixedModelTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testIterateVector() {
+    final Map map = new HashMap();
+    final Vector vec = new Vector();
+    vec.add(new HashMap());
+    vec.add(new HashMap());
+
+    map.put(""vec"", vec);
+    final JXPathContext context = JXPathContext.newContext(map);
+    assertXPathPointerIterator(
+        context,
+        ""/vec"",
+        list(""/.[@name='vec'][1]"", ""/.[@name='vec'][2]""));
+}"
+commons-jxpath,VariableTest.testCreatePathAndSetValueDeclVarSetCollectionElementProperty,VariableTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testCreatePathAndSetValueDeclVarSetCollectionElementProperty() {
+        // Calls factory.declareVariable(""testArray"").
+        // The factory should create a collection of TestBeans.
+        // Then calls factory.createObject(..., collection, ""testArray"", 1).
+        // That one should produce an instance of TestBean and
+        // put it in the collection at index 1.
+        assertXPathCreatePathAndSetValue(
+            context,
+            ""$testArray[2]/boolean"",
+            Boolean.TRUE,
+            ""$testArray[2]/boolean"");
+    }"
+commons-jxpath,VariableTest.testCreatePathAndSetValueDeclVarSetCollectionElementProperty,VariableTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testCreatePathAndSetValueDeclVarSetCollectionElementProperty() {
+    // Calls factory.declareVariable(""testArray"").
+    // The factory should create a collection of TestBeans.
+    // Then calls factory.createObject(..., collection, ""testArray"", 1).
+    // That one should produce an instance of TestBean and
+    // put it in the collection at index 1.
+    assertXPathCreatePathAndSetValue(
+        context,
+        ""$testArray[2]/boolean"",
+        Boolean.TRUE,
+        ""$testArray[2]/boolean"");
+}"
+commons-jxpath,ExceptionHandlerTest.testHandleBarBaz,ExceptionHandlerTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testHandleBarBaz() throws Exception {
+        try {
+            context.getValue(""bar/baz"");
+            fail(""expected Throwable"");
+        } catch (Throwable t) {
+            while (t != null) {
+                if (""baz unavailable"".equals(t.getMessage())) {
+                    return;
+                }
+                t = t.getCause();
+            }
+            fail(""expected \""baz unavailable\"" in throwable chain"");
+        }
+    }"
+commons-jxpath,ExceptionHandlerTest.testHandleBarBaz,ExceptionHandlerTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testHandleBarBaz() throws Exception {
+    try {
+        context.getValue(""bar/baz"");
+        fail(""expected Throwable"");
+    } catch (Throwable t) {
+        while (t != null) {
+            if (""baz unavailable"".equals(t.getMessage())) {
+                return;
+            }
+            t = t.getCause();
+        }
+        fail(""expected \""baz unavailable\"" in throwable chain"");
+    }
+}"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathNodeTest,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testLocationPathNodeTest() {
+        assertXPathExpression(""node()"", LocationPath.class);
+        assertXPathExpression(""text()"", LocationPath.class);
+        assertXPathExpression(""comment()"", LocationPath.class);
+        assertXPathExpression(""processing-instruction()"", LocationPath.class);
+        assertXPathExpression(""processing-instruction('test')"", LocationPath.class);
+    }"
+commons-jxpath,JXPathCompiledExpressionTest.testLocationPathNodeTest,JXPathCompiledExpressionTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testLocationPathNodeTest() {
+    assertXPathExpression(""node()"", LocationPath.class);
+    assertXPathExpression(""text()"", LocationPath.class);
+    assertXPathExpression(""comment()"", LocationPath.class);
+    assertXPathExpression(""processing-instruction()"", LocationPath.class);
+    assertXPathExpression(""processing-instruction('test')"", LocationPath.class);
+}"
+commons-jxpath,MixedModelTest.testVarElement,MixedModelTest,"not_flagged(NonDex,10 seeds)",indented,False,"    @Test
+    public void testVarElement() {
+        assertXPathValueAndPointer(
+            context,
+            ""$element/location/address/city"",
+            ""Fruit Market"",
+            ""$element/location[2]/address[1]/city[1]"");
+    }"
+commons-jxpath,MixedModelTest.testVarElement,MixedModelTest,"not_flagged(NonDex,10 seeds)",dedented,False,"@Test
+public void testVarElement() {
+    assertXPathValueAndPointer(
+        context,
+        ""$element/location/address/city"",
+        ""Fruit Market"",
+        ""$element/location[2]/address[1]/city[1]"");
+}"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithTwo,AISMessageFactoryTest,OD(iDFlakies),indented,False,"    @Test
+    public void testCreateWithTwo() {
+        AISMessage msg = amf.create(split1, split2);
+        assertTrue(msg instanceof AISMessage05);
+        assertEquals(5, msg.getMessageType());
+    }"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithTwo,AISMessageFactoryTest,OD(iDFlakies),dedented,False,"@Test
+public void testCreateWithTwo() {
+    AISMessage msg = amf.create(split1, split2);
+    assertTrue(msg instanceof AISMessage05);
+    assertEquals(5, msg.getMessageType());
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testSequenceListenerWithIncorrectOrder() {
+
+        SequenceListener sl = new SequenceListener();
+
+        sl.sentenceRead(AIS_05_2);
+        assertNull(sl.received);
+
+        sl.sentenceRead(AIS_05_1);
+        assertNull(sl.received);
+
+        sl.sentenceRead(AIS_05_2);
+        assertEquals(sl.received.toString(), MSG_05.toString());
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testSequenceListenerWithIncorrectOrder() {
+
+    SequenceListener sl = new SequenceListener();
+
+    sl.sentenceRead(AIS_05_2);
+    assertNull(sl.received);
+
+    sl.sentenceRead(AIS_05_1);
+    assertNull(sl.received);
+
+    sl.sentenceRead(AIS_05_2);
+    assertEquals(sl.received.toString(), MSG_05.toString());
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListenerDefaultConstructorThrows,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testGenericsListenerDefaultConstructorThrows() {
+        try {
+            GenericsListener<Integer, AISMessage01> gl = new GenericsListener<>();
+            fail(""exception not thrown, resolved to "" + gl.messageType);
+        } catch (IllegalStateException ise) {
+            assertEquals(""Cannot resolve generic type <T>, use constructor with Class<T> param."", ise.getMessage());
+        } catch (Exception e) {
+            fail(""unexpected exception thrown: "" + e.getMessage());
+        }
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListenerDefaultConstructorThrows,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testGenericsListenerDefaultConstructorThrows() {
+    try {
+        GenericsListener<Integer, AISMessage01> gl = new GenericsListener<>();
+        fail(""exception not thrown, resolved to "" + gl.messageType);
+    } catch (IllegalStateException ise) {
+        assertEquals(""Cannot resolve generic type <T>, use constructor with Class<T> param."", ise.getMessage());
+    } catch (Exception e) {
+        fail(""unexpected exception thrown: "" + e.getMessage());
+    }
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListener,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testGenericsListener() {
+
+        GenericsListener<Integer, AISMessage01> gl = new GenericsListener<>(AISMessage01.class);
+        gl.sentenceRead(AIS_01);
+
+        assertEquals(gl.received.toString(), MSG_01.toString());
+        assertEquals(""1"", gl.dummy(1));
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testGenericsListener,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testGenericsListener() {
+
+    GenericsListener<Integer, AISMessage01> gl = new GenericsListener<>(AISMessage01.class);
+    gl.sentenceRead(AIS_01);
+
+    assertEquals(gl.received.toString(), MSG_01.toString());
+    assertEquals(""1"", gl.dummy(1));
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithMixedOrder,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testSequenceListenerWithMixedOrder() {
+
+        SequenceListener sl = new SequenceListener();
+
+        sl.sentenceRead(AIS_05_1);
+        assertNull(sl.received);
+
+        sl.sentenceRead(AIS_01);
+        assertNull(sl.received);
+
+        sl.sentenceRead(AIS_05_2);
+        assertNull(sl.received);
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithMixedOrder,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testSequenceListenerWithMixedOrder() {
+
+    SequenceListener sl = new SequenceListener();
+
+    sl.sentenceRead(AIS_05_1);
+    assertNull(sl.received);
+
+    sl.sentenceRead(AIS_01);
+    assertNull(sl.received);
+
+    sl.sentenceRead(AIS_05_2);
+    assertNull(sl.received);
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testConstructor,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testConstructor() {
+
+        BasicListener bl = new BasicListener();
+
+        assertNull(bl.received);
+        assertEquals(bl.messageType, AISMessage01.class);
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testConstructor,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testConstructor() {
+
+    BasicListener bl = new BasicListener();
+
+    assertNull(bl.received);
+    assertEquals(bl.messageType, AISMessage01.class);
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testOnMessageWithExpectedMessage,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testOnMessageWithExpectedMessage() {
+
+        BasicListener bl = new BasicListener();
+
+        bl.sentenceRead(AIS_01);
+        assertEquals(bl.received.toString(), MSG_01.toString());
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testOnMessageWithExpectedMessage,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testOnMessageWithExpectedMessage() {
+
+    BasicListener bl = new BasicListener();
+
+    bl.sentenceRead(AIS_01);
+    assertEquals(bl.received.toString(), MSG_01.toString());
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListener,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testSequenceListener() {
+
+        SequenceListener sl = new SequenceListener();
+
+        sl.sentenceRead(AIS_05_1);
+        assertNull(sl.received);
+
+        sl.sentenceRead(AIS_05_2);
+        assertEquals(sl.received.toString(), MSG_05.toString());
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListener,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testSequenceListener() {
+
+    SequenceListener sl = new SequenceListener();
+
+    sl.sentenceRead(AIS_05_1);
+    assertNull(sl.received);
+
+    sl.sentenceRead(AIS_05_2);
+    assertEquals(sl.received.toString(), MSG_05.toString());
+}"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreate,AISMessageFactoryTest,OD(iDFlakies),indented,False,"    @Test
+    public void testCreate() {
+        AISMessage msg = amf.create(single);
+        assertTrue(msg instanceof AISMessage01);
+        assertEquals(1, msg.getMessageType());
+    }"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreate,AISMessageFactoryTest,OD(iDFlakies),dedented,False,"@Test
+public void testCreate() {
+    AISMessage msg = amf.create(single);
+    assertTrue(msg instanceof AISMessage01);
+    assertEquals(1, msg.getMessageType());
+}"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithIncorrectOrder,AISMessageFactoryTest,OD(iDFlakies),indented,False,"    @Test
+    public void testCreateWithIncorrectOrder() {
+        try {
+            amf.create(split2, split1);
+            fail(""AISMessageFactory didn't throw on incorrect order"");
+        } catch (IllegalArgumentException iae) {
+            assertEquals(""Incorrect order of AIS sentences"", iae.getMessage());
+        } catch (Exception e) {
+            fail(""Unexpected exception thrown from AISMessageFactory"");
+        }
+    }"
+marine-api,net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithIncorrectOrder,AISMessageFactoryTest,OD(iDFlakies),dedented,False,"@Test
+public void testCreateWithIncorrectOrder() {
+    try {
+        amf.create(split2, split1);
+        fail(""AISMessageFactory didn't throw on incorrect order"");
+    } catch (IllegalArgumentException iae) {
+        assertEquals(""Incorrect order of AIS sentences"", iae.getMessage());
+    } catch (Exception e) {
+        fail(""Unexpected exception thrown from AISMessageFactory"");
+    }
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testParametrizedConstructor,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testParametrizedConstructor() {
+
+        ExtendedBasicListener ebl = new ExtendedBasicListener();
+
+        assertNull(ebl.get());
+        assertEquals(ebl.messageType, AISMessage01.class);
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testParametrizedConstructor,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testParametrizedConstructor() {
+
+    ExtendedBasicListener ebl = new ExtendedBasicListener();
+
+    assertNull(ebl.get());
+    assertEquals(ebl.messageType, AISMessage01.class);
+}"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testBasicListenerWithUnexpectedMessage,AbstractAISMessageListenerTest,OD(iDFlakies),indented,False,"    @Test
+    public void testBasicListenerWithUnexpectedMessage() {
+
+        BasicListener bl = new BasicListener();
+        bl.sentenceRead(AIS_05_1);
+        bl.sentenceRead(AIS_05_2);
+
+        assertNull(bl.received);
+    }"
+marine-api,net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testBasicListenerWithUnexpectedMessage,AbstractAISMessageListenerTest,OD(iDFlakies),dedented,False,"@Test
+public void testBasicListenerWithUnexpectedMessage() {
+
+    BasicListener bl = new BasicListener();
+    bl.sentenceRead(AIS_05_1);
+    bl.sentenceRead(AIS_05_2);
+
+    assertNull(bl.received);
+}"
+marine-api,VDRTest.testSetSpeed,VDRTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetSpeed() {
+		final double speed = 2.124;
+		empty.setSpeed(speed);
+		assertEquals(speed, empty.getSpeed(), 0.1);
+	}"
+marine-api,VDRTest.testSetSpeed,VDRTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetSpeed() {
+	final double speed = 2.124;
+	empty.setSpeed(speed);
+	assertEquals(speed, empty.getSpeed(), 0.1);
+}"
+marine-api,SentenceFactoryTest.testCreateEmptyParserWithSentenceId,SentenceFactoryTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testCreateEmptyParserWithSentenceId() {
+		for (SentenceId id : SentenceId.values()) {
+			Sentence s = instance.createParser(TalkerId.ST, id);
+			assertNotNull(s);
+			assertTrue(s instanceof Sentence);
+			assertTrue(s instanceof SentenceParser);
+			assertEquals(TalkerId.ST, s.getTalkerId());
+			assertEquals(id.name(), s.getSentenceId());
+		}
+	}"
+marine-api,SentenceFactoryTest.testCreateEmptyParserWithSentenceId,SentenceFactoryTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testCreateEmptyParserWithSentenceId() {
+	for (SentenceId id : SentenceId.values()) {
+		Sentence s = instance.createParser(TalkerId.ST, id);
+		assertNotNull(s);
+		assertTrue(s instanceof Sentence);
+		assertTrue(s instanceof SentenceParser);
+		assertEquals(TalkerId.ST, s.getTalkerId());
+		assertEquals(id.name(), s.getSentenceId());
+	}
+}"
+marine-api,BODTest.testSetDestinationWaypointId,BODTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetDestinationWaypointId() {
+		try {
+			bod.setDestinationWaypointId(""TIISKERI"");
+			assertEquals(""TIISKERI"", bod.getDestinationWaypointId());
+		} catch (Exception e) {
+			fail(e.getMessage());
+		}
+	}"
+marine-api,BODTest.testSetDestinationWaypointId,BODTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetDestinationWaypointId() {
+	try {
+		bod.setDestinationWaypointId(""TIISKERI"");
+		assertEquals(""TIISKERI"", bod.getDestinationWaypointId());
+	} catch (Exception e) {
+		fail(e.getMessage());
+	}
+}"
+marine-api,GSTTest.testSetLongitudeError,GSTTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetLongitudeError() {
+		gst.setLongitudeError(0.011);
+		assertEquals(0.011, gst.getLongitudeError(), 0.001);
+	}"
+marine-api,GSTTest.testSetLongitudeError,GSTTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetLongitudeError() {
+	gst.setLongitudeError(0.011);
+	assertEquals(0.011, gst.getLongitudeError(), 0.001);
+}"
+marine-api,AISPositionReportParserTest.getTrueHeading,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void getTrueHeading() throws Exception {
+        assertEquals(41, msg.getTrueHeading());
+    }"
+marine-api,AISPositionReportParserTest.getTrueHeading,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void getTrueHeading() throws Exception {
+    assertEquals(41, msg.getTrueHeading());
+}"
+marine-api,TXTTest.testSetMessageIndex,TXTTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testSetMessageIndex() {
+        empty.setMessageIndex(1);
+        assertEquals(1, empty.getMessageIndex());
+    }"
+marine-api,TXTTest.testSetMessageIndex,TXTTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetMessageIndex() {
+    empty.setMessageIndex(1);
+    assertEquals(1, empty.getMessageIndex());
+}"
+marine-api,AISMessageParserTest.testGetMMSI,AISMessageParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testGetMMSI() {
+        assertEquals(244670316, parser.getMMSI());
+    }"
+marine-api,AISMessageParserTest.testGetMMSI,AISMessageParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testGetMMSI() {
+    assertEquals(244670316, parser.getMMSI());
+}"
+marine-api,VTGTest.testSetTrueCourseWithNegativeValue,VTGTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetTrueCourseWithNegativeValue() {
+		try {
+			vtg.setTrueCourse(-0.001);
+			fail(""Did not throw exception"");
+		} catch (IllegalArgumentException e) {
+			assertTrue(e.getMessage().contains(""0..360""));
+		} catch (Exception e) {
+			fail(e.getMessage());
+		}
+	}"
+marine-api,VTGTest.testSetTrueCourseWithNegativeValue,VTGTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetTrueCourseWithNegativeValue() {
+	try {
+		vtg.setTrueCourse(-0.001);
+		fail(""Did not throw exception"");
+	} catch (IllegalArgumentException e) {
+		assertTrue(e.getMessage().contains(""0..360""));
+	} catch (Exception e) {
+		fail(e.getMessage());
+	}
+}"
+marine-api,SentenceValidatorTest.testIsValidWithShortProprietaryId,SentenceValidatorTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testIsValidWithShortProprietaryId() {
+		String str = ""$PUBX,03,GT{,ID,s,AZM,EL,SN,LK},"";
+		assertTrue(SentenceValidator.isSentence(str));
+		assertTrue(SentenceValidator.isValid(str));
+	}"
+marine-api,SentenceValidatorTest.testIsValidWithShortProprietaryId,SentenceValidatorTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testIsValidWithShortProprietaryId() {
+	String str = ""$PUBX,03,GT{,ID,s,AZM,EL,SN,LK},"";
+	assertTrue(SentenceValidator.isSentence(str));
+	assertTrue(SentenceValidator.isValid(str));
+}"
+marine-api,HDGTest.testGetVariation,HDGTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testGetVariation() {
+		// 1.2 degrees west -> -1.2
+		assertEquals(-1.2, hdg.getVariation(), 0.1);
+	}"
+marine-api,HDGTest.testGetVariation,HDGTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testGetVariation() {
+	// 1.2 degrees west -> -1.2
+	assertEquals(-1.2, hdg.getVariation(), 0.1);
+}"
+marine-api,MWVTest.testSetTrue,MWVTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetTrue() {
+		assertTrue(mwv.isTrue());
+		mwv.setTrue(false);
+		assertFalse(mwv.isTrue());
+	}"
+marine-api,MWVTest.testSetTrue,MWVTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetTrue() {
+	assertTrue(mwv.isTrue());
+	mwv.setTrue(false);
+	assertFalse(mwv.isTrue());
+}"
+marine-api,RPMTest.testRPMParserString,RPMTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testRPMParserString() {
+		assertEquals(TalkerId.II, rpm.getTalkerId());
+		assertEquals(""RPM"", rpm.getSentenceId());
+		assertEquals(5, rpm.getFieldCount());
+	}"
+marine-api,RPMTest.testRPMParserString,RPMTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testRPMParserString() {
+	assertEquals(TalkerId.II, rpm.getTalkerId());
+	assertEquals(""RPM"", rpm.getSentenceId());
+	assertEquals(5, rpm.getFieldCount());
+}"
+marine-api,AISPositionReportParserTest.hasLatitude,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void hasLatitude() {
+        assertEquals(true, msg.hasLatitude());
+    }"
+marine-api,AISPositionReportParserTest.hasLatitude,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void hasLatitude() {
+    assertEquals(true, msg.hasLatitude());
+}"
+marine-api,HDTTest.testSetHeading,HDTTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetHeading() {
+		hdt.setHeading(123.45);
+		assertEquals(123.5, hdt.getHeading(), 0.1);
+	}"
+marine-api,HDTTest.testSetHeading,HDTTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetHeading() {
+	hdt.setHeading(123.45);
+	assertEquals(123.5, hdt.getHeading(), 0.1);
+}"
+marine-api,MHUTest.testSetDewPoint,MHUTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testSetDewPoint() throws Exception {
+        mhu.setDewPoint(1.2356);
+        assertEquals(1.2, mhu.getDewPoint(), 0.1);
+    }"
+marine-api,MHUTest.testSetDewPoint,MHUTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetDewPoint() throws Exception {
+    mhu.setDewPoint(1.2356);
+    assertEquals(1.2, mhu.getDewPoint(), 0.1);
+}"
+marine-api,GSVTest.testGetSatelliteCount,GSVTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testGetSatelliteCount() {
+		assertEquals(12, gsv.getSatelliteCount());
+	}"
+marine-api,GSVTest.testGetSatelliteCount,GSVTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testGetSatelliteCount() {
+	assertEquals(12, gsv.getSatelliteCount());
+}"
+marine-api,SentenceFactoryTest.testListParsers,SentenceFactoryTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testListParsers() {
+		List<String> types = instance.listParsers();
+		assertEquals(SentenceId.values().length, types.size());
+		for (SentenceId id : SentenceId.values()) {
+			assertTrue(types.contains(id.name()));
+		}
+	}"
+marine-api,SentenceFactoryTest.testListParsers,SentenceFactoryTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testListParsers() {
+	List<String> types = instance.listParsers();
+	assertEquals(SentenceId.values().length, types.size());
+	for (SentenceId id : SentenceId.values()) {
+		assertTrue(types.contains(id.name()));
+	}
+}"
+marine-api,SentenceParserTest.testGetSentenceId,SentenceParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testGetSentenceId() {
+		SentenceId sid = SentenceId.valueOf(instance.getSentenceId());
+		assertEquals(SentenceId.RMC, sid);
+	}"
+marine-api,SentenceParserTest.testGetSentenceId,SentenceParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testGetSentenceId() {
+	SentenceId sid = SentenceId.valueOf(instance.getSentenceId());
+	assertEquals(SentenceId.RMC, sid);
+}"
+marine-api,DateTest.testSetYearNegative,DateTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetYearNegative() {
+		try {
+			instance.setYear(-1);
+			fail(""Did not throw IllegalArgumentException"");
+		} catch (IllegalArgumentException e) {
+			// pass
+		}
+	}"
+marine-api,DateTest.testSetYearNegative,DateTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetYearNegative() {
+	try {
+		instance.setYear(-1);
+		fail(""Did not throw IllegalArgumentException"");
+	} catch (IllegalArgumentException e) {
+		// pass
+	}
+}"
+marine-api,ROTTest.testSetStatus,ROTTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testSetStatus() {
+    	rot.setStatus(DataStatus.VOID);
+        assertEquals(DataStatus.VOID, rot.getStatus());
+    }"
+marine-api,ROTTest.testSetStatus,ROTTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetStatus() {
+	rot.setStatus(DataStatus.VOID);
+    assertEquals(DataStatus.VOID, rot.getStatus());
+}"
+marine-api,PositionParserTest.testSetLatHemisphere,PositionParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetLatHemisphere() {
+		instance.setLatHemisphere(1, CompassPoint.SOUTH);
+		assertTrue(instance.toString().contains("",S,""));
+		assertEquals(CompassPoint.SOUTH, instance.parseHemisphereLat(1));
+	}"
+marine-api,PositionParserTest.testSetLatHemisphere,PositionParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetLatHemisphere() {
+	instance.setLatHemisphere(1, CompassPoint.SOUTH);
+	assertTrue(instance.toString().contains("",S,""));
+	assertEquals(CompassPoint.SOUTH, instance.parseHemisphereLat(1));
+}"
+marine-api,MTATest.testMTAParserString,MTATest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testMTAParserString() {
+		assertEquals(TalkerId.II, mta.getTalkerId());
+		assertEquals(SentenceId.MTA.name(), mta.getSentenceId());
+	}"
+marine-api,MTATest.testMTAParserString,MTATest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testMTAParserString() {
+	assertEquals(TalkerId.II, mta.getTalkerId());
+	assertEquals(SentenceId.MTA.name(), mta.getSentenceId());
+}"
+marine-api,XDRTest.testSetMeasurementAsList,XDRTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetMeasurementAsList() {
+		
+		XDRParser xdr = new XDRParser(TalkerId.II);
+		Measurement value = new Measurement(""C"", 19.9, ""C"", ""TempAir"");
+		List<Measurement> values = new ArrayList<Measurement>();
+		values.add(value);
+		
+		xdr.setMeasurements(values);
+		
+		assertEquals(4, xdr.getFieldCount());
+		assertTrue(xdr.toString().startsWith(""$IIXDR,C,19.9,C,TempAir*""));	
+	}"
+marine-api,XDRTest.testSetMeasurementAsList,XDRTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetMeasurementAsList() {
+
+	XDRParser xdr = new XDRParser(TalkerId.II);
+	Measurement value = new Measurement(""C"", 19.9, ""C"", ""TempAir"");
+	List<Measurement> values = new ArrayList<Measurement>();
+	values.add(value);
+
+	xdr.setMeasurements(values);
+
+	assertEquals(4, xdr.getFieldCount());
+	assertTrue(xdr.toString().startsWith(""$IIXDR,C,19.9,C,TempAir*""));	
+}"
+marine-api,RMBTest.testSetVelocity,RMBTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetVelocity() {
+		final double v = 40.66666;
+		rmb.setVelocity(v);
+		assertTrue(rmb.toString().contains("",40.7,""));
+		assertEquals(v, rmb.getVelocity(), 0.1);
+	}"
+marine-api,RMBTest.testSetVelocity,RMBTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetVelocity() {
+	final double v = 40.66666;
+	rmb.setVelocity(v);
+	assertTrue(rmb.toString().contains("",40.7,""));
+	assertEquals(v, rmb.getVelocity(), 0.1);
+}"
+marine-api,GLLTest.testSetModeInLegacySentence,GLLTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"	@Test
+	public void testSetModeInLegacySentence() {
+		instance.setMode(FaaMode.PRECISE);
+		assertEquals(FaaMode.PRECISE, instance.getMode());
+		assertTrue(instance.toString().startsWith(""$GPGLL,6011.552,N,02501.941,E,120045,A,P*""));
+	}"
+marine-api,GLLTest.testSetModeInLegacySentence,GLLTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testSetModeInLegacySentence() {
+	instance.setMode(FaaMode.PRECISE);
+	assertEquals(FaaMode.PRECISE, instance.getMode());
+	assertTrue(instance.toString().startsWith(""$GPGLL,6011.552,N,02501.941,E,120045,A,P*""));
+}"
+marine-api,AISMessage24ParserTest.getStarboard,AISMessage24ParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void getStarboard() throws Exception {
+        assertEquals(12, partB.getStarboard());
+    }"
+marine-api,AISMessage24ParserTest.getStarboard,AISMessage24ParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void getStarboard() throws Exception {
+    assertEquals(12, partB.getStarboard());
+}"
+marine-api,VDOTest.testVDOParserTalkerId,VDOTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testVDOParserTalkerId() {
+        AISSentence empty = new VDOParser(TalkerId.AI);
+        assertEquals('!', empty.getBeginChar());
+        assertEquals(TalkerId.AI, empty.getTalkerId());
+        assertEquals(""VDO"", empty.getSentenceId());
+        assertEquals(6, empty.getFieldCount());
+    }"
+marine-api,VDOTest.testVDOParserTalkerId,VDOTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testVDOParserTalkerId() {
+    AISSentence empty = new VDOParser(TalkerId.AI);
+    assertEquals('!', empty.getBeginChar());
+    assertEquals(TalkerId.AI, empty.getTalkerId());
+    assertEquals(""VDO"", empty.getSentenceId());
+    assertEquals(6, empty.getFieldCount());
+}"
+marine-api,ROTTest.testGetRateOfTurn,ROTTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void testGetRateOfTurn() {
+        double value = rot.getRateOfTurn();
+        assertEquals(-0.3, value, 0.1);
+    }"
+marine-api,ROTTest.testGetRateOfTurn,ROTTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void testGetRateOfTurn() {
+    double value = rot.getRateOfTurn();
+    assertEquals(-0.3, value, 0.1);
+}"
+marine-api,AISMessage05Test.getETAHour,AISMessage05Test,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void getETAHour() throws Exception {
+        assertEquals(19, msg.getETAHour());
+    }"
+marine-api,AISMessage05Test.getETAHour,AISMessage05Test,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void getETAHour() throws Exception {
+    assertEquals(19, msg.getETAHour());
+}"
+marine-api,AISPositionReportParserTest.getManouverIndicator,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",indented,False,"    @Test
+    public void getManouverIndicator() throws Exception {
+        assertEquals(0, msg.getManouverIndicator());
+    }"
+marine-api,AISPositionReportParserTest.getManouverIndicator,AISPositionReportParserTest,"not_flagged(iDFlakies,20 rounds)",dedented,False,"@Test
+public void getManouverIndicator() throws Exception {
+    assertEquals(0, msg.getManouverIndicator());
+}"
