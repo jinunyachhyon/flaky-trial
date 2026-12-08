@@ -236,26 +236,24 @@ def main():
     decisions_counts = Counter((d["category"], d["state"]) for d in decisions)
     for state in sorted({s for _, s in decisions_counts}):
         report.append(f"| {state} | {decisions_counts['OD', state]} | {decisions_counts['ID', state]} |")
-    report += ["", "| Detection outcome (unique repository–SHA–module–test) | OD | ID |",
-               "|---|---:|---:|"]
+    report += ["", "### What did we confirm?", "",
+               "Each case is a test at a specific commit. Confirmed means we verified the flakiness. "
+               "The total includes tests already listed in FlakeBench.", "",
+               "| Result | OD | ID |", "|---|---:|---:|"]
     for label, predicate in (
-        ("Confirmed", lambda r: r["state"] == "confirmed"),
-        ("Unconfirmed", lambda r: r["state"] == "unconfirmed"),
-        ("Confirmed without a verified same-category match, including possible matches",
-         lambda r: r["state"] == "confirmed" and "same category" not in r["benchmark_relationship"]),
-        ("Confirmed outside the corresponding category, excluding possible benchmark matches",
-         lambda r: r["state"] == "confirmed" and "same category" not in r["benchmark_relationship"]
-         and r["benchmark_relationship"] != "possible benchmark match"),
-        ("Confirmed with a possible benchmark match",
+        ("Total confirmed flaky cases", lambda r: r["state"] == "confirmed"),
+        ("Same flaky label only", lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "same category"),
+        ("Both the same flaky label and a non-flaky label",
+         lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "same category; non-flaky label"),
+        ("Non-flaky label only", lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "non-flaky label"),
+        ("No matching test found in FlakeBench",
+         lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "no benchmark match"),
+        ("Possible FlakeBench match still to check",
          lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "possible benchmark match"),
-        ("Confirmed with non-flaky benchmark label", lambda r: r["state"] == "confirmed" and "non-flaky label" in r["benchmark_relationship"]),
-        ("Confirmed with no benchmark match", lambda r: r["state"] == "confirmed" and r["benchmark_relationship"] == "no benchmark match"),
-        ("Confirmed without a verified same-category match, documented in IDoFT", lambda r: r["state"] == "confirmed" and bool(r["idoft"])
-         and "same category" not in r["benchmark_relationship"]),
-        ("Potentially undocumented", lambda r: r["potentially_undocumented"] == "yes"),
     ):
         counts = Counter(r["category"] for r in results if predicate(r))
         report.append(f"| {label} | {counts['OD']} | {counts['ID']} |")
+    report += ["", "Each case appears in one group below the total. A possible match looks like the same test by name, but its identity is still uncertain. See detections.csv for case details."]
     logical = {
         (r["category"], r["repository"], r["module"], r["test"])
         for r in results if r["state"] == "confirmed"
@@ -267,6 +265,8 @@ def main():
     }
     report += ["", f"The potentially undocumented cases represent {sum(r[0] == 'OD' for r in novelty)} OD and {sum(r[0] == 'ID' for r in novelty)} ID tests after collapsing revisions.",
                "Benchmark reproduction counts require the assigned historical revision. The detection table can also link matching benchmark source at other evaluated revisions."]
+    confirmed_counts = Counter(r["category"] for r in results if r["state"] == "confirmed")
+    report += ['', '**How to read the table**', '', f"- **Total confirmed:** We verified {confirmed_counts['OD']} OD and {confirmed_counts['ID']} ID cases, counting each commit separately. This includes tests already listed in FlakeBench.", '- **Same flaky label only:** We confirmed the OD or ID label FlakeBench already gave the test.', '- **Both labels:** Two FlakeBench rows match the test, one labelled OD and one labelled non-flaky. We confirmed OD.', '- **Non-flaky label only:** FlakeBench says non-flaky. We confirmed OD or ID.', '- **No match found:** We confirmed the test and found no matching entry in FlakeBench.', '- **Possible match:** We confirmed the flakiness. We still need to check whether the FlakeBench entry refers to the same test.']
     timed = [read_json(f) for f in OUT.rglob("*.json") if f.with_suffix(".log").exists()]
     phases = Counter()
     for entry in timed:

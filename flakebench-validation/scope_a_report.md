@@ -39,22 +39,34 @@ Additional assignments may follow resolution of those rows.
 | unreproduced | 0 | 8 |
 | unresolved historical mapping | 2 | 0 |
 
-| Detection outcome (unique repository–SHA–module–test) | OD | ID |
+### What did we confirm?
+
+Each case is a test at a specific commit. Confirmed means we verified the flakiness. The total includes tests already listed in FlakeBench.
+
+| Result | OD | ID |
 |---|---:|---:|
-| Confirmed | 21 | 208 |
-| Unconfirmed | 0 | 0 |
-| Confirmed without a verified same-category match, including possible matches | 11 | 194 |
-| Confirmed outside the corresponding category, excluding possible benchmark matches | 11 | 187 |
-| Confirmed with a possible benchmark match | 0 | 7 |
-| Confirmed with non-flaky benchmark label | 14 | 27 |
-| Confirmed with no benchmark match | 3 | 160 |
-| Confirmed without a verified same-category match, documented in IDoFT | 11 | 137 |
-| Potentially undocumented | 0 | 46 |
+| Total confirmed flaky cases | 21 | 208 |
+| Same flaky label only | 4 | 14 |
+| Both the same flaky label and a non-flaky label | 6 | 0 |
+| Non-flaky label only | 8 | 27 |
+| No matching test found in FlakeBench | 3 | 160 |
+| Possible FlakeBench match still to check | 0 | 7 |
+
+Each case appears in one group below the total. A possible match looks like the same test by name, but its identity is still uncertain. See detections.csv for case details.
 
 Collapsing revisions by repository, module and test yields 21 unique confirmed OD tests and 174 unique confirmed ID tests.
 
 The potentially undocumented cases represent 0 OD and 33 ID tests after collapsing revisions.
 Benchmark reproduction counts require the assigned historical revision. The detection table can also link matching benchmark source at other evaluated revisions.
+
+**How to read the table**
+
+- **Total confirmed:** We verified 21 OD and 208 ID cases, counting each commit separately. This includes tests already listed in FlakeBench.
+- **Same flaky label only:** We confirmed the OD or ID label FlakeBench already gave the test.
+- **Both labels:** Two FlakeBench rows match the test, one labelled OD and one labelled non-flaky. We confirmed OD.
+- **Non-flaky label only:** FlakeBench says non-flaky. We confirmed OD or ID.
+- **No match found:** We confirmed the test and found no matching entry in FlakeBench.
+- **Possible match:** We confirmed the flakiness. We still need to check whether the FlakeBench entry refers to the same test.
 
 ## Measured command runtime
 
