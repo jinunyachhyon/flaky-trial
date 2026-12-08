@@ -1,0 +1,21 @@
+{
+  "subject": [
+    "https://github.com/line/armeria",
+    "134069c5dafaa5c17f9c5719bba1d93c611c71ce",
+    "core",
+    "OD"
+  ],
+  "stages": [
+    {
+      "stage": "gradle-baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/line__armeria/134069c5dafaa5c17f9c5719bba1d93c611c71ce/checkout",
+      "command": "env GRADLE_USER_HOME=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/gradle-home bash gradlew --no-daemon --max-workers=2 --console=plain :core:test",
+      "jdk": 11,
+      "returncode": 1,
+      "seconds": 118.39,
+      "log": "scope-a/repos/line__armeria/134069c5dafaa5c17f9c5719bba1d93c611c71ce/runs/core/gradle-1796715061035923548/gradle-baseline-1796715061096594009.log"
+    }
+  ],
+  "adapter": "iDFlakies 1.1.0, testrunner-gradle-plugin 1.2",
+  "state": "baseline-failed"
+}

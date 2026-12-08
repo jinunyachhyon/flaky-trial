@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/graylog2/graylog2-server",
+    "87d63f677759336987fbb21fd9c688235618e7bb",
+    "graylog2-server",
+    "ID"
+  ],
+  "rows": [
+    231
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/graylog2__graylog2-server/87d63f677759336987fbb21fd9c688235618e7bb/checkout/graylog2-server",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 124,
+      "seconds": 180.16,
+      "log": "scope-a/repos/graylog2__graylog2-server/87d63f677759336987fbb21fd9c688235618e7bb/runs/graylog2-server/ID-1796710153851178370/compile-1796710153851461093.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/graylog2__graylog2-server/87d63f677759336987fbb21fd9c688235618e7bb/checkout",
+      "command": "mvn -B -ntp -pl graylog2-server -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 188.51,
+      "log": "scope-a/repos/graylog2__graylog2-server/87d63f677759336987fbb21fd9c688235618e7bb/runs/graylog2-server/ID-1796710153851178370/reactor-1796710334012322633.log"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "subject": [
+    "https://github.com/apache/hadoop",
+    "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+    "OD"
+  ],
+  "rows": [
+    26,
+    35,
+    37,
+    248,
+    279
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/1d1ab587e4e92ce3aea4cb144811f69145cb3b33/checkout/hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 17.53,
+      "log": "scope-a/repos/apache__hadoop/1d1ab587e4e92ce3aea4cb144811f69145cb3b33/runs/hadoop-mapreduce-project__hadoop-mapreduce-client__hadoop-mapreduce-client-jobclient/OD-1796714464051561084/compile-1796714464052185126.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/1d1ab587e4e92ce3aea4cb144811f69145cb3b33/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -pl hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 46.21,
+      "log": "scope-a/repos/apache__hadoop/1d1ab587e4e92ce3aea4cb144811f69145cb3b33/runs/hadoop-mapreduce-project__hadoop-mapreduce-client__hadoop-mapreduce-client-jobclient/OD-1796714464051561084/reactor-1796714481582475932.log"
+    }
+  ]
+}

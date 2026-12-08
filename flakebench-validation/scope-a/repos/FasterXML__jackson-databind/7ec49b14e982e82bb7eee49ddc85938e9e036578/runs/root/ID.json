@@ -1,0 +1,23 @@
+{
+  "subject": [
+    "https://github.com/FasterXML/jackson-databind",
+    "7ec49b14e982e82bb7eee49ddc85938e9e036578",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    72
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/FasterXML__jackson-databind/7ec49b14e982e82bb7eee49ddc85938e9e036578/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 20.76,
+      "log": "scope-a/repos/FasterXML__jackson-databind/7ec49b14e982e82bb7eee49ddc85938e9e036578/runs/root/ID-1796705747628558855/compile-1796705747628824423.log"
+    }
+  ]
+}

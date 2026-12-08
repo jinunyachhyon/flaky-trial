@@ -1,0 +1,131 @@
+{
+  "subject": [
+    "https://github.com/spring-cloud/spring-cloud-config",
+    "922590e084284fc95566f8dcb277e94733cff2ec",
+    "spring-cloud-config-monitor",
+    "ID"
+  ],
+  "rows": [
+    111
+  ],
+  "state": "complete",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 167.78,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/compile-1796711963286571138.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 44.79,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/baseline-1796712131065066328.log"
+    },
+    {
+      "stage": "nondex",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=10 -DnondexSeed=20261208",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 72.79,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/nondex-1796712175867173581.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests#giteeSample'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 37.81,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/id-replay-1796712248661769085.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests#giteeSample'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 13.52,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/id-replay-1796712286477659764.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/checkout/spring-cloud-config-monitor",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests#giteeSample'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.81,
+      "log": "scope-a/repos/spring-cloud__spring-cloud-config/922590e084284fc95566f8dcb277e94733cff2ec/runs/spring-cloud-config-monitor/ID-1796711963285195935/id-replay-1796712300006630527.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests.giteeSample",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.bitbucketPullRequestFulfillmentDetected",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.bitbucketSample",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.bitbucketServerSample",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.bitbucketServerSamplePullRequest",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.githubNotDetected",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.gitlabNotDetected",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.missingChanges",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.missingChangesServer",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.missingUuidHeader",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.missingUuidHeaderServer",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.notAPushOrPullRequestNotDetected",
+    "org.springframework.cloud.config.monitor.BitbucketPropertyPathNotificationExtractorTests.notAPushOrPullRequestServer",
+    "org.springframework.cloud.config.monitor.CompositePropertyPathNotificationExtractorTests.fallback",
+    "org.springframework.cloud.config.monitor.CompositePropertyPathNotificationExtractorTests.githubSample",
+    "org.springframework.cloud.config.monitor.CompositePropertyPathNotificationExtractorTests.gitlabDetected",
+    "org.springframework.cloud.config.monitor.EnvironmentMonitorAutoConfigurationTests.testCanAddCustomPropertyPathNotificationExtractor",
+    "org.springframework.cloud.config.monitor.EnvironmentMonitorAutoConfigurationTests.testExtractorsCount",
+    "org.springframework.cloud.config.monitor.FileMonitorConfigurationTest.testStart_whenRepositoriesAreNull",
+    "org.springframework.cloud.config.monitor.FileMonitorConfigurationTest.testStart_withNativeEnvironmentRepository",
+    "org.springframework.cloud.config.monitor.FileMonitorConfigurationTest.testStart_withOneScmRepository",
+    "org.springframework.cloud.config.monitor.FileMonitorConfigurationTest.testStart_withTwoScmRepositories",
+    "org.springframework.cloud.config.monitor.GiteaPropertyPathNotificationExtractorTests.giteaSample",
+    "org.springframework.cloud.config.monitor.GiteaPropertyPathNotificationExtractorTests.notAPushNotDetected",
+    "org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests.giteeSample",
+    "org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests.notAPushNotDetected",
+    "org.springframework.cloud.config.monitor.GithubPropertyPathNotificationExtractorTests.githubSample",
+    "org.springframework.cloud.config.monitor.GithubPropertyPathNotificationExtractorTests.notAPushNotDetected",
+    "org.springframework.cloud.config.monitor.GitlabPropertyPathNotificationExtractorTests.nonPushEventNotDetected",
+    "org.springframework.cloud.config.monitor.GitlabPropertyPathNotificationExtractorTests.pushEvent",
+    "org.springframework.cloud.config.monitor.GogsPropertyPathNotificationExtractorTests.gogsSample",
+    "org.springframework.cloud.config.monitor.GogsPropertyPathNotificationExtractorTests.notAPushNotDetected",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testBusId",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyAll",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyAllWithProfile",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyByForm",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyMultiDash",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyOne",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyOneWithProfile",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifyOneWithWindowsPath",
+    "org.springframework.cloud.config.monitor.PropertyPathEndpointTests.testNotifySeveral"
+  ]
+}

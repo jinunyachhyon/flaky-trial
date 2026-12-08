@@ -1,0 +1,6 @@
+A {"rows": 134, "flaky_rows": 134, "project_labels": 44, "named_repos": 44, "candidate_pairs": 71, "linked_pairs": 44, "linked_triples": 43, "rows_linked_sha": 106, "rows_linked_triple": 91, "triples_with_build_hint": {"Maven": 27}}
+B {"rows": 280, "flaky_rows": 280, "project_labels": 97, "named_repos": 97, "candidate_pairs": 172, "linked_pairs": 87, "linked_triples": 82, "rows_linked_sha": 149, "rows_linked_triple": 130, "triples_with_build_hint": {"Maven": 27}}
+C {"rows": 8574, "flaky_rows": 280, "project_labels": 98, "named_repos": 98, "candidate_pairs": 172, "linked_pairs": 87, "linked_triples": 82, "rows_linked_sha": 149, "rows_linked_triple": 130, "triples_with_build_hint": {"Maven": 27}}
+labels Counter({('5', 'non-flaky'): 8294, ('4', 'test order dependency'): 93, ('0', 'async wait'): 76, ('3', 'unordered collections'): 41, ('1', 'concurrency'): 37, ('2', 'time'): 33})
+IDs 8508
+Unlinked projects Counter()

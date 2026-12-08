@@ -1,0 +1,463 @@
+{
+  "subject": [
+    "https://github.com/MundaneImmortal/pair-distribution-app",
+    "0be329d2897f6d5fbb634e46e0ef3d283282dc93",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    13
+  ],
+  "state": "complete",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 34.95,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/compile-1796714464048100142.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 6.03,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/baseline-1796714498998967111.log"
+    },
+    {
+      "stage": "nondex",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=10 -DnondexSeed=20261208",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 25.02,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/nondex-1796714505035416473.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairs'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 6.35,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714530065565007.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairs'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 6.21,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714536412113180.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairs'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.31,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714542620587646.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastState'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.82,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714550927989802.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastState'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.59,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714561751458918.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastState'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.61,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714571338102082.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastStateAndRotationNeeded'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.9,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714581946879320.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastStateAndRotationNeeded'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.31,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714590844964141.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsNoPastStateAndRotationNeeded'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 7.95,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714601162271202.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsOnlyOldDevAvailableForStory'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.62,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714609110746775.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsOnlyOldDevAvailableForStory'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.36,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714618733843064.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsOnlyOldDevAvailableForStory'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.5,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714629093336484.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsSoloRequired'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.89,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714638602790074.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsSoloRequired'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.85,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714649491391792.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsSoloRequired'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.75,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714661344669942.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithEverydayRotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.99,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714671107485574.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithEverydayRotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.51,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714681104210247.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithEverydayRotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.36,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714690618470302.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithSmallestWeight'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 7.01,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714701981463509.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithSmallestWeight'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 6.42,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714708995951073.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=pair.distribution.app.helpers.DayPairsHelperTest#testGenerateNewDayPairsWithSmallestWeight'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 7.41,
+      "log": "scope-a/repos/MundaneImmortal__pair-distribution-app/0be329d2897f6d5fbb634e46e0ef3d283282dc93/runs/root/ID-1796714464047167116/id-replay-1796714715418501597.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairs",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNoPastState",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNoPastStateAndRotationNeeded",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsOnlyOldDevAvailableForStory",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsSoloRequired",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithEverydayRotation",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithSmallestWeight",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "pair.distribution.app.helpers.DayPairsHelperTest.testAdaptPairsWeightForNewDevelopers",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildBuildPairsWeightFromPastPairingWhenAny",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildBuildPairsWeightFromPastPairingWhenNoInitialWeight",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildBuildPairsWeightFromPastPairingWhenNon",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildCommunityPairsWeightFromPastPairingWhenAny",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildCommunityPairsWeightFromPastPairingWhenNoInitialWeight",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildCommunityPairsWeightFromPastPairingWhenNon",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildDevTracksWeightFromPastPairingWhenAny",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildDevTracksWeightFromPastPairingWhenNoInitialWeight",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildDevelopersPairingDays",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testBuildPairsWeightFromPastPairing",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairs",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsCompanyTrack",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNewDeveloperSolo",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNewDevsAvailable",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNoOldDevAvailable",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNoPastState",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsNoPastStateAndRotationNeeded",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsOnlyOldDevAvailableForStory",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsSoloRequired",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithEverydayRotation",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithPairingDays",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithSmallestWeight",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairsWithTrackWeights",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGetPossibleTracks",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGetPossibleTracksWithCompanyTrackNoDevs",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGetPossibleTracksWithCompanyTrackSoloDev",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGetPossibleTracksWithCompanyTrackWithDevs",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testGetPossibleTracksWithOddNumber",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testRotateSoloPair",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetBuildPairWithDifferentWeights",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetBuildPairWithDifferentWeightsAndMinWeightIsBuildPair",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetBuildPairWithMissingWeights",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetBuildPairWithoutWeights",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetCommunityPairOnePairAvailable",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetCommunityPairWithMissingWeights",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testSetCommunityPairWithoutWeightsAndBuildPairAvailable",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testUpdateDataBaseWithTrelloContent",
+    "pair.distribution.app.helpers.DayPairsHelperTest.testUpdateDataBaseWithTrelloContentWithException",
+    "pair.distribution.app.trello.PairingBoardTest.testParseDevOpsCompany",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyDevs",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyExperiencedDevs",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyName",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyNameWithSaces",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyNameWithUpperCase",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyOriginalName",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyTracks",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetCompanyTracksNoHit",
+    "pair.distribution.app.trello.entities.CompanyTest.testGetTrack",
+    "pair.distribution.app.trello.entities.CompanyTest.testIsCompanyTrack",
+    "pair.distribution.app.trello.entities.CompanyTest.testIsCompanyTrackFalse",
+    "pair.distribution.app.trello.entities.CompanyTest.testIsDevOpsRotationWeekly",
+    "pair.distribution.app.trello.entities.CompanyTest.testIsDevOpsRotationWeeklyFalse",
+    "pair.distribution.app.trello.entities.DayPairsTest.testAddPairAndGetTracks",
+    "pair.distribution.app.trello.entities.DayPairsTest.testCompareTo",
+    "pair.distribution.app.trello.entities.DayPairsTest.testEquals",
+    "pair.distribution.app.trello.entities.DayPairsTest.testGetDate",
+    "pair.distribution.app.trello.entities.DayPairsTest.testGetPairByTrack",
+    "pair.distribution.app.trello.entities.DayPairsTest.testGetPairsNewInstance",
+    "pair.distribution.app.trello.entities.DayPairsTest.testGetTrackByPair",
+    "pair.distribution.app.trello.entities.DayPairsTest.testHasPair",
+    "pair.distribution.app.trello.entities.DayPairsTest.testHashCode",
+    "pair.distribution.app.trello.entities.DayPairsTest.testReplacePairWith",
+    "pair.distribution.app.trello.entities.DayPairsTest.testSetDate",
+    "pair.distribution.app.trello.entities.DayPairsTest.testSimpleDateFormatNotPersisted",
+    "pair.distribution.app.trello.entities.DayPairsTest.testToString",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPairsReturnOnlyDevPairs",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairByTrack",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairByTrackForMissingHistory",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairByTrackForMissingTrack",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairByTrackThrowsRuntimeErrorForOpsPair",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairs",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairsFiltersOps",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testGetPastPairsForMissingHistory",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testIsRotationForOneDayPair",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testIsRotationForOneDayPairWithEveryDayRotation",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testIsRotationTimeForNewDevUnconformPair",
+    "pair.distribution.app.trello.entities.DevPairsCombinationsTest.testIsRotationTimeForTwoDayPair",
+    "pair.distribution.app.trello.entities.DeveloperTest.testCompany",
+    "pair.distribution.app.trello.entities.DeveloperTest.testCompanyDefault",
+    "pair.distribution.app.trello.entities.DeveloperTest.testCompareTo",
+    "pair.distribution.app.trello.entities.DeveloperTest.testEqualsOfDifferentInstances",
+    "pair.distribution.app.trello.entities.DeveloperTest.testEqualsOfEqualInstances",
+    "pair.distribution.app.trello.entities.DeveloperTest.testGetPairingDaysDefault",
+    "pair.distribution.app.trello.entities.DeveloperTest.testGetPairingDaysOne",
+    "pair.distribution.app.trello.entities.DeveloperTest.testGetTrackWeightDefault",
+    "pair.distribution.app.trello.entities.DeveloperTest.testGetTrackWeightOne",
+    "pair.distribution.app.trello.entities.DeveloperTest.testHasContext",
+    "pair.distribution.app.trello.entities.DeveloperTest.testHashCodeOfDifferentInstances",
+    "pair.distribution.app.trello.entities.DeveloperTest.testHashCodeOfEqualInstances",
+    "pair.distribution.app.trello.entities.DeveloperTest.testId",
+    "pair.distribution.app.trello.entities.DeveloperTest.testNew",
+    "pair.distribution.app.trello.entities.DeveloperTest.testToString",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPairsReturnOnlyDevPairs",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairByTrack",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairByTrackForMissingHistory",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairByTrackForMissingTrack",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairByTrackThrowsRuntimeErrorForOpsPair",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairs",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairsFiltersOps",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testGetPastPairsForMissingHistory",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationForDifferentWeekPairs",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationTimeForEmptyHistory",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationTimeForEmptyHistoryWithEveryDayRotation",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationTimeForEmptyHistoryWithEveryDayRotationAnNoWeeklyRotation",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationTimeForSameWeek",
+    "pair.distribution.app.trello.entities.OpsPairsCombinationsTest.testIsRotationTimeForSameWeekWithEveryDayRotation",
+    "pair.distribution.app.trello.entities.PairTest.testAddDev",
+    "pair.distribution.app.trello.entities.PairTest.testAddDevWithNull",
+    "pair.distribution.app.trello.entities.PairTest.testEqual",
+    "pair.distribution.app.trello.entities.PairTest.testEqualDifferentPairs",
+    "pair.distribution.app.trello.entities.PairTest.testEqualWithOpsTrue",
+    "pair.distribution.app.trello.entities.PairTest.testGetAndSetDevs",
+    "pair.distribution.app.trello.entities.PairTest.testGetAndSetDevsWithNullValues",
+    "pair.distribution.app.trello.entities.PairTest.testGetOtherDev",
+    "pair.distribution.app.trello.entities.PairTest.testHasDev",
+    "pair.distribution.app.trello.entities.PairTest.testHashCode",
+    "pair.distribution.app.trello.entities.PairTest.testHashCodeNotEqual",
+    "pair.distribution.app.trello.entities.PairTest.testIsBuildPairFalse",
+    "pair.distribution.app.trello.entities.PairTest.testIsBuildPairTrue",
+    "pair.distribution.app.trello.entities.PairTest.testIsCommunityPairTrue",
+    "pair.distribution.app.trello.entities.PairTest.testIsCommunitydPairFalse",
+    "pair.distribution.app.trello.entities.PairTest.testIsComplete",
+    "pair.distribution.app.trello.entities.PairTest.testIsCompleteWithOneDev",
+    "pair.distribution.app.trello.entities.PairTest.testIsOpsPairFalse",
+    "pair.distribution.app.trello.entities.PairTest.testIsOpsPairTrue",
+    "pair.distribution.app.trello.entities.PairTest.testIsSolo",
+    "pair.distribution.app.trello.entities.PairTest.testOtherDevWithOneDev",
+    "pair.distribution.app.trello.entities.PairTest.testToString",
+    "pair.distribution.app.trello.entities.PairTest.testTrackDefault",
+    "pair.distribution.app.trello.entities.PairTest.testTrackSet"
+  ]
+}

@@ -1,0 +1,3014 @@
+{
+  "subject": [
+    "https://github.com/vojtechhabarta/typescript-generator",
+    "caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa",
+    "typescript-generator-core",
+    "ID"
+  ],
+  "rows": [
+    92
+  ],
+  "state": "complete",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 62.4,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/compile-1796712214113697535.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 26.65,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/baseline-1796712276517068820.log"
+    },
+    {
+      "stage": "nondex",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=10 -DnondexSeed=20261208",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 180.14,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/nondex-1796712303212972642.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ClassesTest#testUnsortedConstructor'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.33,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712483387327098.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ClassesTest#testUnsortedConstructor'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.73,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712495721803069.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ClassesTest#testUnsortedConstructor'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.27,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712507453536301.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumConstantsExtensionTest#basicTest'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.19,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712518728705360.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumConstantsExtensionTest#basicTest'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.61,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712529923316068.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumConstantsExtensionTest#basicTest'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.08,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712540537418087.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.2,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712551619711161.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.82,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712562817499762.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.19,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712574636525283.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.18,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712585828920080.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.28,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712598008848709.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.59,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712609292882628.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsNumberBasedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.44,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712620881045345.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsNumberBasedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.24,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712632325404949.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsNumberBasedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.53,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712643567022049.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.96,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712655096264651.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.61,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712667059731487.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumAsUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.76,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712678670841106.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumMapKeys_asInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.43,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712690428766240.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumMapKeys_asInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.21,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712701855366239.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumMapKeys_asInlineUnion'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.69,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712713068025463.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumUsingToString'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.79,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712724759062777.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumUsingToString'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.92,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712735546481611.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumUsingToString'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.61,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712746465184527.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonPropertyAnnotations'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.39,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712758076994699.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonPropertyAnnotations'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.67,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712769468205927.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonPropertyAnnotations'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.97,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712781143235864.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueFieldAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.63,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712792112679794.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueFieldAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.36,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712803743988088.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueFieldAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.54,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712815100325019.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueMethodAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.67,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712826636256441.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueMethodAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.07,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712838310828799.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumWithJsonValueMethodAnnotation'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.34,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712849382268398.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsAsPascalCaseWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.28,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712860725645409.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsAsPascalCaseWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.45,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712872009082856.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsAsPascalCaseWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.99,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712883455175727.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.06,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712894441712751.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712906503637517.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testEnumsWithClassEnumPattern'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.3,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712917738906296.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20302652 '-Dtest=cz.habarta.typescript.generator.EnumTest#testObjectEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.82,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712929043318490.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20302652 '-Dtest=cz.habarta.typescript.generator.EnumTest#testObjectEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.39,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712939861008125.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20302652 '-Dtest=cz.habarta.typescript.generator.EnumTest#testObjectEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.06,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712951250065487.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testSingleEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712962309751888.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testSingleEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.89,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712973540829881.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.EnumTest#testSingleEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.98,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712984428513219.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.FullyQualifiedNamesTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.18,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796712995405483470.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.FullyQualifiedNamesTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.29,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713006582713619.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.FullyQualifiedNamesTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.75,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713017878088596.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.GenericsTest#testAdvancedGenerics'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713029633050038.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.GenericsTest#testAdvancedGenerics'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.72,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713040868518596.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.GenericsTest#testAdvancedGenerics'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.84,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713052593340329.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ImmutablesTest#testImmutables'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.7,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713064435997150.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ImmutablesTest#testImmutables'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.07,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713076135302528.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.ImmutablesTest#testImmutables'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.05,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713087207113845.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson1ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.06,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713098254863244.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson1ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.29,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713109315964058.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson1ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.77,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713120607888295.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.46,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713132383095627.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.16,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713143848953312.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.55,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713155005895475.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberFieldValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.5,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713166553581957.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberFieldValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.76,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713178059004626.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberFieldValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.62,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713189818852317.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberMethodValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.34,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713201436836578.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberMethodValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.81,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713212780635661.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonNumberMethodValuedEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.84,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713224596124668.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.84,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713235435237194.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.02,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713246271519844.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testJsonPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.59,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713257296893956.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testMethodEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.68,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713268885874754.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testMethodEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.83,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713279563541017.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testMethodEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.11,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713291395248911.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testNumberPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.57,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713302510069304.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testNumberPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.27,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713314080234603.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testNumberPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713325350783330.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStandardEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.73,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713336583791056.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStandardEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.42,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713348317039117.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStandardEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.88,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713359742821733.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStringPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.86,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713370621808186.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStringPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.73,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713382485171036.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testStringPropertyEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.19,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713393212858066.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testToStringEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.26,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713404399299900.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testToStringEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.1,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713415657002894.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.Jackson2ParserTest#testToStringEnumValue'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.66,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713426762668819.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JavadocTest#testJavadoc'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.08,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713438419173696.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JavadocTest#testJavadoc'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.89,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713450499661944.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JavadocTest#testJavadoc'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.91,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713462388915829.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JaxrsApplicationTest#testEnumQueryParam'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.12,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713475296952567.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JaxrsApplicationTest#testEnumQueryParam'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.5,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713486418625629.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.JaxrsApplicationTest#testEnumQueryParam'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.58,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713497922961160.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.03,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713509508401883.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.51,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713521534720792.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.69,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713533047704514.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#testWithConstructors'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.39,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713544742186313.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#testWithConstructors'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.8,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713556134853774.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonDeserializationTest#testWithConstructors'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.09,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713567931150975.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.2,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713579020218943.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.38,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713590221416300.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.0,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713601606964923.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#testPrivateField'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.0,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713612607639141.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#testPrivateField'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.12,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713623606863184.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.JsonUnwrappedTest#testPrivateField'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.33,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713634727815622.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testDefaultShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.02,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713646056737206.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testDefaultShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.6,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713657078844604.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testDefaultShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.8,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713668677603119.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testListOfMapEntry'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.44,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713680481157062.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testListOfMapEntry'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.39,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713691922878252.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testListOfMapEntry'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.74,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713703317007549.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testOverriddenShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.04,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713715053259104.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testOverriddenShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.41,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713726099102674.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.MapEntryTest#testOverriddenShapes'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713737504998626.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.96,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713748738489496.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.06,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713759700942215.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.03,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713770766930636.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstAnnotationEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.88,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713781796674822.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstAnnotationEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.42,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713793678040063.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstAnnotationEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.93,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713805095035608.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.09,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713816020857508.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.15,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713827109913930.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testNonConstEnum'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.97,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713838262605169.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testParser'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.41,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713849229789707.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testParser'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.41,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713860639328034.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.NumberEnumTest#testParser'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.63,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713872048299822.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ObjectAsIdTest#testJackson'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.89,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713883677917181.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ObjectAsIdTest#testJackson'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.78,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713894567638154.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ObjectAsIdTest#testJackson'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.02,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713906352176775.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.95,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713917375673750.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.15,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713928323765779.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.24,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713939471921189.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableAndUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.3,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713950717025234.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableAndUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.56,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713962016538010.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableAndUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.98,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713973581845332.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.27,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713985560287672.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.96,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796713996828727985.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.42,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714007789519467.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMark'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.71,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714019206588488.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMark'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.3,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714029920068796.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMark'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.16,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714041219923060.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMarkAndNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.94,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714052378702683.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMarkAndNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.79,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714063317427123.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationQuestionMarkAndNullableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.94,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714075103600875.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.01,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714087046849799.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.17,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714098053008327.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testDeclarationUndefinableType'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.29,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714109228293129.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testJackson2OptionalSupport'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.02,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714120516289183.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testJackson2OptionalSupport'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.09,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714131540230407.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.OptionalTest#testJackson2OptionalSupport'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.79,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714142632028968.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.53,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714154421180053.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.62,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714165955640924.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.45,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714177580930016.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnions'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.34,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714189029762237.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnions'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.86,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714200372473311.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnions'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.23,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714211236474856.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsDisabled'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.96,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714222471304926.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsDisabled'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.05,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714234429163788.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsDisabled'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.14,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714246476754947.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithExistingProperty'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.17,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714257613840308.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithExistingProperty'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.42,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714268780083778.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithExistingProperty'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.91,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714280204042256.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithInterfaces'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.04,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714292117098967.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithInterfaces'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.19,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714303161071392.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=cz.habarta.typescript.generator.TaggedUnionsTest#testTaggedUnionsWithInterfaces'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.32,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714314353326998.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.ext.OnePossiblePropertyValueAssigningExtensionTest#testGeneration'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.47,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714325671827882.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.ext.OnePossiblePropertyValueAssigningExtensionTest#testGeneration'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.53,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714337142007284.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20344096 '-Dtest=cz.habarta.typescript.generator.ext.OnePossiblePropertyValueAssigningExtensionTest#testGeneration'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.62,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714348670672826.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest#testEnums'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.59,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714360286993512.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest#testEnums'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.77,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714371880846930.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest#testEnums'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.43,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714383651966169.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.GsonParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.97,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714396081628626.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.GsonParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.97,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714407050590276.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.GsonParserTest#test'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.02,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714419020519333.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.Jackson2ParserPropertiesTest#testPropertyOrder'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 10.97,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714430036565030.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.Jackson2ParserPropertiesTest#testPropertyOrder'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.07,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714441005647322.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/checkout/typescript-generator-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20261208 '-Dtest=cz.habarta.typescript.generator.parser.Jackson2ParserPropertiesTest#testPropertyOrder'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.95,
+      "log": "scope-a/repos/vojtechhabarta__typescript-generator/caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa/runs/typescript-generator-core/ID-1796712214113431290/id-replay-1796714452079315060.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "cz.habarta.typescript.generator.ClassesTest.testUnsortedConstructor",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumConstantsExtensionTest.basicTest",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumAsEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumAsInlineUnion",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumAsNumberBasedEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumAsUnion",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_asInlineUnion",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumUsingToString",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonPropertyAnnotations",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonValueFieldAnnotation",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonValueMethodAnnotation",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumsAsPascalCaseWithClassEnumPattern",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumsWithClassEnumPattern",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testObjectEnum",
+      "seed": 20302652,
+      "screening_seeds": [
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20509872
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.EnumTest.testSingleEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.FullyQualifiedNamesTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.GenericsTest.testAdvancedGenerics",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.ImmutablesTest.testImmutables",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson1ParserTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonNumberFieldValuedEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonNumberMethodValuedEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonPropertyEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testMethodEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testNumberPropertyEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testStandardEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testStringPropertyEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.Jackson2ParserTest.testToStringEnumValue",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JavadocTest.testJavadoc",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JaxrsApplicationTest.testEnumQueryParam",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JsonDeserializationTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JsonDeserializationTest.testWithConstructors",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JsonUnwrappedTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.JsonUnwrappedTest.testPrivateField",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.MapEntryTest.testDefaultShapes",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.MapEntryTest.testListOfMapEntry",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.MapEntryTest.testOverriddenShapes",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.NumberEnumTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.NumberEnumTest.testNonConstAnnotationEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.NumberEnumTest.testNonConstEnum",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.NumberEnumTest.testParser",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.ObjectAsIdTest.testJackson",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.test",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testDeclarationNullableAndUndefinableType",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testDeclarationNullableType",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testDeclarationQuestionMark",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testDeclarationQuestionMarkAndNullableType",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testDeclarationUndefinableType",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.OptionalTest.testJackson2OptionalSupport",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20344096,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnions",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsDisabled",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithExistingProperty",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithInterfaces",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.ext.OnePossiblePropertyValueAssigningExtensionTest.testGeneration",
+      "seed": 20344096,
+      "screening_seeds": [
+        20344096,
+        20426984,
+        20468428,
+        20551316
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testEnums",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20468428,
+        20509872,
+        20551316,
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.parser.GsonParserTest.test",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    },
+    {
+      "test": "cz.habarta.typescript.generator.parser.Jackson2ParserPropertiesTest.testPropertyOrder",
+      "seed": 20261208,
+      "screening_seeds": [
+        20261208,
+        20302652,
+        20344096,
+        20385540,
+        20426984,
+        20468428,
+        20509872,
+        20551316,
+        20592760,
+        20634204
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "cz.habarta.typescript.generator.ClassesTest.testClass",
+    "cz.habarta.typescript.generator.ClassesTest.testClassImplementsInterface",
+    "cz.habarta.typescript.generator.ClassesTest.testClassPatterns1",
+    "cz.habarta.typescript.generator.ClassesTest.testClassPatterns2",
+    "cz.habarta.typescript.generator.ClassesTest.testClassPatterns3",
+    "cz.habarta.typescript.generator.ClassesTest.testClassPatterns4",
+    "cz.habarta.typescript.generator.ClassesTest.testComplexHierarchy",
+    "cz.habarta.typescript.generator.ClassesTest.testConstructor",
+    "cz.habarta.typescript.generator.ClassesTest.testConstructorOnInterface",
+    "cz.habarta.typescript.generator.ClassesTest.testConstructorWithGenericsAndInheritance",
+    "cz.habarta.typescript.generator.ClassesTest.testInheritedClass",
+    "cz.habarta.typescript.generator.ClassesTest.testInvalidSettings",
+    "cz.habarta.typescript.generator.ClassesTest.testSortedConstructor",
+    "cz.habarta.typescript.generator.ClassesTest.testUnsortedConstructor",
+    "cz.habarta.typescript.generator.CovariantPropertiesTest.test",
+    "cz.habarta.typescript.generator.CustomTypeAliasesTest.testGeneric",
+    "cz.habarta.typescript.generator.CustomTypeAliasesTest.testNonGeneric",
+    "cz.habarta.typescript.generator.CustomTypeConversionTest.testCustomOptional",
+    "cz.habarta.typescript.generator.CustomTypeConversionTest.testCustomTypeConversion",
+    "cz.habarta.typescript.generator.CustomTypeMappingTest.test",
+    "cz.habarta.typescript.generator.CustomTypeMappingTest.testEnumAsMap",
+    "cz.habarta.typescript.generator.CustomTypeMappingTest.testGenericClassWithCustomMapping",
+    "cz.habarta.typescript.generator.CustomTypeMappingTest.testSuperTypeString",
+    "cz.habarta.typescript.generator.DateTest.testDateAsNumber_forJavaUtilDate",
+    "cz.habarta.typescript.generator.DateTest.testDateAsString_forJava8DateTime",
+    "cz.habarta.typescript.generator.DateTest.testDateAsString_forJavaUtilDate",
+    "cz.habarta.typescript.generator.DateTest.testDate_forJavaUtilDate",
+    "cz.habarta.typescript.generator.DateTest.testJava8DateWithJackson2CustomSerialization",
+    "cz.habarta.typescript.generator.DecoratorsTest.test",
+    "cz.habarta.typescript.generator.DefaultTypeProcessorTest.testRawTypes",
+    "cz.habarta.typescript.generator.DefaultTypeProcessorTest.testTypeConversion",
+    "cz.habarta.typescript.generator.DefaultTypeProcessorTest.testWildcards",
+    "cz.habarta.typescript.generator.DuplicatePropertyTest.testDuplicateProperty",
+    "cz.habarta.typescript.generator.DuplicatePropertyTest.testJacksonDuplicateProperty",
+    "cz.habarta.typescript.generator.EnumConstantsExtensionTest.basicTest",
+    "cz.habarta.typescript.generator.EnumConstantsExtensionTest.testInTypeScriptGenerator",
+    "cz.habarta.typescript.generator.EnumConstantsExtensionTest.testSorting",
+    "cz.habarta.typescript.generator.EnumTest.testEmptyEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumAsEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumAsInlineUnion",
+    "cz.habarta.typescript.generator.EnumTest.testEnumAsNumberBasedEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumAsUnion",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_MixedEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_NumberEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_asEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_asInlineUnion",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_asNumberBasedEnum",
+    "cz.habarta.typescript.generator.EnumTest.testEnumMapKeys_asUnion",
+    "cz.habarta.typescript.generator.EnumTest.testEnumUsingToString",
+    "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonPropertyAnnotations",
+    "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonValueFieldAnnotation",
+    "cz.habarta.typescript.generator.EnumTest.testEnumWithJsonValueMethodAnnotation",
+    "cz.habarta.typescript.generator.EnumTest.testEnumsAsCamelCase",
+    "cz.habarta.typescript.generator.EnumTest.testEnumsAsPascalCaseWithClassEnumPattern",
+    "cz.habarta.typescript.generator.EnumTest.testEnumsWithClassEnumPattern",
+    "cz.habarta.typescript.generator.EnumTest.testExcludeObjectEnum",
+    "cz.habarta.typescript.generator.EnumTest.testJavaLangEnum1",
+    "cz.habarta.typescript.generator.EnumTest.testJavaLangEnum2",
+    "cz.habarta.typescript.generator.EnumTest.testObjectEnum",
+    "cz.habarta.typescript.generator.EnumTest.testSingleEnum",
+    "cz.habarta.typescript.generator.ExtensionTest.testBeforeTsExtension",
+    "cz.habarta.typescript.generator.FullyQualifiedNamesTest.test",
+    "cz.habarta.typescript.generator.FullyQualifiedNamesTest.testNested",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testAlternativeSyntax",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testAlternativeSyntaxWithArray",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testGenericMappingToString",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testGenerics",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testInvalidGenerics",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testListWrapper",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testMap",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testMapStringString",
+    "cz.habarta.typescript.generator.GenericCustomTypeMappingsTest.testUnwrap",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testGenericVariableMappingToBase1",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testGenericVariableMappingToBase2",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testInheritancePath",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testInheritancePathWithUnresolvedVariable1",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testInheritancePathWithUnresolvedVariable2",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testListOfStringField",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testMapOfStringAndListOfLongField",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingFixedDescendant",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingGenericVariablesInContextType1",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingGenericVariablesInContextType3",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingGenericVariablesInContextTypeBase",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingRawUsage1",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testResolvingRawUsage2",
+    "cz.habarta.typescript.generator.GenericsResolverTest.testStringField",
+    "cz.habarta.typescript.generator.GenericsTest.testAdvancedGenerics",
+    "cz.habarta.typescript.generator.GenericsTest.testArbitraryGenericParameter",
+    "cz.habarta.typescript.generator.GenericsTest.testGenericArray",
+    "cz.habarta.typescript.generator.GenericsTest.testGenericsWithoutTypeArgument",
+    "cz.habarta.typescript.generator.GenericsTest.testImplements",
+    "cz.habarta.typescript.generator.GenericsTest.testNonGenericExtends",
+    "cz.habarta.typescript.generator.GenericsTest.testSpecificTypeInGeneratedClass",
+    "cz.habarta.typescript.generator.GenericsTest.testWildcardGeneric",
+    "cz.habarta.typescript.generator.ImmutablesTest.testImmutables",
+    "cz.habarta.typescript.generator.IncludeExcludePropertyTest.testBoth",
+    "cz.habarta.typescript.generator.IncludeExcludePropertyTest.testExclude",
+    "cz.habarta.typescript.generator.IncludeExcludePropertyTest.testInclude",
+    "cz.habarta.typescript.generator.InputTest.testClassesExtendingClasses",
+    "cz.habarta.typescript.generator.InputTest.testClassesImplementingInterfaces",
+    "cz.habarta.typescript.generator.InputTest.testClassesWithAnnotations",
+    "cz.habarta.typescript.generator.InputTest.testMatches",
+    "cz.habarta.typescript.generator.InputTest.testScanner",
+    "cz.habarta.typescript.generator.InterfaceTest.test",
+    "cz.habarta.typescript.generator.InterfaceTest.testReadOnlyProperties",
+    "cz.habarta.typescript.generator.Jackson1ParserTest.test",
+    "cz.habarta.typescript.generator.Jackson2ConfigurationResolvedTest.test",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.test",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testChangedNameProperty",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testConflictingJsonTypeInfoProperty",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testDescriptions",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testIgnoredProperty",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJacksonIdSerializer",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJacksonLocalDateTimeDeserializer",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonNode",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonNumberFieldValuedEnum",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonNumberMethodValuedEnum",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testJsonPropertyEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testMethodEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testNumberPropertyEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testOptionalJsonProperty",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testOptionalXmlElement",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testRegisteredSubtypeName",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testSerializerAndDeserializer",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testStandardEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testStringPropertyEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testTaggedUnion",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testToStringEnumValue",
+    "cz.habarta.typescript.generator.Jackson2ParserTest.testVisibilityConfiguration",
+    "cz.habarta.typescript.generator.Jackson2PolymorphismTest.testInterfaceOrder",
+    "cz.habarta.typescript.generator.Jackson2PolymorphismTest.testPropertyNameQuoting",
+    "cz.habarta.typescript.generator.JavadocTest.testJavadoc",
+    "cz.habarta.typescript.generator.JaxbTest.test",
+    "cz.habarta.typescript.generator.JaxbTest.testJAXBElement",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.basicClientTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.basicInterfaceTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.clientCustomizationTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.complexInterfaceTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.customizationTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.methodNameConflictTest",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testBeanParam",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testEnumQueryParam",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testExcludedResource",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testExcludedType",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testGenericResources",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testGettingValidIdentifierName",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testJavadoc",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testNamespacingByAnnotation",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testNamespacingPerResource",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testPathParameterWithReservedWord",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testRegExpInPath",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testReturnedTypesFromApplication",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testReturnedTypesFromResource",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testWithParsingWithDefaultApplication",
+    "cz.habarta.typescript.generator.JaxrsApplicationTest.testWithParsingWithExplicitApplication",
+    "cz.habarta.typescript.generator.JsonDeserializationTest.jaxrsApplicationClientTest",
+    "cz.habarta.typescript.generator.JsonDeserializationTest.test",
+    "cz.habarta.typescript.generator.JsonDeserializationTest.testWithConstructors",
+    "cz.habarta.typescript.generator.JsonUnwrappedTest.test",
+    "cz.habarta.typescript.generator.JsonUnwrappedTest.testPrivateField",
+    "cz.habarta.typescript.generator.KotlinTest.testClassBody",
+    "cz.habarta.typescript.generator.KotlinTest.testEnumTypeVariableBound",
+    "cz.habarta.typescript.generator.KotlinTest.testJaxRS",
+    "cz.habarta.typescript.generator.MapEntryTest.testDefaultShapes",
+    "cz.habarta.typescript.generator.MapEntryTest.testListOfMapEntry",
+    "cz.habarta.typescript.generator.MapEntryTest.testOverriddenShapes",
+    "cz.habarta.typescript.generator.MapExtensionTest.testOrder1",
+    "cz.habarta.typescript.generator.MapExtensionTest.testStringKeyMapGenericValue",
+    "cz.habarta.typescript.generator.MapExtensionTest.testStringKeyMapNumberValue",
+    "cz.habarta.typescript.generator.MapExtensionTest.testStringList",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testDate",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testEnum",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testExclusion",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testExclusionPattern",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testIntermediateInterfacesWithTypeParams",
+    "cz.habarta.typescript.generator.ModelCompilerTest.testIntermediateInterfacesWithoutTypeParams",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscovery1",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscovery2",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscovery3",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscoveryExcludeNodeClassA",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscoveryExcludeNodeClassB",
+    "cz.habarta.typescript.generator.ModelParserTest.testClassDiscoveryExcludeTag",
+    "cz.habarta.typescript.generator.ModelParserTest.testExcludedInputDirectly",
+    "cz.habarta.typescript.generator.ModelParserTest.testExcludedInputInList",
+    "cz.habarta.typescript.generator.ModuleDependenciesTest.test",
+    "cz.habarta.typescript.generator.ModulesAndNamespacesTest.testNamespacesAndModules",
+    "cz.habarta.typescript.generator.NamingTest.testCombinations",
+    "cz.habarta.typescript.generator.NamingTest.testConflictPrevented",
+    "cz.habarta.typescript.generator.NamingTest.testConflictReport",
+    "cz.habarta.typescript.generator.NamingTest.testConflictResolved",
+    "cz.habarta.typescript.generator.NamingTest.testNamespaced",
+    "cz.habarta.typescript.generator.NamingTest.testTypeNamingFunction",
+    "cz.habarta.typescript.generator.NamingTest.testTypeNamingFunctionReturnsUndefined",
+    "cz.habarta.typescript.generator.NamingTest.testTypeScriptKeywords",
+    "cz.habarta.typescript.generator.NullabilityTest.test",
+    "cz.habarta.typescript.generator.NullabilityTest.testCombinationsOfOptionalAndNullable",
+    "cz.habarta.typescript.generator.NullabilityTest.testDate",
+    "cz.habarta.typescript.generator.NullabilityTest.testNullableAnnotationTarget",
+    "cz.habarta.typescript.generator.NullabilityTest.testVariants",
+    "cz.habarta.typescript.generator.NumberEnumTest.test",
+    "cz.habarta.typescript.generator.NumberEnumTest.testJavadoc",
+    "cz.habarta.typescript.generator.NumberEnumTest.testNonConstAnnotationEnum",
+    "cz.habarta.typescript.generator.NumberEnumTest.testNonConstEnum",
+    "cz.habarta.typescript.generator.NumberEnumTest.testParser",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.test",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testDisableObjectIdentity",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testGenerics",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testJackson",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testJacksonLists",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testJacksonNestedMaps",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testLists",
+    "cz.habarta.typescript.generator.ObjectAsIdTest.testNestedMaps",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testAnnotatedPrivateField",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJackson1NoAnnotation",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJackson1OptionalAnnotation",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJackson2NoAnnotation",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJackson2OptionalAnnotation",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJavaxNullableWithJackson1",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testJavaxNullableWithJackson2",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testNullableTypeAnnotation",
+    "cz.habarta.typescript.generator.OptionalAnnotationTest.testOptionalAndRequiredProperty",
+    "cz.habarta.typescript.generator.OptionalTest.test",
+    "cz.habarta.typescript.generator.OptionalTest.testDeclarationNullableAndUndefinableType",
+    "cz.habarta.typescript.generator.OptionalTest.testDeclarationNullableType",
+    "cz.habarta.typescript.generator.OptionalTest.testDeclarationQuestionMark",
+    "cz.habarta.typescript.generator.OptionalTest.testDeclarationQuestionMarkAndNullableType",
+    "cz.habarta.typescript.generator.OptionalTest.testDeclarationUndefinableType",
+    "cz.habarta.typescript.generator.OptionalTest.testJackson2OptionalSupport",
+    "cz.habarta.typescript.generator.PathTemplateTest.test",
+    "cz.habarta.typescript.generator.PersonTest.test",
+    "cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest.test",
+    "cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest.testJacksonDeserialization",
+    "cz.habarta.typescript.generator.ReadOnlyWriteOnlyTest.testJacksonSerialization",
+    "cz.habarta.typescript.generator.SettingsTest.testParseModifiers",
+    "cz.habarta.typescript.generator.SortedTypesTest.testOrder1",
+    "cz.habarta.typescript.generator.SortedTypesTest.testOrder2",
+    "cz.habarta.typescript.generator.StyleConfigurationTest.testOutputWithCustomStyle",
+    "cz.habarta.typescript.generator.StyleConfigurationTest.testTypeNameCustomizations",
+    "cz.habarta.typescript.generator.SwaggerTest.test",
+    "cz.habarta.typescript.generator.SwaggerTest.testDataType",
+    "cz.habarta.typescript.generator.SwaggerTest.testDocumentation",
+    "cz.habarta.typescript.generator.SwaggerTest.testSwaggerOff",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testAsyncResultWithGenerics",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testBaseWithGenerics",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testGenericBaseWithNonGenericSubType",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testIdClass",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnions",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsDisabled",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithDiamond",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithExistingProperty",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithInterfaces",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testTaggedUnionsWithOverlappingInterfaces",
+    "cz.habarta.typescript.generator.TaggedUnionsTest.testWithTypeParameter",
+    "cz.habarta.typescript.generator.TsTypeTest.testEquals",
+    "cz.habarta.typescript.generator.TsTypeTest.testNotEquals",
+    "cz.habarta.typescript.generator.TsTypeTest.testNotEqualsNull",
+    "cz.habarta.typescript.generator.TsTypeTest.testObjectType",
+    "cz.habarta.typescript.generator.TsTypeTest.testTypeParentheses",
+    "cz.habarta.typescript.generator.TypeGuardsForJackson2PolymorphismExtensionTest.basicTest",
+    "cz.habarta.typescript.generator.TypeGuardsForJackson2PolymorphismExtensionTest.testInTypeScriptGenerator",
+    "cz.habarta.typescript.generator.UtilsTest.testGlobToRegexp",
+    "cz.habarta.typescript.generator.UtilsTest.testPathJoin",
+    "cz.habarta.typescript.generator.UtilsTest.testReplaceExtension",
+    "cz.habarta.typescript.generator.compiler.ModelCompilerUtilsTest.testSplitIdentifierIntoWords",
+    "cz.habarta.typescript.generator.ext.AxiosClientExtensionTest.test",
+    "cz.habarta.typescript.generator.ext.BeanPropertyPathExtensionTest.basicTest",
+    "cz.habarta.typescript.generator.ext.OnePossiblePropertyValueAssigningExtensionTest.testGeneration",
+    "cz.habarta.typescript.generator.ext.PropertyPolymorphismExtensionTest.test",
+    "cz.habarta.typescript.generator.ext.PropertyPolymorphismExtensionTest.testWithConfiguration",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testBasicWithConfiguration",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testBasicWithReadOnly",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testBasicWithoutReadOnly",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testEnums",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testInheritance",
+    "cz.habarta.typescript.generator.ext.RequiredPropertyConstructorExtensionTest.testOptionalParameters",
+    "cz.habarta.typescript.generator.library.GuavaTest.testGuava",
+    "cz.habarta.typescript.generator.library.GuavaTest.testGuavaInJackson",
+    "cz.habarta.typescript.generator.library.JodaTest.testDateAsNumber_forJodaDateTime",
+    "cz.habarta.typescript.generator.library.JodaTest.testDateAsString_forJodaDateTime",
+    "cz.habarta.typescript.generator.library.JodaTest.testDateAsString_forJodaDateTime_usingDataLibrary",
+    "cz.habarta.typescript.generator.library.JodaTest.testDate_forJodaDateTime",
+    "cz.habarta.typescript.generator.library.JodaTest.testJodaInJackson",
+    "cz.habarta.typescript.generator.library.JodaTest.testJodaLibrary",
+    "cz.habarta.typescript.generator.library.VavrTest.testVavr",
+    "cz.habarta.typescript.generator.library.VavrTest.testVavrInJackson",
+    "cz.habarta.typescript.generator.parser.GsonParserTest.test",
+    "cz.habarta.typescript.generator.parser.GsonParserTest.testPrivateFieldGenerated",
+    "cz.habarta.typescript.generator.parser.GsonParserTest.testSerializedName",
+    "cz.habarta.typescript.generator.parser.GsonParserTest.testStaticFieldIncluded",
+    "cz.habarta.typescript.generator.parser.GsonParserTest.testStaticFieldNotIncluded",
+    "cz.habarta.typescript.generator.parser.Jackson2ParserPropertiesTest.testPropertyOrder",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.optionality",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.tesImplicitName",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.tesJsonbProperty",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.tesJsonbPropertyOnMethod",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.testNullabilityConstructor",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.testNullabilityField",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.testNullabilityGetter",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.testRequiredPropertyMarkedByAnnotation",
+    "cz.habarta.typescript.generator.parser.JsonbParserTest.testRequiredPropertyMarkedByAnnotationAndConstructorFactory"
+  ]
+}

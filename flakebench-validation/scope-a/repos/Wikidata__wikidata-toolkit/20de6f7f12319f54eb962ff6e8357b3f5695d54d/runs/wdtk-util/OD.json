@@ -1,0 +1,163 @@
+{
+  "subject": [
+    "https://github.com/Wikidata/wikidata-toolkit",
+    "20de6f7f12319f54eb962ff6e8357b3f5695d54d",
+    "wdtk-util",
+    "OD"
+  ],
+  "rows": [
+    115,
+    152
+  ],
+  "state": "complete",
+  "rounds": 20,
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 19.36,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/compile-1796707565045514738.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 14.73,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/baseline-1796707584406203179.log"
+    },
+    {
+      "stage": "idflakies",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:detect -Ddetector.detector_type=random-class-method -Ddt.randomize.rounds=20 -Ddt.seed=42",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 56.52,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/idflakies-1796707599142744832.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 6.94,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-replay-1796707655660666755.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 7.31,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-replay-1796707662605198149.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-1.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-1.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 7.08,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-replay-1796707669918232621.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-1.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-confirm-1.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 7.22,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/OD-1796707565044137492/od-replay-1796707677003059290.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 18.5,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-replay-1796707810230945021.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 16.65,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-replay-1796707828735517459.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-1.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-1.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 16.76,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-replay-1796707845398958097.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/checkout/wdtk-util",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-1.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-confirm-1.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 17.09,
+      "log": "scope-a/repos/Wikidata__wikidata-toolkit/20de6f7f12319f54eb962ff6e8357b3f5695d54d/runs/wdtk-util/full-order-replay-1796707810211723670/od-replay-1796707862169254667.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDefaultDirectoryManagerPath",
+      "orders": "round1",
+      "replay": [
+        "PASS",
+        "ERROR"
+      ],
+      "tool_verifications": 2,
+      "confirmed": true
+    },
+    {
+      "test": "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerIoException",
+      "orders": "round1",
+      "replay": [
+        "PASS",
+        "ERROR"
+      ],
+      "tool_verifications": 2,
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDefaultDirectoryManagerPath",
+    "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerIoException",
+    "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerNoConstructor",
+    "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerString",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.MissingSubdirectoryReadOnly",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.NoCreateFileAtomicInputStreamReadOnly",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.NoCreateFileInputStreamReadOnly",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.NoCreateFileStringReadOnly",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.OutputStreamReadOnly",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.getCompressionInputStreamBz2",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.getCompressionInputStreamGzip",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.getCompressionInputStreamNone",
+    "org.wikidata.wdtk.util.DirectoryManagerTest.testToString",
+    "org.wikidata.wdtk.util.NestedIteratorTest.iterateBeyondInnerList",
+    "org.wikidata.wdtk.util.NestedIteratorTest.iterateBeyondOuterList",
+    "org.wikidata.wdtk.util.NestedIteratorTest.removeNotSupported",
+    "org.wikidata.wdtk.util.NestedIteratorTest.testIteration",
+    "org.wikidata.wdtk.util.TimerTest.basicTimerOperation",
+    "org.wikidata.wdtk.util.TimerTest.enableCpuTimeTaking",
+    "org.wikidata.wdtk.util.TimerTest.namedTimers",
+    "org.wikidata.wdtk.util.TimerTest.timerStopReturnValues",
+    "org.wikidata.wdtk.util.WebResourceFetcherTest.testSetProxy",
+    "org.wikidata.wdtk.util.WebResourceFetcherTest.testSetUserAgent"
+  ],
+  "full_order_replayed": true
+}

@@ -1,0 +1,14 @@
+# Scope A execution plan
+
+Validate 93 OD and 41 ID benchmark rows and check for additional cases in their complete historical module suites. Use FlakeBench unordered collections as the ID category. Preserve benchmark row IDs alongside canonical repository, SHA, module, executing test name and detector.
+
+1. Use the original [subjects manifest](subjects.csv) to obtain candidate revisions. Verify exact checkouts and source matches through `python3 flakebench-validation/scope_a.py resolve`. To refresh counts from the saved checkout checks, add `--cached`. `supplement_scope_a.py` traces repair commits and their parents where needed.
+2. Use iDFlakies for OD and NonDex for ID according to the module-level queue. Reuse the matching historical pilot assignments. Run with `python3 flakebench-validation/scope_a.py execute --workers 2`. Commands use the local JDKs and Maven tooling. Each revision has an isolated checkout, and stages for a given revision execute sequentially. The run lock prevents a concurrent queue from writing the same results.
+3. Preserve raw output and validate candidates. A new attempt gets its own directory; per-assignment status is written atomically after completion. Re-running execute picks up unrecorded assignments. A failed or unsupported record is a terminal outcome for the current configuration; inspect its log before deliberately requeuing. Record historical build problems and skip to the next subject. Production and test logic stay as checked out.
+4. Regenerate the [consolidated report](scope_a_report.md) and CSVs using `python3 flakebench-validation/report_scope_a.py`. Compare candidates with FlakeBench, pinned IDoFT and the FlakyCat index. Manually review possible dataset matches and historical mapping ambiguities before making novelty or label claims.
+
+The active work budget covers provenance, runner development, failure triage and evidence interpretation. The unattended Maven queue can run beyond that budget. See [corrected counts](scope_comparison.md) and [cost estimates](runtime_estimation.md).
+
+Three verified OD modules use Gradle. The separate `run_scope_a_gradle.py` queue uses the repository wrappers, a workspace Gradle cache and a temporary init script for the official legacy iDFlakies adapter. Maven detector timeouts following a passing baseline receive one bounded, longer retry through `retry_scope_a_timeouts.py`. Both queues take the same execution lock and retain prior status and raw logs. See [toolchain versions and checksums](scope-a/environment.txt).
+
+The unattended supervisor is running from `run_scope_a_queue.sh`. It resumes verified assignments from the ledger, tries the Gradle adapter, runs the targeted environment and timeout retries, then replays outstanding OD orders and refreshes the report. The [supervisor log](scope-a/queue-supervisor.log) records startup and completion. During active evaluation, `watch_scope_a.py` refreshes the report as assignments finish.

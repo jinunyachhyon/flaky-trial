@@ -1,0 +1,34 @@
+{
+  "subject": [
+    "https://github.com/apache/hadoop",
+    "42d1eaf237ef0a3a30c061888d35329b2a2e1453",
+    "hadoop-hdfs-project/hadoop-hdfs",
+    "OD"
+  ],
+  "rows": [
+    47,
+    164,
+    255
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/42d1eaf237ef0a3a30c061888d35329b2a2e1453/checkout/hadoop-hdfs-project/hadoop-hdfs",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.31,
+      "log": "scope-a/repos/apache__hadoop/42d1eaf237ef0a3a30c061888d35329b2a2e1453/runs/hadoop-hdfs-project__hadoop-hdfs/OD-1796714560394828731/compile-1796714560395122420.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/42d1eaf237ef0a3a30c061888d35329b2a2e1453/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -pl hadoop-hdfs-project/hadoop-hdfs -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 11.14,
+      "log": "scope-a/repos/apache__hadoop/42d1eaf237ef0a3a30c061888d35329b2a2e1453/runs/hadoop-hdfs-project__hadoop-hdfs/OD-1796714560394828731/reactor-1796714568706348086.log"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "subject": [
+    "https://github.com/abel533/Mapper",
+    "1764748eedb2f320a0d1c43cb4f928c4ccb1f2f5",
+    "core",
+    "ID"
+  ],
+  "rows": [
+    275
+  ],
+  "state": "reused",
+  "evidence": "pilot/mapper-core"
+}

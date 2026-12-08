@@ -1,0 +1,23 @@
+{
+  "subject": [
+    "https://github.com/spring-projects/spring-data-couchbase",
+    "b99dc7794ad95a328f42920d8de88aa77c586c2f",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    249
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-projects__spring-data-couchbase/b99dc7794ad95a328f42920d8de88aa77c586c2f/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 3.75,
+      "log": "scope-a/repos/spring-projects__spring-data-couchbase/b99dc7794ad95a328f42920d8de88aa77c586c2f/runs/root/ID-1796712011200024085/compile-1796712011200159545.log"
+    }
+  ]
+}

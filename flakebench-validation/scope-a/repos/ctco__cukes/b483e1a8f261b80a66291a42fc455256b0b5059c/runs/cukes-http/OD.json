@@ -1,0 +1,116 @@
+{
+  "subject": [
+    "https://github.com/ctco/cukes",
+    "b483e1a8f261b80a66291a42fc455256b0b5059c",
+    "cukes-http",
+    "OD"
+  ],
+  "rows": [
+    265
+  ],
+  "state": "complete",
+  "rounds": 20,
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 12.43,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/compile-1796709777506577748.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout",
+      "command": "mvn -B -ntp -pl cukes-http -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 17.17,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/reactor-1796709789933301110.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 18.49,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/baseline-1796709807105226973.log"
+    },
+    {
+      "stage": "idflakies",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:detect -Ddetector.detector_type=random-class-method -Ddt.randomize.rounds=20 -Ddt.seed=42",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 166.02,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/idflakies-1796709825601629788.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 9.59,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-replay-1796709991632945489.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 12.24,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/OD-1796709777504241289/od-replay-1796710001220534847.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 6.65,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-replay-1796719738999671507.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/checkout/cukes-http",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 6.71,
+      "log": "scope-a/repos/ctco__cukes/b483e1a8f261b80a66291a42fc455256b0b5059c/runs/cukes-http/full-order-replay-1796719738988915066/od-replay-1796719745657244590.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldReturnBodyWhenEnabledAndNoMax",
+      "orders": "round4",
+      "replay": [
+        "PASS",
+        "FAILURE"
+      ],
+      "tool_verifications": 2,
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldNotInflateVarName",
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldNotReturnBodyWhenDisabled",
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldNotReturnBodyWhenEnabledButContentTypeOctet",
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldNotReturnBodyWhenEnabledButLongerThanMaxSize",
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldReturnBodyWhenEnabledAndNoMax",
+    "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldReturnBodyWhenEnabledWithMax",
+    "lv.ctco.cukes.http.logging.HttpLoggingPluginTest.testOutputStream",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesDirectMatch",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesEndWith",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesEndWithRegexp",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesLocationUrl",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesNotEndWith",
+    "lv.ctco.cukes.http.matchers.EndsWithRegexpTest.matchesNotEndWithRegexp",
+    "lv.ctco.cukes.http.templating.TemplatingEngineTest.testBody"
+  ],
+  "full_order_replayed": true
+}

@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/networknt/json-schema-validator",
+    "4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    42
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/networknt__json-schema-validator/4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 45.5,
+      "log": "scope-a/repos/networknt__json-schema-validator/4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1/runs/root/ID-1796711735907454591/compile-1796711735907684386.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/networknt__json-schema-validator/4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1/checkout",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 57.39,
+      "log": "scope-a/repos/networknt__json-schema-validator/4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1/runs/root/ID-1796711735907454591/baseline-1796711781412960853.log"
+    }
+  ]
+}

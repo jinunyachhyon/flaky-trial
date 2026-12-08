@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/looly/hutool",
+    "c1642522bbf5adc70fb57517e46d5a921d9a5703",
+    "hutool-core",
+    "ID"
+  ],
+  "rows": [
+    29
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/looly__hutool/c1642522bbf5adc70fb57517e46d5a921d9a5703/checkout/hutool-core",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 21.86,
+      "log": "scope-a/repos/looly__hutool/c1642522bbf5adc70fb57517e46d5a921d9a5703/runs/hutool-core/ID-1796711615339766852/compile-1796711615340028067.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/looly__hutool/c1642522bbf5adc70fb57517e46d5a921d9a5703/checkout/hutool-core",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 29.58,
+      "log": "scope-a/repos/looly__hutool/c1642522bbf5adc70fb57517e46d5a921d9a5703/runs/hutool-core/ID-1796711615339766852/baseline-1796711637204112409.log"
+    }
+  ]
+}

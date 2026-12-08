@@ -1,0 +1,184 @@
+{
+  "subject": [
+    "https://github.com/tbsalling/aismessages",
+    "7b0c4c708b6bb9a6da3d5737bcad1857ade8a931",
+    ".",
+    "OD"
+  ],
+  "rows": [
+    133,
+    212
+  ],
+  "state": "complete",
+  "rounds": 20,
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 9.06,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/compile-1796712021877206783.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 5.91,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/baseline-1796712030940960864.log"
+    },
+    {
+      "stage": "idflakies",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:detect -Ddetector.detector_type=random-class-method -Ddt.randomize.rounds=20 -Ddt.seed=42",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 42.38,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/idflakies-1796712036853982470.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.28,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-replay-1796712079237146156.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.01,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-replay-1796712083517985373.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-1.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-1.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.52,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-replay-1796712087527026821.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-1.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-confirm-1.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.28,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/OD-1796712021877016557/od-replay-1796712092046479643.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-0.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-0.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.08,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-replay-1796719752418057445.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-0.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-0.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.29,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-replay-1796719756504548114.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-1.intended.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-1.intended.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.41,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-replay-1796719760796325361.log"
+    },
+    {
+      "stage": "od-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/checkout",
+      "command": "mvn -B -ntp -Dformatter.skip=true edu.illinois.cs:idflakies-maven-plugin:2.0.0:replay -Dreplay.path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-1.revealed.order -Dreplay.output_path=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-confirm-1.revealed.json",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 4.56,
+      "log": "scope-a/repos/tbsalling__aismessages/7b0c4c708b6bb9a6da3d5737bcad1857ade8a931/runs/root/full-order-replay-1796719752406165179/od-replay-1796719765206556594.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleUnfragmentedMessageReceived",
+      "orders": "round0",
+      "replay": [
+        "PASS",
+        "ERROR"
+      ],
+      "tool_verifications": 2,
+      "confirmed": true
+    },
+    {
+      "test": "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleFragmentedMessageReceived",
+      "orders": "round0",
+      "replay": [
+        "PASS",
+        "ERROR"
+      ],
+      "tool_verifications": 2,
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "dk.tbsalling.aismessages.ais.DecodersTest.canConvertToULong",
+    "dk.tbsalling.aismessages.ais.DecodersTest.canConvertToUnsignedInteger",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.canHandleEmptyMessage",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.canHandleUnparsableNMEAMessage",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.canReturnRawNmeaMessages",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.isSerializable",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.testEquals",
+    "dk.tbsalling.aismessages.ais.messages.AISMessageTest.testEqualsWithMetadata",
+    "dk.tbsalling.aismessages.ais.messages.AddressedBinaryMessageTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.AddressedBinaryMessageTest.canDecodeAsmNumberOfPersonsOnboard",
+    "dk.tbsalling.aismessages.ais.messages.AidToNavigationReportTest.canDecode1",
+    "dk.tbsalling.aismessages.ais.messages.AidToNavigationReportTest.canDecode2",
+    "dk.tbsalling.aismessages.ais.messages.AidToNavigationReportTest.testDataFields",
+    "dk.tbsalling.aismessages.ais.messages.BaseStationReportTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.BaseStationReportTest.canDecodeCommunicationState",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.canDecodeDac200Fi10InlandShipStaticAndVoyageRelatedData1",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.canDecodeDac200Fi10InlandShipStaticAndVoyageRelatedData2",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.canDecodeMultiSentenceUnknownApplicationSpecificMessage",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.canDecodeUnknownApplicationSpecificMessage",
+    "dk.tbsalling.aismessages.ais.messages.BinaryBroadcastMessageTest.failsWithInvalidMessageWhenDecodingShortMessage",
+    "dk.tbsalling.aismessages.ais.messages.ClassBCSStaticDataReportTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.DataLinkManagementTest.canDecodeShortVariant1",
+    "dk.tbsalling.aismessages.ais.messages.DataLinkManagementTest.canDecodeShortVariant2",
+    "dk.tbsalling.aismessages.ais.messages.InterrogationTest.canDecodeShortVariant",
+    "dk.tbsalling.aismessages.ais.messages.InvalidMessageTest.invalid",
+    "dk.tbsalling.aismessages.ais.messages.LongRangeBroadcastMessageTest.canDecode1",
+    "dk.tbsalling.aismessages.ais.messages.LongRangeBroadcastMessageTest.canDecode2",
+    "dk.tbsalling.aismessages.ais.messages.PositionReportClassAAssignedScheduleTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.PositionReportClassAResponseToInterrogationTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.PositionReportClassAResponseToInterrogationTest.digest",
+    "dk.tbsalling.aismessages.ais.messages.PositionReportClassAScheduledTest.canDecode",
+    "dk.tbsalling.aismessages.ais.messages.PositionReportClassAScheduledTest.canDecodeCommunicationState",
+    "dk.tbsalling.aismessages.ais.messages.ShipAndVoyageDataTest.canDecode1",
+    "dk.tbsalling.aismessages.ais.messages.ShipAndVoyageDataTest.canDecode2",
+    "dk.tbsalling.aismessages.ais.messages.ShipAndVoyageDataTest.digest",
+    "dk.tbsalling.aismessages.ais.messages.StandardClassBCSPositionReportTest.canDecode1",
+    "dk.tbsalling.aismessages.ais.messages.StandardClassBCSPositionReportTest.canDecode2",
+    "dk.tbsalling.aismessages.ais.messages.StandardClassBCSPositionReportTest.canDecodeITDMACommunicationState",
+    "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canFlushEmpty",
+    "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canFlushUnhandled",
+    "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleFragmentedMessageReceived",
+    "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleUnfragmentedMessageReceived",
+    "dk.tbsalling.aismessages.nmea.NMEAMessageInputStreamReaderTest.catchesInvalidMessageExceptions"
+  ],
+  "full_order_replayed": true
+}

@@ -1,0 +1,114 @@
+{
+  "subject": [
+    "https://github.com/fabiomaffioletti/jsondoc",
+    "de5bd0024b4e5444a541fa4fa4ec518176b646f3",
+    "jsondoc-core",
+    "ID"
+  ],
+  "rows": [
+    21
+  ],
+  "state": "complete",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 34.97,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/compile-1796710051381520981.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 9.26,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/baseline-1796710086353253511.log"
+    },
+    {
+      "stage": "nondex",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=10 -DnondexSeed=20261208",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 31.72,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/nondex-1796710095628526000.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest#testApiAuthToken'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.27,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/id-replay-1796710127366673939.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest#testApiAuthToken'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 9.58,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/id-replay-1796710135634082224.log"
+    },
+    {
+      "stage": "id-replay",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/checkout/jsondoc-core",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=1 -DnondexSeed=20592760 '-Dtest=org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest#testApiAuthToken'",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.63,
+      "log": "scope-a/repos/fabiomaffioletti__jsondoc/de5bd0024b4e5444a541fa4fa4ec518176b646f3/runs/jsondoc-core/ID-1796710051381338387/id-replay-1796710145211358524.log"
+    }
+  ],
+  "candidates": [
+    {
+      "test": "org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest.testApiAuthToken",
+      "seed": 20592760,
+      "screening_seeds": [
+        20592760
+      ],
+      "replay": [
+        true,
+        true,
+        true
+      ],
+      "confirmed": true
+    }
+  ],
+  "baseline_tests": [
+    "org.jsondoc.core.doc.ApiDocTest.testApiDoc",
+    "org.jsondoc.core.doc.ApiDocTest.testApiErrorsDoc",
+    "org.jsondoc.core.doc.ApiFlowDocTest.testApiDoc",
+    "org.jsondoc.core.doc.ApiHeadersDocTest.testApiHeadersOnClass",
+    "org.jsondoc.core.doc.ApiMethodDocTest.testEqual",
+    "org.jsondoc.core.doc.ApiMethodDocTest.testEqualMultipleVerbs",
+    "org.jsondoc.core.doc.ApiMethodDocTest.testNotEqual",
+    "org.jsondoc.core.doc.ApiMethodDocTest.testNotEqualMultipleVerbs",
+    "org.jsondoc.core.doc.ApiObjectDocTest.testApiObjectDoc",
+    "org.jsondoc.core.doc.ApiObjectDocTest.testEnumObjectDoc",
+    "org.jsondoc.core.doc.ApiObjectDocTest.testNoNameApiObjectDoc",
+    "org.jsondoc.core.doc.ApiObjectDocTest.testTemplateApiObjectDoc",
+    "org.jsondoc.core.doc.ApiObjectDocTest.testUndefinedVisibilityAndStageDoc",
+    "org.jsondoc.core.issues.issue151.Issue151Test.testIssue151",
+    "org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest.testApiAuthToken",
+    "org.jsondoc.core.scanner.builder.JSONDocApiGlobalBuilderTest.testApiGlobalDoc",
+    "org.jsondoc.core.scanner.builder.JSONDocApiMethodPathBuilderTest.testPathWithMethodDisplayMethod",
+    "org.jsondoc.core.scanner.builder.JSONDocApiMethodPathBuilderTest.testPathWithMethodDisplayURI",
+    "org.jsondoc.core.scanner.builder.JSONDocApiObjectBuilderTest.testApiObjectDocWithHibernateValidator",
+    "org.jsondoc.core.scanner.builder.JSONDocApiVisibilityBuilderTest.testApiVisibility",
+    "org.jsondoc.core.util.DefaultJSONDocScannerTest.getJSONDoc",
+    "org.jsondoc.core.util.JSONDocEnumTemplateBuilderTest.testTemplate",
+    "org.jsondoc.core.util.JSONDocNoAnnotationTemplateBuilderTest.testTemplate",
+    "org.jsondoc.core.util.JSONDocTemplateBuilderTest.testTemplate",
+    "org.jsondoc.core.util.JSONDocTemplateBuilderTest.testTemplateWithConstant",
+    "org.jsondoc.core.util.JSONDocTemplateBuilderWithOrderTest.thatTemplateIsMappedToStringCorrectly",
+    "org.jsondoc.core.util.JSONDocTypeBuilderTest.testReflex",
+    "org.jsondoc.core.util.StackOverflowTemplateBuilderTest.testTemplate",
+    "org.jsondoc.core.util.StackOverflowTemplateBuilderTest.typeOneTwo"
+  ]
+}

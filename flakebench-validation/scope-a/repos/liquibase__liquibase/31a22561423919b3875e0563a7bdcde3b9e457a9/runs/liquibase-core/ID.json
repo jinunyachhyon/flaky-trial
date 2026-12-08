@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/liquibase/liquibase",
+    "31a22561423919b3875e0563a7bdcde3b9e457a9",
+    "liquibase-core",
+    "ID"
+  ],
+  "rows": [
+    243
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/liquibase__liquibase/31a22561423919b3875e0563a7bdcde3b9e457a9/checkout/liquibase-core",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 63.97,
+      "log": "scope-a/repos/liquibase__liquibase/31a22561423919b3875e0563a7bdcde3b9e457a9/runs/liquibase-core/ID-1796711526160652790/compile-1796711526160879875.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/liquibase__liquibase/31a22561423919b3875e0563a7bdcde3b9e457a9/checkout/liquibase-core",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 145.77,
+      "log": "scope-a/repos/liquibase__liquibase/31a22561423919b3875e0563a7bdcde3b9e457a9/runs/liquibase-core/ID-1796711526160652790/baseline-1796711590136363976.log"
+    }
+  ]
+}

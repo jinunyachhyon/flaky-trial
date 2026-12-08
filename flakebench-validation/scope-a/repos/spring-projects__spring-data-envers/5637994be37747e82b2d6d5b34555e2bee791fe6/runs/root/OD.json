@@ -1,0 +1,23 @@
+{
+  "subject": [
+    "https://github.com/spring-projects/spring-data-envers",
+    "5637994be37747e82b2d6d5b34555e2bee791fe6",
+    ".",
+    "OD"
+  ],
+  "rows": [
+    39
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/spring-projects__spring-data-envers/5637994be37747e82b2d6d5b34555e2bee791fe6/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 3.54,
+      "log": "scope-a/repos/spring-projects__spring-data-envers/5637994be37747e82b2d6d5b34555e2bee791fe6/runs/root/OD-1796712018340127327/compile-1796712018340261476.log"
+    }
+  ]
+}

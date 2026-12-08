@@ -1,0 +1,1555 @@
+{
+  "verified": [
+    {
+      "row": 4,
+      "repo": "https://github.com/NationalSecurityAgency/timely",
+      "sha": "3a8cbd3378cffdc96aad1c52e9b0b2e1481ca45f",
+      "module": "server",
+      "category": "ID",
+      "test": "timely.api.model.MetricAdapterTest.testToMetricResponse",
+      "source": "server/src/test/java/timely/api/model/MetricAdapterTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 5,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "7fc6ad661d4723cc2ea1df1ff0c4611d5f534f9e",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.shell.TestPathData.testToFile",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/shell/TestPathData.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "31cb5a7fa554f38471f9962cbdc25aabb002b6fd"
+    },
+    {
+      "row": 7,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "8fa10b184e607a33f59e67bd4b1fbe5a2e683941",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestLocalDirAllocator.testRemoveContext",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/TestLocalDirAllocator.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "fb60303c8eea507e38c7cf8247ddf8220d2d281f"
+    },
+    {
+      "row": 10,
+      "repo": "https://github.com/Ericsson/ecchronos",
+      "sha": "caad1754c527affdb35540c4fbbc4c2dd55e9751",
+      "module": "core",
+      "category": "ID",
+      "test": "com.ericsson.bss.cassandra.ecchronos.core.repair.TestRepairGroup.testGetPartialRepairTasks",
+      "source": "core/src/test/java/com/ericsson/bss/cassandra/ecchronos/core/repair/TestRepairGroup.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 13,
+      "repo": "https://github.com/MundaneImmortal/pair-distribution-app",
+      "sha": "0be329d2897f6d5fbb634e46e0ef3d283282dc93",
+      "module": ".",
+      "category": "ID",
+      "test": "pair.distribution.app.helpers.DayPairsHelperTest.testGenerateNewDayPairs",
+      "source": "src/test/java/pair/distribution/app/helpers/DayPairsHelperTest.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "885a3c7c68ec496f28bb038c652f370d37e09c26"
+    },
+    {
+      "row": 14,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingEventCoordinatorTestCase.testFireObjectEvent",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingEventCoordinatorTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 16,
+      "repo": "https://github.com/alibaba/fastjson",
+      "sha": "e05e9c5e4be580691cc55a59f3256595393203a1",
+      "module": ".",
+      "category": "ID",
+      "test": "com.alibaba.json.bvt.guava.MultiMapTes.test_multimap",
+      "source": "src/test/java/com/alibaba/json/bvt/guava/MultiMapTes.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 17,
+      "repo": "https://github.com/apache/camel",
+      "sha": "72d202e5a38b9ee4a802d257193043b7a1fc477d",
+      "module": "components/camel-kafka",
+      "category": "OD",
+      "test": "org.apache.camel.component.kafka.integration.KafkaConsumerTopicIsPatternIT.kafkaTopicIsPattern",
+      "source": "components/camel-kafka/src/test/java/org/apache/camel/component/kafka/integration/KafkaConsumerTopicIsPatternIT.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 21,
+      "repo": "https://github.com/fabiomaffioletti/jsondoc",
+      "sha": "de5bd0024b4e5444a541fa4fa4ec518176b646f3",
+      "module": "jsondoc-core",
+      "category": "ID",
+      "test": "org.jsondoc.core.scanner.builder.JSONDocApiAuthBuilderTest.testApiAuthToken",
+      "source": "jsondoc-core/src/test/java/org/jsondoc/core/scanner/builder/JSONDocApiAuthBuilderTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 26,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+      "module": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestDFSIO.testReadSkip",
+      "source": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/src/test/java/org/apache/hadoop/fs/TestDFSIO.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a6ff2270c5ea533739a84beb247f36c5cb6e1732"
+    },
+    {
+      "row": 27,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testCreateSubcontext",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 29,
+      "repo": "https://github.com/looly/hutool",
+      "sha": "c1642522bbf5adc70fb57517e46d5a921d9a5703",
+      "module": "hutool-core",
+      "category": "ID",
+      "test": "cn.hutool.core.util.EnumUtilTest.getFieldNamesTest",
+      "source": "hutool-core/src/test/java/cn/hutool/core/util/EnumUtilTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 30,
+      "repo": "https://github.com/apache/druid",
+      "sha": "5d043cefbc63c9d1e18936dcdd4426ceaaaed431",
+      "module": "processing",
+      "category": "ID",
+      "test": "org.apache.druid.query.context.ResponseContextTest.serializeWithTruncateArrayTest",
+      "source": "processing/src/test/java/org/apache/druid/query/context/ResponseContextTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 32,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupContextLink",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 35,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+      "module": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestDFSIO.testReadBackward",
+      "source": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/src/test/java/org/apache/hadoop/fs/TestDFSIO.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a6ff2270c5ea533739a84beb247f36c5cb6e1732"
+    },
+    {
+      "row": 37,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+      "module": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestDFSIO.testReadRandom",
+      "source": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/src/test/java/org/apache/hadoop/fs/TestDFSIO.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a6ff2270c5ea533739a84beb247f36c5cb6e1732"
+    },
+    {
+      "row": 38,
+      "repo": "https://github.com/Ericsson/ecchronos",
+      "sha": "caad1754c527affdb35540c4fbbc4c2dd55e9751",
+      "module": "core",
+      "category": "ID",
+      "test": "com.ericsson.bss.cassandra.ecchronos.core.repair.TestRepairTask.testRepairSuccessfully",
+      "source": "core/src/test/java/com/ericsson/bss/cassandra/ecchronos/core/repair/TestRepairTask.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 39,
+      "repo": "https://github.com/spring-projects/spring-data-envers",
+      "sha": "5637994be37747e82b2d6d5b34555e2bee791fe6",
+      "module": ".",
+      "category": "OD",
+      "test": "org.springframework.data.envers.repository.support.QueryDslRepositoryIntegrationTests.testWithRevisions",
+      "source": "src/test/java/org/springframework/data/envers/repository/support/QueryDslRepositoryIntegrationTests.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 40,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupEmptyName",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 42,
+      "repo": "https://github.com/networknt/json-schema-validator",
+      "sha": "4ac0fbd881d41252e43a321d0ea7ad5ead20ffa1",
+      "module": ".",
+      "category": "ID",
+      "test": "com.networknt.schema.CollectorContextTest.testCollectorContextWithKeyword",
+      "source": "src/test/java/com/networknt/schema/CollectorContextTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 43,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "797465820befb30a3f7ff1eeb9561208674b8973",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestPeerCache.testEviction",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestPeerCache.java",
+      "recovery_fix": "4e74c52e60213a8ddceb53bb3cc40221c65d8bf3",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 46,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.subsystem.NamingSubsystemTestCase.testCompositeBindingOps",
+      "source": "naming/src/test/java/org/jboss/as/naming/subsystem/NamingSubsystemTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 47,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "42d1eaf237ef0a3a30c061888d35329b2a2e1453",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestHftpFileSystem.testHftpDefaultPorts",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestHftpFileSystem.java",
+      "recovery_fix": "19befa07488fb905c21ea19279d4ea0965eadebd",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 48,
+      "repo": "https://github.com/dropwizard/dropwizard",
+      "sha": "07dfaed697427e208d65049f80a5d1949833b7cd",
+      "module": "dropwizard-logging",
+      "category": "OD",
+      "test": "io.dropwizard.logging.DefaultLoggingFactoryPrintErrorMessagesTest.testLogbackStatusPrinterPrintStreamIsRestoredToSystemOut",
+      "source": "dropwizard-logging/src/test/java/io/dropwizard/logging/DefaultLoggingFactoryPrintErrorMessagesTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 50,
+      "repo": "https://github.com/pholser/junit-quickcheck",
+      "sha": "9361b6dae25b193782604d071754eb7fc566390a",
+      "module": "core",
+      "category": "ID",
+      "test": "com.pholser.junit.quickcheck.internal.ReflectionTest.findingAnnotationsRecursively",
+      "source": "core/src/test/java/com/pholser/junit/quickcheck/internal/ReflectionTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 52,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ObjectFactoryTestCase.testBindAndRetrieveObjectFactoryFromNamingContext",
+      "source": "naming/src/test/java/org/jboss/as/naming/ObjectFactoryTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 56,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.InitialContextFactoryTestCase.testJavaContext",
+      "source": "naming/src/test/java/org/jboss/as/naming/InitialContextFactoryTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 57,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupWithContinuation",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 59,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.InitialContextFactoryTestCase.testInitialFactory",
+      "source": "naming/src/test/java/org/jboss/as/naming/InitialContextFactoryTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 67,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "7fc6ad661d4723cc2ea1df1ff0c4611d5f534f9e",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.shell.TestPathData.testUnqualifiedUriContents",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/shell/TestPathData.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "31cb5a7fa554f38471f9962cbdc25aabb002b6fd"
+    },
+    {
+      "row": 69,
+      "repo": "https://github.com/apache/kylin",
+      "sha": "31ab93618311cde8b95ca400811861002d7eaefb",
+      "module": "stream-coordinator",
+      "category": "ID",
+      "test": "org.apache.kylin.stream.coordinator.CoordinatorTest.testReassignFailOnStopAndSync",
+      "source": "stream-coordinator/src/test/java/org/apache/kylin/stream/coordinator/CoordinatorTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 71,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.subsystem.NamingSubsystemTestCase.testRejectionsEAP6",
+      "source": "naming/src/test/java/org/jboss/as/naming/subsystem/NamingSubsystemTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 72,
+      "repo": "https://github.com/FasterXML/jackson-databind",
+      "sha": "7ec49b14e982e82bb7eee49ddc85938e9e036578",
+      "module": ".",
+      "category": "ID",
+      "test": "com.fasterxml.jackson.databind.jsonschema.TestGenerateJsonSchema.testUnwrapping",
+      "source": "src/test/java/com/fasterxml/jackson/databind/jsonschema/TestGenerateJsonSchema.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 73,
+      "repo": "https://github.com/apache/dubbo",
+      "sha": "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+      "module": "dubbo-serialization/dubbo-serialization-fst",
+      "category": "OD",
+      "test": "org.apache.dubbo.common.serialize.fst.FstObjectInputTest.testEmptyByteArrayForEmptyInput",
+      "source": "dubbo-serialization/dubbo-serialization-fst/src/test/java/org/apache/dubbo/common/serialize/fst/FstObjectInputTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 74,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupLink",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 76,
+      "repo": "https://github.com/ktuukkan/marine-api",
+      "sha": "af0003847db9ba822f67d4f1dceb8de3fe63250a",
+      "module": ".",
+      "category": "OD",
+      "test": "net.sf.marineapi.ais.event.AbstractAISMessageListenerTest.testSequenceListenerWithIncorrectOrder",
+      "source": "src/test/java/net/sf/marineapi/ais/event/AbstractAISMessageListenerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 78,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupReference",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 84,
+      "repo": "https://github.com/stanfordnlp/CoreNLP",
+      "sha": "c8909a9ef8fe22e1833dc36ac3a1ab7cc8d1ee1a",
+      "module": ".",
+      "category": "ID",
+      "test": "edu.stanford.nlp.graph.DirectedMultiGraphTest.testConnectedComponents",
+      "source": "test/src/edu/stanford/nlp/graph/DirectedMultiGraphTest.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a53d57c1518d78eb8364553b8d75c53021e46f8d"
+    },
+    {
+      "row": 87,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testListNameNotFound",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 88,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "286c1719879e0b5d1b0d665d4bdfdf835e0f7b40",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.ipc.TestRPCCompatibility.testVersion2ClientVersion2Server",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/ipc/TestRPCCompatibility.java",
+      "recovery_fix": "a577f757f7c8cec16d47c1e5aac7f94ba565b3ba",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 89,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "c06bbc25e829761c9605472497191e1f9e667290",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.security.TestDelegationTokenForProxyUser.testDelegationTokenWithRealUser",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/security/TestDelegationTokenForProxyUser.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "ce73b3b01f31de4daed79340edb9777a5b9dc242"
+    },
+    {
+      "row": 91,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "7fc6ad661d4723cc2ea1df1ff0c4611d5f534f9e",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.shell.TestPathData.testWithStringAndConfForBuggyPath",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/shell/TestPathData.java",
+      "recovery_fix": "31cb5a7fa554f38471f9962cbdc25aabb002b6fd",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 92,
+      "repo": "https://github.com/vojtechhabarta/typescript-generator",
+      "sha": "caef58bfe55a8cd1fc5d7368c19e9ff818a7b7fa",
+      "module": "typescript-generator-core",
+      "category": "ID",
+      "test": "cz.habarta.typescript.generator.EnumTest.testEnumAsEnum",
+      "source": "typescript-generator-core/src/test/java/cz/habarta/typescript/generator/EnumTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 95,
+      "repo": "https://github.com/apache/kylin",
+      "sha": "31ab93618311cde8b95ca400811861002d7eaefb",
+      "module": "stream-coordinator",
+      "category": "ID",
+      "test": "org.apache.kylin.stream.coordinator.CoordinatorTest.testReassignFailOnStartNew",
+      "source": "stream-coordinator/src/test/java/org/apache/kylin/stream/coordinator/CoordinatorTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 99,
+      "repo": "https://github.com/pholser/junit-quickcheck",
+      "sha": "9361b6dae25b193782604d071754eb7fc566390a",
+      "module": "core",
+      "category": "ID",
+      "test": "com.pholser.junit.quickcheck.ExhaustingAGivenSetButIncludingAnotherTest.manyParametersWithBooleanAndEnum",
+      "source": "core/src/test/java/com/pholser/junit/quickcheck/ExhaustingAGivenSetButIncludingAnotherTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 102,
+      "repo": "https://github.com/Kong/unirest-java",
+      "sha": "c896beb71210f21476288aab49a33b56209f3597",
+      "module": "unirest",
+      "category": "ID",
+      "test": "BehaviorTests.DefectTest.nullAndObjectValuesInMap",
+      "source": "unirest/src/test/java/BehaviorTests/DefectTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 106,
+      "repo": "https://github.com/nutzam/nutz",
+      "sha": "97745dd754eb9aee59aa806d90be53aac051a3e5",
+      "module": ".",
+      "category": "ID",
+      "test": "org.nutz.json.JsonTest.test_empty_obj_toJson",
+      "source": "test/org/nutz/json/JsonTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 111,
+      "repo": "https://github.com/spring-cloud/spring-cloud-config",
+      "sha": "922590e084284fc95566f8dcb277e94733cff2ec",
+      "module": "spring-cloud-config-monitor",
+      "category": "ID",
+      "test": "org.springframework.cloud.config.monitor.GiteePropertyPathNotificationExtractorTests.giteeSample",
+      "source": "spring-cloud-config-monitor/src/test/java/org/springframework/cloud/config/monitor/GiteePropertyPathNotificationExtractorTests.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 114,
+      "repo": "https://github.com/pholser/junit-quickcheck",
+      "sha": "9361b6dae25b193782604d071754eb7fc566390a",
+      "module": "core",
+      "category": "ID",
+      "test": "com.pholser.junit.quickcheck.ExhaustingAGivenSetTest.manyParameters",
+      "source": "core/src/test/java/com/pholser/junit/quickcheck/ExhaustingAGivenSetTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 115,
+      "repo": "https://github.com/Wikidata/wikidata-toolkit",
+      "sha": "20de6f7f12319f54eb962ff6e8357b3f5695d54d",
+      "module": "wdtk-util",
+      "category": "OD",
+      "test": "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDefaultDirectoryManagerPath",
+      "source": "wdtk-util/src/test/java/org/wikidata/wdtk/util/DirectoryManagerFactoryTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 116,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.subsystem.NamingSubsystemTestCase.testCompositeBindingUpdate",
+      "source": "naming/src/test/java/org/jboss/as/naming/subsystem/NamingSubsystemTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 117,
+      "repo": "https://github.com/apache/dubbo",
+      "sha": "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+      "module": "dubbo-rpc/dubbo-rpc-dubbo",
+      "category": "OD",
+      "test": "org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandlerTest.testListAllPort",
+      "source": "dubbo-rpc/dubbo-rpc-dubbo/src/test/java/org/apache/dubbo/rpc/protocol/dubbo/telnet/PortTelnetHandlerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 121,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ServiceBasedNamingStoreTestCase.testStoredContext",
+      "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 122,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ObjectFactoryTestCase.testBindAndRetrieveObjectFactoryFromInitialContext",
+      "source": "naming/src/test/java/org/jboss/as/naming/ObjectFactoryTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 123,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingEventCoordinatorTestCase.testFireOneLevelEvent",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingEventCoordinatorTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 125,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupWitResolveResult",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 128,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.subsystem.NamingSubsystemTestCase.testRejectionsEAP7",
+      "source": "naming/src/test/java/org/jboss/as/naming/subsystem/NamingSubsystemTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 130,
+      "repo": "https://github.com/apache/shardingsphere-elasticjob",
+      "sha": "b022898ef1b8c984e17efb2a422ee45f6b13e46e",
+      "module": "elastic-job-lite-core",
+      "category": "OD",
+      "test": "io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenterModifyTest.assertPersistEphemeralSequential",
+      "source": "elastic-job-lite-core/src/test/java/io/elasticjob/lite/reg/zookeeper/ZookeeperRegistryCenterModifyTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 131,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.WritableServiceBasedNamingStoreTestCase.testBindNested",
+      "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 133,
+      "repo": "https://github.com/tbsalling/aismessages",
+      "sha": "7b0c4c708b6bb9a6da3d5737bcad1857ade8a931",
+      "module": ".",
+      "category": "OD",
+      "test": "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleFragmentedMessageReceived",
+      "source": "src/test/java/dk/tbsalling/aismessages/nmea/NMEAMessageHandlerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 134,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "7fc6ad661d4723cc2ea1df1ff0c4611d5f534f9e",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.shell.TestPathData.testQualifiedUriContents",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/shell/TestPathData.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "31cb5a7fa554f38471f9962cbdc25aabb002b6fd"
+    },
+    {
+      "row": 135,
+      "repo": "https://github.com/hwang-pku/ormlite-core",
+      "sha": "0f23de554ffe78ddea5a828d57e9418a19c22076",
+      "module": ".",
+      "category": "ID",
+      "test": "com.j256.ormlite.field.DatabaseFieldConfigTest.testFromDbField",
+      "source": "src/test/java/com/j256/ormlite/field/DatabaseFieldConfigTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 141,
+      "repo": "https://github.com/spring-projects/spring-data-couchbase",
+      "sha": "d8d249502d4f6f2a515ca7f35c4de572278a2b81",
+      "module": ".",
+      "category": "ID",
+      "test": "org.springframework.data.couchbase.core.mapping.MappingCouchbaseConverterTests.writesAndReadsCustomFieldsConvertedClass",
+      "source": "src/test/java/org/springframework/data/couchbase/core/mapping/MappingCouchbaseConverterTests.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 142,
+      "repo": "https://github.com/apache/shardingsphere-elasticjob",
+      "sha": "b022898ef1b8c984e17efb2a422ee45f6b13e46e",
+      "module": "elastic-job-lite-core",
+      "category": "OD",
+      "test": "io.elasticjob.lite.internal.failover.FailoverServiceTest.assertGetLocalFailoverItemsIfShutdown",
+      "source": "elastic-job-lite-core/src/test/java/io/elasticjob/lite/internal/failover/FailoverServiceTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 147,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ServiceBasedNamingStoreTestCase.testLookupBindingUsingNestedContext",
+      "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 148,
+      "repo": "https://github.com/apache/dubbo",
+      "sha": "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+      "module": "dubbo-rpc/dubbo-rpc-dubbo",
+      "category": "OD",
+      "test": "org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandlerTest.testChangeServiceNotExport",
+      "source": "dubbo-rpc/dubbo-rpc-dubbo/src/test/java/org/apache/dubbo/rpc/protocol/dubbo/telnet/ChangeTelnetHandlerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 152,
+      "repo": "https://github.com/Wikidata/wikidata-toolkit",
+      "sha": "20de6f7f12319f54eb962ff6e8357b3f5695d54d",
+      "module": "wdtk-util",
+      "category": "OD",
+      "test": "org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerIoException",
+      "source": "wdtk-util/src/test/java/org/wikidata/wdtk/util/DirectoryManagerFactoryTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 155,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "7fc6ad661d4723cc2ea1df1ff0c4611d5f534f9e",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.shell.TestPathData.testCwdContents",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/fs/shell/TestPathData.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "31cb5a7fa554f38471f9962cbdc25aabb002b6fd"
+    },
+    {
+      "row": 156,
+      "repo": "https://github.com/apache/shardingsphere-elasticjob",
+      "sha": "b022898ef1b8c984e17efb2a422ee45f6b13e46e",
+      "module": "elastic-job-lite-core",
+      "category": "OD",
+      "test": "io.elasticjob.lite.internal.schedule.JobRegistryTest.assertGetCurrentShardingTotalCountIfNull",
+      "source": "elastic-job-lite-core/src/test/java/io/elasticjob/lite/internal/schedule/JobRegistryTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 157,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ServiceBasedNamingStoreTestCase.testLookupBinding",
+      "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 160,
+      "repo": "https://github.com/ktuukkan/marine-api",
+      "sha": "af0003847db9ba822f67d4f1dceb8de3fe63250a",
+      "module": ".",
+      "category": "OD",
+      "test": "net.sf.marineapi.ais.parser.AISMessageFactoryTest.testCreateWithTwo",
+      "source": "src/test/java/net/sf/marineapi/ais/parser/AISMessageFactoryTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 164,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "42d1eaf237ef0a3a30c061888d35329b2a2e1453",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestHftpFileSystem.testHftpCustomDefaultPorts",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestHftpFileSystem.java",
+      "recovery_fix": "19befa07488fb905c21ea19279d4ea0965eadebd",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 165,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testBindReferenceable",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 171,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingEventCoordinatorTestCase.testFireAllEvent",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingEventCoordinatorTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 172,
+      "repo": "https://github.com/alibaba/fastjson",
+      "sha": "3ea25de368b185e3c9f3d56e46a4cfcdb9265318",
+      "module": ".",
+      "category": "ID",
+      "test": "com.alibaba.json.bvt.JSONObjectTest_readObject.test_6",
+      "source": "src/test/java/com/alibaba/json/bvt/JSONObjectTest_readObject.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 175,
+      "repo": "https://github.com/commercetools/commercetools-project-sync",
+      "sha": "34e043114cba91a2926f43a6e231e6b18b4e3f56",
+      "module": ".",
+      "category": "OD",
+      "test": "com.commercetools.project.sync.inventoryentry.InventoryEntrySyncerTest.syncWithError_ShouldCallErrorCallback",
+      "source": "src/test/java/com/commercetools/project/sync/inventoryentry/InventoryEntrySyncerTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 177,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testList",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 179,
+      "repo": "https://github.com/cdancy/jenkins-rest",
+      "sha": "29d25afd7d208fdb1625778354e5246454ed6ad7",
+      "module": ".",
+      "category": "OD",
+      "test": "com.cdancy.jenkins.rest.features.JobsApiLiveTest.testGetJobListFromRoot",
+      "source": "src/test/java/com/cdancy/jenkins/rest/features/JobsApiLiveTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 180,
+      "repo": "https://github.com/apache/pulsar",
+      "sha": "505e08a76425c6e49ff5bc691f8ca7587184a2bf",
+      "module": "pulsar-client",
+      "category": "ID",
+      "test": "org.apache.pulsar.client.impl.schema.AvroSchemaTest.testNotAllowNullSchema",
+      "source": "pulsar-client/src/test/java/org/apache/pulsar/client/impl/schema/AvroSchemaTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 181,
+      "repo": "https://github.com/alibaba/fastjson",
+      "sha": "3ea25de368b185e3c9f3d56e46a4cfcdb9265318",
+      "module": ".",
+      "category": "ID",
+      "test": "com.alibaba.json.bvt.issue_1400.Issue1492.test_for_issue",
+      "source": "src/test/java/com/alibaba/json/bvt/issue_1400/Issue1492.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 183,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testListWithContinuation",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 185,
+      "repo": "https://github.com/undertow-io/undertow",
+      "sha": "d0efffad5d2034bb07525cac9b299dac72c3045d",
+      "module": "websockets-jsr",
+      "category": "OD",
+      "test": "io.undertow.websockets.jsr.test.annotated.AnnotatedEndpointTest.testCloseReason",
+      "source": "websockets-jsr/src/test/java/io/undertow/websockets/jsr/test/annotated/AnnotatedEndpointTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 188,
+      "repo": "https://github.com/nutzam/nutz",
+      "sha": "97745dd754eb9aee59aa806d90be53aac051a3e5",
+      "module": ".",
+      "category": "ID",
+      "test": "org.nutz.json.JsonTest.test_enum",
+      "source": "test/org/nutz/json/JsonTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 192,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookupNameNotFound",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 193,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "fb60303c8eea507e38c7cf8247ddf8220d2d281f",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.security.TestSecurityUtil.testBuildDTServiceName",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/security/TestSecurityUtil.java",
+      "recovery_fix": "8bd4a22a26c4d53bb1f86d4721ca12259d739441",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 198,
+      "repo": "https://github.com/alibaba/fastjson",
+      "sha": "e05e9c5e4be580691cc55a59f3256595393203a1",
+      "module": ".",
+      "category": "ID",
+      "test": "com.alibaba.json.bvt.issue_1500.Issue1584.test_for_issue",
+      "source": "src/test/java/com/alibaba/json/bvt/issue_1500/Issue1584.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 199,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "c06bbc25e829761c9605472497191e1f9e667290",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.security.TestDelegationTokenForProxyUser.testWebHdfsDoAs",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/security/TestDelegationTokenForProxyUser.java",
+      "recovery_fix": "ce73b3b01f31de4daed79340edb9777a5b9dc242",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 200,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "14cd969b6ea1898e9db6eeb9ea5292ec4558a706",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "ID",
+      "test": "org.apache.hadoop.metrics2.impl.TestMetricsSystemImpl.testInitFirstVerifyCallBacks",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/metrics2/impl/TestMetricsSystemImpl.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 201,
+      "repo": "https://github.com/microsoft/botbuilder-java",
+      "sha": "6367769151a712e553b0d83a2baab9b81fe7574e",
+      "module": "libraries/bot-connector",
+      "category": "ID",
+      "test": "com.microsoft.bot.restclient.AdditionalPropertiesSerializerTests.canSerializeAdditionalProperties",
+      "source": "libraries/bot-connector/src/test/java/com/microsoft/bot/restclient/AdditionalPropertiesSerializerTests.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 202,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testRebindReferenceable",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 205,
+      "repo": "https://github.com/alibaba/fastjson",
+      "sha": "e05e9c5e4be580691cc55a59f3256595393203a1",
+      "module": ".",
+      "category": "ID",
+      "test": "com.alibaba.json.bvt.asm.SortFieldTest.test_1",
+      "source": "src/test/java/com/alibaba/json/bvt/asm/SortFieldTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 207,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testUnbind",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 209,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingEventCoordinatorTestCase.testFireMultiLevelEvent",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingEventCoordinatorTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 210,
+      "repo": "https://github.com/jReddit/jReddit",
+      "sha": "ac0b518f190c30228e401ef66d53329bbd27bad6",
+      "module": ".",
+      "category": "ID",
+      "test": "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatMultipleUTF8",
+      "source": "src/test/java/com/github/jreddit/request/util/KeyValueFormatterTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 212,
+      "repo": "https://github.com/tbsalling/aismessages",
+      "sha": "7b0c4c708b6bb9a6da3d5737bcad1857ade8a931",
+      "module": ".",
+      "category": "OD",
+      "test": "dk.tbsalling.aismessages.nmea.NMEAMessageHandlerTest.canHandleUnfragmentedMessageReceived",
+      "source": "src/test/java/dk/tbsalling/aismessages/nmea/NMEAMessageHandlerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 214,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingEventCoordinatorTestCase.testFireSubTreeEvent",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingEventCoordinatorTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 215,
+      "repo": "https://github.com/soot-oss/soot",
+      "sha": "41c5e68261aea47c61736b78079075e4ffe92639",
+      "module": ".",
+      "category": "ID",
+      "test": "soot.toolkits.graph.TestDominance.TestSimpleDiamond",
+      "source": "src/test/java/soot/toolkits/graph/TestDominance.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 216,
+      "repo": "https://github.com/apache/shardingsphere-elasticjob",
+      "sha": "b022898ef1b8c984e17efb2a422ee45f6b13e46e",
+      "module": "elastic-job-lite-core",
+      "category": "OD",
+      "test": "io.elasticjob.lite.internal.instance.ShutdownListenerManagerTest.assertIsShutdownAlready",
+      "source": "elastic-job-lite-core/src/test/java/io/elasticjob/lite/internal/instance/ShutdownListenerManagerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 217,
+      "repo": "https://github.com/Ericsson/ecchronos",
+      "sha": "caad1754c527affdb35540c4fbbc4c2dd55e9751",
+      "module": "core",
+      "category": "ID",
+      "test": "com.ericsson.bss.cassandra.ecchronos.core.repair.TestRepairTask.testPartialRepair",
+      "source": "core/src/test/java/com/ericsson/bss/cassandra/ecchronos/core/repair/TestRepairTask.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 220,
+      "repo": "https://github.com/apache/commons-lang",
+      "sha": "7c32e527651a8a235d1b78b2f5d3f53d5e9bb6cb",
+      "module": ".",
+      "category": "ID",
+      "test": "org.apache.commons.lang3.builder.RecursiveToStringStyleTest.testPerson",
+      "source": "src/test/java/org/apache/commons/lang3/builder/RecursiveToStringStyleTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 223,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testListBindingsNameNotFound",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 229,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.InitialContextTestCase.testRegisterURLSchemeHandler",
+      "source": "naming/src/test/java/org/jboss/as/naming/InitialContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 231,
+      "repo": "https://github.com/graylog2/graylog2-server",
+      "sha": "87d63f677759336987fbb21fd9c688235618e7bb",
+      "module": "graylog2-server",
+      "category": "ID",
+      "test": "org.graylog2.contentpacks.model.ContentPackTest.shouldDeserializeSerializedContentPack",
+      "source": "graylog2-server/src/test/java/org/graylog2/contentpacks/model/ContentPackTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 240,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "8bd4a22a26c4d53bb1f86d4721ca12259d739441",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.io.TestWritableName.testSetName",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/io/TestWritableName.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "9c060fe229056d605a93fbd7f871ff5727d396b7"
+    },
+    {
+      "row": 243,
+      "repo": "https://github.com/liquibase/liquibase",
+      "sha": "31a22561423919b3875e0563a7bdcde3b9e457a9",
+      "module": "liquibase-core",
+      "category": "ID",
+      "test": "liquibase.util.DependencyUtilTest.testIndependentBranchesCase",
+      "source": "liquibase-core/src/test/java/liquibase/util/DependencyUtilTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 244,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "797465820befb30a3f7ff1eeb9561208674b8973",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestPeerCache.testAddAndRetrieve",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestPeerCache.java",
+      "recovery_fix": "4e74c52e60213a8ddceb53bb3cc40221c65d8bf3",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 247,
+      "repo": "https://github.com/hwang-pku/ormlite-core",
+      "sha": "843a9961bb94d0f03eb7a3ebc7551e72ccb7b71a",
+      "module": ".",
+      "category": "ID",
+      "test": "com.j256.ormlite.stmt.QueryBuilderTest.testQueryRaw",
+      "source": "src/test/java/com/j256/ormlite/stmt/QueryBuilderTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 248,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+      "module": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestDFSIO.testRead",
+      "source": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/src/test/java/org/apache/hadoop/fs/TestDFSIO.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a6ff2270c5ea533739a84beb247f36c5cb6e1732"
+    },
+    {
+      "row": 249,
+      "repo": "https://github.com/spring-projects/spring-data-couchbase",
+      "sha": "b99dc7794ad95a328f42920d8de88aa77c586c2f",
+      "module": ".",
+      "category": "ID",
+      "test": "org.springframework.data.couchbase.core.mapping.MappingCouchbaseConverterTests.writesAndReadsClassContainingCustomConvertedObjects",
+      "source": "src/test/java/org/springframework/data/couchbase/core/mapping/MappingCouchbaseConverterTests.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 254,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.subsystem.NamingSubsystemTestCase.testOnlyExternalContextAllowsCache",
+      "source": "naming/src/test/java/org/jboss/as/naming/subsystem/NamingSubsystemTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 255,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "42d1eaf237ef0a3a30c061888d35329b2a2e1453",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestHftpFileSystem.testHftpCustomUriPortWithDefaultPorts",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestHftpFileSystem.java",
+      "recovery_fix": "19befa07488fb905c21ea19279d4ea0965eadebd",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 257,
+      "repo": "https://github.com/apache/dubbo",
+      "sha": "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+      "module": "dubbo-rpc/dubbo-rpc-dubbo",
+      "category": "OD",
+      "test": "org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandlerTest.testListDetail",
+      "source": "dubbo-rpc/dubbo-rpc-dubbo/src/test/java/org/apache/dubbo/rpc/protocol/dubbo/telnet/PortTelnetHandlerTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 260,
+      "repo": "https://github.com/OpenAPITools/openapi-generator",
+      "sha": "c09c6261ebb1fb5295d46f6ef65b332e53d87269",
+      "module": "modules/openapi-generator",
+      "category": "ID",
+      "test": "org.openapitools.codegen.java.AbstractJavaCodegenTest.testAdditionalModelTypeAnnotationsSemiColon",
+      "source": "modules/openapi-generator/src/test/java/org/openapitools/codegen/java/AbstractJavaCodegenTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 261,
+      "repo": "https://github.com/pholser/junit-quickcheck",
+      "sha": "9361b6dae25b193782604d071754eb7fc566390a",
+      "module": "core",
+      "category": "ID",
+      "test": "com.pholser.junit.quickcheck.ExhaustingAGivenSetButIncludingAnotherTest.manyParameters",
+      "source": "core/src/test/java/com/pholser/junit/quickcheck/ExhaustingAGivenSetButIncludingAnotherTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 265,
+      "repo": "https://github.com/ctco/cukes",
+      "sha": "b483e1a8f261b80a66291a42fc455256b0b5059c",
+      "module": "cukes-http",
+      "category": "OD",
+      "test": "lv.ctco.cukes.http.facade.HttpAssertionFacadeImplTest.shouldReturnBodyWhenEnabledAndNoMax",
+      "source": "cukes-http/src/test/java/lv/ctco/cukes/http/facade/HttpAssertionFacadeImplTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 269,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testLookup",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 271,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "797465820befb30a3f7ff1eeb9561208674b8973",
+      "module": "hadoop-hdfs-project/hadoop-hdfs",
+      "category": "OD",
+      "test": "org.apache.hadoop.hdfs.TestPeerCache.testExpiry",
+      "source": "hadoop-hdfs-project/hadoop-hdfs/src/test/java/org/apache/hadoop/hdfs/TestPeerCache.java",
+      "recovery_fix": "4e74c52e60213a8ddceb53bb3cc40221c65d8bf3",
+      "evidence": "FlakyCat SVN repair links exact test in diff and pre-fix source"
+    },
+    {
+      "row": 272,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.ServiceBasedNamingStoreTestCase.testListBindings",
+      "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 273,
+      "repo": "https://github.com/line/armeria",
+      "sha": "134069c5dafaa5c17f9c5719bba1d93c611c71ce",
+      "module": "core",
+      "category": "OD",
+      "test": "com.linecorp.armeria.server.ServiceRequestCancellationTest.shouldCompleteLogWhenCancelledByClient",
+      "source": "core/src/test/java/com/linecorp/armeria/server/ServiceRequestCancellationTest.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 275,
+      "repo": "https://github.com/abel533/Mapper",
+      "sha": "1764748eedb2f320a0d1c43cb4f928c4ccb1f2f5",
+      "module": "core",
+      "category": "ID",
+      "test": "tk.mybatis.mapper.annotation.IdTest.testCompositeKeys",
+      "source": "core/src/test/java/tk/mybatis/mapper/annotation/IdTest.java",
+      "evidence": "historical source snippet"
+    },
+    {
+      "row": 276,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "org.jboss.as.naming.NamingContextTestCase.testListBindingsWithContinuation",
+      "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+      "evidence": "historical source and source-dataset FQN"
+    },
+    {
+      "row": 278,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "fb60303c8eea507e38c7cf8247ddf8220d2d281f",
+      "module": "hadoop-common-project/hadoop-common",
+      "category": "OD",
+      "test": "org.apache.hadoop.security.TestSecurityUtil.testBuildTokenServiceSockAddr",
+      "source": "hadoop-common-project/hadoop-common/src/test/java/org/apache/hadoop/security/TestSecurityUtil.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "8bd4a22a26c4d53bb1f86d4721ca12259d739441"
+    },
+    {
+      "row": 279,
+      "repo": "https://github.com/apache/hadoop",
+      "sha": "1d1ab587e4e92ce3aea4cb144811f69145cb3b33",
+      "module": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient",
+      "category": "OD",
+      "test": "org.apache.hadoop.fs.TestDFSIO.testWrite",
+      "source": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/src/test/java/org/apache/hadoop/fs/TestDFSIO.java",
+      "evidence": "pre-fix parent with matching historical source snippet",
+      "recovery_fix": "a6ff2270c5ea533739a84beb247f36c5cb6e1732"
+    }
+  ],
+  "subject_only": [
+    {
+      "row": 66,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "",
+      "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 144,
+      "repo": "https://github.com/apache/struts",
+      "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+      "module": "plugins/portlet",
+      "category": "OD",
+      "test": "",
+      "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 145,
+      "repo": "https://github.com/apache/struts",
+      "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+      "module": "plugins/portlet",
+      "category": "OD",
+      "test": "",
+      "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 153,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "",
+      "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 174,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "",
+      "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 176,
+      "repo": "https://github.com/apache/struts",
+      "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+      "module": "plugins/portlet",
+      "category": "OD",
+      "test": "",
+      "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 182,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "",
+      "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 206,
+      "repo": "https://github.com/wildfly/wildfly",
+      "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+      "module": "naming",
+      "category": "OD",
+      "test": "",
+      "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+      "evidence": "unique module; ambiguous test identity"
+    },
+    {
+      "row": 266,
+      "repo": "https://github.com/apache/struts",
+      "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+      "module": "plugins/portlet",
+      "category": "OD",
+      "test": "",
+      "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+      "evidence": "unique module; ambiguous test identity"
+    }
+  ],
+  "ambiguous": {
+    "66": [
+      {
+        "row": 66,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.WritableServiceBasedNamingStoreTestCase.testBind",
+        "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+        "evidence": "historical source snippet"
+      },
+      {
+        "row": 66,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.NamingContextTestCase.testBind",
+        "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "153": [
+      {
+        "row": 153,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.WritableServiceBasedNamingStoreTestCase.testBind",
+        "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 153,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.NamingContextTestCase.testBind",
+        "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "174": [
+      {
+        "row": 174,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.WritableServiceBasedNamingStoreTestCase.testRebind",
+        "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 174,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.NamingContextTestCase.testRebind",
+        "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "182": [
+      {
+        "row": 182,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.ServiceBasedNamingStoreTestCase.testListBindings",
+        "source": "naming/src/test/java/org/jboss/as/naming/ServiceBasedNamingStoreTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 182,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.NamingContextTestCase.testListBindings",
+        "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "206": [
+      {
+        "row": 206,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.WritableServiceBasedNamingStoreTestCase.testRebind",
+        "source": "naming/src/test/java/org/jboss/as/naming/WritableServiceBasedNamingStoreTestCase.java",
+        "evidence": "historical source snippet"
+      },
+      {
+        "row": 206,
+        "repo": "https://github.com/wildfly/wildfly",
+        "sha": "b19048b72669fc0e96665b1b125dc1fda21f5993",
+        "module": "naming",
+        "category": "OD",
+        "test": "org.jboss.as.naming.NamingContextTestCase.testRebind",
+        "source": "naming/src/test/java/org/jboss/as/naming/NamingContextTestCase.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "144": [
+      {
+        "row": 144,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr286DispatcherTest.testProcessAction_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 144,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr168DispatcherTest.testProcessAction_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr168DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "145": [
+      {
+        "row": 145,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr286DispatcherTest.testRender_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 145,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr168DispatcherTest.testRender_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr168DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "176": [
+      {
+        "row": 176,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr286DispatcherTest.testProcessAction_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 176,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr168DispatcherTest.testProcessAction_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr168DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ],
+    "266": [
+      {
+        "row": 266,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr286DispatcherTest.testRender_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr286DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      },
+      {
+        "row": 266,
+        "repo": "https://github.com/apache/struts",
+        "sha": "13d9053050c9e4fb2ef049db6a37d3f6eebf48fa",
+        "module": "plugins/portlet",
+        "category": "OD",
+        "test": "org.apache.struts2.portlet.dispatcher.Jsr168DispatcherTest.testRender_ok",
+        "source": "plugins/portlet/src/test/java/org/apache/struts2/portlet/dispatcher/Jsr168DispatcherTest.java",
+        "evidence": "historical source and source-dataset FQN"
+      }
+    ]
+  },
+  "unresolved": [
+    101,
+    158
+  ]
+}

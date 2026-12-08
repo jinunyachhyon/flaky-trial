@@ -1,0 +1,15 @@
+initscript {
+    repositories { mavenCentral() }
+    dependencies {
+        classpath 'edu.illinois.cs:idflakies:1.1.0'
+        classpath 'edu.illinois.cs:testrunner-gradle-plugin:1.2'
+    }
+}
+
+gradle.beforeProject { project ->
+    if (project.path == System.getProperty('scopeA.project')) {
+        project.pluginManager.withPlugin('java') {
+            project.pluginManager.apply(edu.illinois.cs.testrunner.gradleplugin.TestPluginPlugin)
+        }
+    }
+}

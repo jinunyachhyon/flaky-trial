@@ -38,3 +38,7 @@ Exact commands, seeds and timings for every run are in `notes/lab-log.md`.
 
 ## Not included
 The paper PDFs and the FlakyLens dataset are not included; both are available from the authors' artifact.
+
+## FlakeBench follow-up
+
+The [Scope A research package](flakebench-validation/README.md) contains the historical subject mappings, validation and expansion results, and reproduction evidence.

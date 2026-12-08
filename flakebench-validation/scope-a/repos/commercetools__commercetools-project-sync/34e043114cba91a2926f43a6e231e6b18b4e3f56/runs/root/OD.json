@@ -1,0 +1,21 @@
+{
+  "subject": [
+    "https://github.com/commercetools/commercetools-project-sync",
+    "34e043114cba91a2926f43a6e231e6b18b4e3f56",
+    ".",
+    "OD"
+  ],
+  "stages": [
+    {
+      "stage": "gradle-baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/commercetools__commercetools-project-sync/34e043114cba91a2926f43a6e231e6b18b4e3f56/checkout",
+      "command": "env GRADLE_USER_HOME=/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/gradle-home bash gradlew --no-daemon --max-workers=2 --console=plain :test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 46.36,
+      "log": "scope-a/repos/commercetools__commercetools-project-sync/34e043114cba91a2926f43a6e231e6b18b4e3f56/runs/root/gradle-1796714870328515444/gradle-baseline-1796714870332342722.log"
+    }
+  ],
+  "adapter": "iDFlakies 1.1.0, testrunner-gradle-plugin 1.2",
+  "state": "baseline-failed"
+}

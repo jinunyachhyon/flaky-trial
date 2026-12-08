@@ -1,0 +1,33 @@
+{
+  "subject": [
+    "https://github.com/apache/kylin",
+    "31ab93618311cde8b95ca400811861002d7eaefb",
+    "stream-coordinator",
+    "ID"
+  ],
+  "rows": [
+    69,
+    95
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__kylin/31ab93618311cde8b95ca400811861002d7eaefb/checkout/stream-coordinator",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 87.79,
+      "log": "scope-a/repos/apache__kylin/31ab93618311cde8b95ca400811861002d7eaefb/runs/stream-coordinator/ID-1796708869387291036/compile-1796708869391412033.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__kylin/31ab93618311cde8b95ca400811861002d7eaefb/checkout",
+      "command": "mvn -B -ntp -pl stream-coordinator -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 154.62,
+      "log": "scope-a/repos/apache__kylin/31ab93618311cde8b95ca400811861002d7eaefb/runs/stream-coordinator/ID-1796708869387291036/reactor-1796708957187201884.log"
+    }
+  ]
+}

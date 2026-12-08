@@ -1,0 +1,88 @@
+{
+  "subject": [
+    "https://github.com/jReddit/jReddit",
+    "ac0b518f190c30228e401ef66d53329bbd27bad6",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    210
+  ],
+  "state": "complete",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 22.93,
+      "log": "scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/runs/root/ID-1796711449993306106/compile-1796711449993607823.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/checkout",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 9.78,
+      "log": "scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/runs/root/ID-1796711449993306106/baseline-1796711472923057270.log"
+    },
+    {
+      "stage": "nondex",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/checkout",
+      "command": "mvn -B -ntp edu.illinois:nondex-maven-plugin:2.2.1:nondex -DnondexMode=ONE -DnondexRuns=10 -DnondexSeed=20261208",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 43.44,
+      "log": "scope-a/repos/jReddit__jReddit/ac0b518f190c30228e401ef66d53329bbd27bad6/runs/root/ID-1796711449993306106/nondex-1796711482713134718.log"
+    }
+  ],
+  "candidates": [],
+  "baseline_tests": [
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testDefaultConstructor",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testGenerateCodeFlowURI",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testGenerateImplicitFlowURI",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testRefreshTokenFailure",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testRefreshTokenOAuthProblemException",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testRefreshTokenOAuthSystemException",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testRefreshTokenSuccess",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testRevoke",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testToken",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenAppOnly",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenAppOnlyConfidential",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenAppOnlyOAuthProblemException",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenAppOnlyOAuthSystemException",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenFromInfo",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenOAuthProblemException",
+    "com.github.jreddit.oauth.RedditOAuthAgentTest.testTokenOAuthSystemException",
+    "com.github.jreddit.oauth.RedditTokenTest.testGetters",
+    "com.github.jreddit.oauth.RedditTokenTest.testRefresh",
+    "com.github.jreddit.oauth.RedditTokenTest.testTimeSensitiveExpiration",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testAdd",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testAddDouble",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testAddMultiple",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testAddRemove",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testAddRemoveMultiple",
+    "com.github.jreddit.oauth.param.RedditScopeBuilderTest.testEmpty",
+    "com.github.jreddit.parser.entity.CommentTest.testAllCommentFields",
+    "com.github.jreddit.parser.entity.KindTest.testMatchFailure",
+    "com.github.jreddit.parser.entity.KindTest.testMatchSuccess",
+    "com.github.jreddit.parser.entity.MoreTest.testConstructor",
+    "com.github.jreddit.parser.entity.SubmissionTest.testAllSubmissionFields",
+    "com.github.jreddit.parser.entity.SubredditTest.testAllSubredditFields",
+    "com.github.jreddit.parser.util.JsonUtilsTest.testSafeJsonToBoolean",
+    "com.github.jreddit.parser.util.JsonUtilsTest.testSafeJsonToDouble",
+    "com.github.jreddit.parser.util.JsonUtilsTest.testSafeJsonToInteger",
+    "com.github.jreddit.parser.util.JsonUtilsTest.testSafeJsonToLong",
+    "com.github.jreddit.parser.util.JsonUtilsTest.testSafeJsonToString",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatCommaSeparatedListEmpty",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatCommaSeparatedListMultiple",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatCommaSeparatedListSingle",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatEmpty",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatMultiple",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatMultipleUTF8",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatSingleNoUTF8",
+    "com.github.jreddit.request.util.KeyValueFormatterTest.testFormatSingleUTF8"
+  ]
+}

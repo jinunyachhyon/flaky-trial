@@ -1,0 +1,41 @@
+{
+  "subject": [
+    "https://github.com/undertow-io/undertow",
+    "d0efffad5d2034bb07525cac9b299dac72c3045d",
+    "websockets-jsr",
+    "OD"
+  ],
+  "rows": [
+    185
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/checkout/websockets-jsr",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 8.53,
+      "log": "scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/runs/websockets-jsr/OD-1796712096324312444/compile-1796712096324601668.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/checkout",
+      "command": "mvn -B -ntp -pl websockets-jsr -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 59.61,
+      "log": "scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/runs/websockets-jsr/OD-1796712096324312444/reactor-1796712104852430063.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/checkout/websockets-jsr",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 49.65,
+      "log": "scope-a/repos/undertow-io__undertow/d0efffad5d2034bb07525cac9b299dac72c3045d/runs/websockets-jsr/OD-1796712096324312444/baseline-1796712164460622092.log"
+    }
+  ]
+}

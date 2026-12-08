@@ -1,0 +1,23 @@
+{
+  "subject": [
+    "https://github.com/soot-oss/soot",
+    "41c5e68261aea47c61736b78079075e4ffe92639",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    215
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/soot-oss__soot/41c5e68261aea47c61736b78079075e4ffe92639/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 21.08,
+      "log": "scope-a/repos/soot-oss__soot/41c5e68261aea47c61736b78079075e4ffe92639/runs/root/ID-1796711942197825369/compile-1796711942198083826.log"
+    }
+  ]
+}

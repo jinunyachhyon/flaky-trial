@@ -1,0 +1,41 @@
+{
+  "subject": [
+    "https://github.com/apache/dubbo",
+    "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+    "dubbo-serialization/dubbo-serialization-fst",
+    "OD"
+  ],
+  "rows": [
+    73
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout/dubbo-serialization/dubbo-serialization-fst",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 3.18,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-serialization__dubbo-serialization-fst/OD-1796708529685834275/compile-1796708529686043440.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout",
+      "command": "mvn -B -ntp -pl dubbo-serialization/dubbo-serialization-fst -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 20.59,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-serialization__dubbo-serialization-fst/OD-1796708529685834275/reactor-1796708532871267290.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout/dubbo-serialization/dubbo-serialization-fst",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 2.5,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-serialization__dubbo-serialization-fst/OD-1796708529685834275/baseline-1796708553464127551.log"
+    }
+  ]
+}

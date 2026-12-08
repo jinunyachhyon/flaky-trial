@@ -1,0 +1,23 @@
+{
+  "subject": [
+    "https://github.com/stanfordnlp/CoreNLP",
+    "c8909a9ef8fe22e1833dc36ac3a1ab7cc8d1ee1a",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    84
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/stanfordnlp__CoreNLP/c8909a9ef8fe22e1833dc36ac3a1ab7cc8d1ee1a/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 58.92,
+      "log": "scope-a/repos/stanfordnlp__CoreNLP/c8909a9ef8fe22e1833dc36ac3a1ab7cc8d1ee1a/runs/root/ID-1796714722830808552/compile-1796714722831703824.log"
+    }
+  ]
+}

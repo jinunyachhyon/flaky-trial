@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/apache/hadoop",
+    "286c1719879e0b5d1b0d665d4bdfdf835e0f7b40",
+    "hadoop-common-project/hadoop-common",
+    "OD"
+  ],
+  "rows": [
+    88
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/286c1719879e0b5d1b0d665d4bdfdf835e0f7b40/checkout/hadoop-common-project/hadoop-common",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 13.39,
+      "log": "scope-a/repos/apache__hadoop/286c1719879e0b5d1b0d665d4bdfdf835e0f7b40/runs/hadoop-common-project__hadoop-common/OD-1796714527799715705/compile-1796714527799857654.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__hadoop/286c1719879e0b5d1b0d665d4bdfdf835e0f7b40/checkout",
+      "command": "mvn -B -ntp -Dmaven.wagon.http.connectionTimeout=15000 -Dmaven.wagon.rto=30000 -pl hadoop-common-project/hadoop-common -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 19.2,
+      "log": "scope-a/repos/apache__hadoop/286c1719879e0b5d1b0d665d4bdfdf835e0f7b40/runs/hadoop-common-project__hadoop-common/OD-1796714527799715705/reactor-1796714541186700331.log"
+    }
+  ]
+}

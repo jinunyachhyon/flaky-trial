@@ -1,0 +1,35 @@
+{
+  "subject": [
+    "https://github.com/pholser/junit-quickcheck",
+    "9361b6dae25b193782604d071754eb7fc566390a",
+    "core",
+    "ID"
+  ],
+  "rows": [
+    50,
+    99,
+    114,
+    261
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/pholser__junit-quickcheck/9361b6dae25b193782604d071754eb7fc566390a/checkout/core",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 35.8,
+      "log": "scope-a/repos/pholser__junit-quickcheck/9361b6dae25b193782604d071754eb7fc566390a/runs/core/ID-1796711875786040086/compile-1796711875786205611.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/pholser__junit-quickcheck/9361b6dae25b193782604d071754eb7fc566390a/checkout",
+      "command": "mvn -B -ntp -pl core -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 30.6,
+      "log": "scope-a/repos/pholser__junit-quickcheck/9361b6dae25b193782604d071754eb7fc566390a/runs/core/ID-1796711875786040086/reactor-1796711911591865045.log"
+    }
+  ]
+}

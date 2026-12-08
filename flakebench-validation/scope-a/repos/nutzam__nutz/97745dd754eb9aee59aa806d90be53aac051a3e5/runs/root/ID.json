@@ -1,0 +1,33 @@
+{
+  "subject": [
+    "https://github.com/nutzam/nutz",
+    "97745dd754eb9aee59aa806d90be53aac051a3e5",
+    ".",
+    "ID"
+  ],
+  "rows": [
+    106,
+    188
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/nutzam__nutz/97745dd754eb9aee59aa806d90be53aac051a3e5/checkout",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 56.79,
+      "log": "scope-a/repos/nutzam__nutz/97745dd754eb9aee59aa806d90be53aac051a3e5/runs/root/ID-1796711838807443695/compile-1796711838808658370.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/nutzam__nutz/97745dd754eb9aee59aa806d90be53aac051a3e5/checkout",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 115.6,
+      "log": "scope-a/repos/nutzam__nutz/97745dd754eb9aee59aa806d90be53aac051a3e5/runs/root/ID-1796711838807443695/baseline-1796711895602630964.log"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+data/FlakeBench_dataset.csv
+data/filtered_tests_with_owner_sha.csv
+data/FlakyCat.xlsx
+data/idoft/
+pilot/
+scope-a/gradle-home/
+scope-a/execute.lock
+scope-a/*.pid
+scope-a/pilot-confirmation/
+scope-a/historical-recovery/
+scope-a/repos/**/checkout/
+scope-a/repos/**/runs/*/*/

@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/apache/camel",
+    "72d202e5a38b9ee4a802d257193043b7a1fc477d",
+    "components/camel-kafka",
+    "OD"
+  ],
+  "rows": [
+    17
+  ],
+  "state": "build-timeout",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__camel/72d202e5a38b9ee4a802d257193043b7a1fc477d/checkout/components/camel-kafka",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 23.9,
+      "log": "scope-a/repos/apache__camel/72d202e5a38b9ee4a802d257193043b7a1fc477d/runs/components__camel-kafka/OD-1796707866551058590/compile-1796707866551347815.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__camel/72d202e5a38b9ee4a802d257193043b7a1fc477d/checkout",
+      "command": "mvn -B -ntp -pl components/camel-kafka -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 124,
+      "seconds": 300.33,
+      "log": "scope-a/repos/apache__camel/72d202e5a38b9ee4a802d257193043b7a1fc477d/runs/components__camel-kafka/OD-1796707866551058590/reactor-1796707890454095803.log"
+    }
+  ]
+}

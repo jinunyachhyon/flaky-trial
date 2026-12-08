@@ -1,0 +1,65 @@
+{
+  "subject": [
+    "https://github.com/wildfly/wildfly",
+    "b19048b72669fc0e96665b1b125dc1fda21f5993",
+    "naming",
+    "OD"
+  ],
+  "rows": [
+    14,
+    27,
+    32,
+    40,
+    46,
+    52,
+    56,
+    57,
+    59,
+    74,
+    78,
+    87,
+    116,
+    121,
+    122,
+    123,
+    125,
+    131,
+    147,
+    157,
+    165,
+    171,
+    177,
+    183,
+    192,
+    202,
+    207,
+    214,
+    223,
+    229,
+    254,
+    269,
+    272,
+    276
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/wildfly__wildfly/b19048b72669fc0e96665b1b125dc1fda21f5993/checkout/naming",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 49.76,
+      "log": "scope-a/repos/wildfly__wildfly/b19048b72669fc0e96665b1b125dc1fda21f5993/runs/naming/OD-1796712311823554603/compile-1796712311823823719.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/wildfly__wildfly/b19048b72669fc0e96665b1b125dc1fda21f5993/checkout",
+      "command": "mvn -B -ntp -pl naming -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 14.31,
+      "log": "scope-a/repos/wildfly__wildfly/b19048b72669fc0e96665b1b125dc1fda21f5993/runs/naming/OD-1796712311823554603/reactor-1796712361588590420.log"
+    }
+  ]
+}

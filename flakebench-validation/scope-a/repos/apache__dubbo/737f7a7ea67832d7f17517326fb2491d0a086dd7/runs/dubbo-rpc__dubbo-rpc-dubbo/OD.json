@@ -1,0 +1,43 @@
+{
+  "subject": [
+    "https://github.com/apache/dubbo",
+    "737f7a7ea67832d7f17517326fb2491d0a086dd7",
+    "dubbo-rpc/dubbo-rpc-dubbo",
+    "OD"
+  ],
+  "rows": [
+    117,
+    148,
+    257
+  ],
+  "state": "baseline-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout/dubbo-rpc/dubbo-rpc-dubbo",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 6.35,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-rpc__dubbo-rpc-dubbo/OD-1796708317943060955/compile-1796708317943868526.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout",
+      "command": "mvn -B -ntp -pl dubbo-rpc/dubbo-rpc-dubbo -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 0,
+      "seconds": 202.76,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-rpc__dubbo-rpc-dubbo/OD-1796708317943060955/reactor-1796708324291851481.log"
+    },
+    {
+      "stage": "baseline",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/checkout/dubbo-rpc/dubbo-rpc-dubbo",
+      "command": "mvn -B -ntp test",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 2.63,
+      "log": "scope-a/repos/apache__dubbo/737f7a7ea67832d7f17517326fb2491d0a086dd7/runs/dubbo-rpc__dubbo-rpc-dubbo/OD-1796708317943060955/baseline-1796708527048888987.log"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/apache/druid",
+    "5d043cefbc63c9d1e18936dcdd4426ceaaaed431",
+    "processing",
+    "ID"
+  ],
+  "rows": [
+    30
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__druid/5d043cefbc63c9d1e18936dcdd4426ceaaaed431/checkout/processing",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 71.6,
+      "log": "scope-a/repos/apache__druid/5d043cefbc63c9d1e18936dcdd4426ceaaaed431/runs/processing/ID-1796708190798346979/compile-1796708190798598792.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/apache__druid/5d043cefbc63c9d1e18936dcdd4426ceaaaed431/checkout",
+      "command": "mvn -B -ntp -pl processing -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 55.53,
+      "log": "scope-a/repos/apache__druid/5d043cefbc63c9d1e18936dcdd4426ceaaaed431/runs/processing/ID-1796708190798346979/reactor-1796708262403905982.log"
+    }
+  ]
+}

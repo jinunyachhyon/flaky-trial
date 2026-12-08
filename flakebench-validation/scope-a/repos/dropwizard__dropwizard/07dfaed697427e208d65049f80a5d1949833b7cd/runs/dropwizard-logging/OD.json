@@ -1,0 +1,32 @@
+{
+  "subject": [
+    "https://github.com/dropwizard/dropwizard",
+    "07dfaed697427e208d65049f80a5d1949833b7cd",
+    "dropwizard-logging",
+    "OD"
+  ],
+  "rows": [
+    48
+  ],
+  "state": "build-failed",
+  "stages": [
+    {
+      "stage": "compile",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/dropwizard__dropwizard/07dfaed697427e208d65049f80a5d1949833b7cd/checkout/dropwizard-logging",
+      "command": "mvn -B -ntp -DskipTests test-compile",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 5.64,
+      "log": "scope-a/repos/dropwizard__dropwizard/07dfaed697427e208d65049f80a5d1949833b7cd/runs/dropwizard-logging/OD-1796710013463911443/compile-1796710013464160185.log"
+    },
+    {
+      "stage": "reactor",
+      "cwd": "/home/jinu-nyachhyon/Documents/Research/flaky-research/flakebench-validation/scope-a/repos/dropwizard__dropwizard/07dfaed697427e208d65049f80a5d1949833b7cd/checkout",
+      "command": "mvn -B -ntp -pl dropwizard-logging -am -DskipTests -Dmaven.javadoc.skip=true install",
+      "jdk": 8,
+      "returncode": 1,
+      "seconds": 32.27,
+      "log": "scope-a/repos/dropwizard__dropwizard/07dfaed697427e208d65049f80a5d1949833b7cd/runs/dropwizard-logging/OD-1796710013463911443/reactor-1796710019107232767.log"
+    }
+  ]
+}
